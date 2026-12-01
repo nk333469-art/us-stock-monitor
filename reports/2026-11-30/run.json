@@ -1,0 +1,13 @@
+{
+  "session_date": "2026-11-30",
+  "source": "Massive adjusted daily aggregates",
+  "universe": 5666,
+  "observed": 5399,
+  "skipped": 267,
+  "signals": 1550,
+  "incomplete_history": 626,
+  "sector_classified": 0,
+  "missing_sector_etfs": [],
+  "sector_ranking_complete": true,
+  "generated_at": "2026-12-01T14:26:39.037998+00:00"
+}

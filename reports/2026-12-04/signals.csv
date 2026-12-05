@@ -1,0 +1,914 @@
+﻿date,ticker,name,sector,close,change_pct,up_2pct,high_52w,history_complete,prior_52w_high,volume,volume_ratio_20d,dollar_volume_estimate
+2026-12-04,EVRL,Everli Global Holdings Inc. Class A Common Stock,Unclassified,1.24,170.034843,True,False,False,8.08,196476791.667722,,243631221.67
+2026-12-04,POLA,"Polar Power, Inc. Common Stock",Unclassified,0.3707,88.651399,True,False,True,3.74,323981087.775679,22.14,120099789.24
+2026-12-04,EHGO,Eshallgo International Inc Class A Ordinary Shares,Unclassified,3.45,76.923077,True,False,True,33.75,37282455.195414,688.647,128624470.42
+2026-12-04,FGL,Founder Group Limited Class A Ordinary Shares,Unclassified,1.93,64.957265,True,False,True,3832.9,12842732.118304,0.82,24786472.99
+2026-12-04,JAGX,"Jaguar Health, Inc.",Unclassified,8.48,61.52381,True,False,True,24543.75,10232493.436985,14.39,86771544.35
+2026-12-04,SPWR,SunPower Inc. Common Stock,Unclassified,3.6,55.172414,True,False,True,71.75,7168231.197039,24.453,25805632.31
+2026-12-04,GOVX,"GeoVax Labs, Inc. New",Unclassified,8.31,53.604436,True,False,True,258.12,21900528.944897,30.64,181993395.53
+2026-12-04,DPU,Nexpu Ltd. Class A Ordinary Shares,Unclassified,1.22,49.162489,True,False,False,2.6,27048698.306599,23.4,32999411.93
+2026-12-04,ELPW,Elong Power Holding Limited Class A Ordinary Shares,Unclassified,1.06,36.422136,True,False,True,54972,43388139.49793,9.692,45991427.87
+2026-12-04,VAI,Valor Energy Incorporated Common Stock,Unclassified,3.42,34.381139,True,False,False,3.3895,360499.301072,3.841,1232907.61
+2026-12-04,NCI,Neo-Concept International Group Holdings Limited Class A Ordinary Shares,Unclassified,4.13,30.696203,True,False,True,883.84,648379.740881,10.763,2677808.33
+2026-12-04,UZX,Linkage Global Inc Class A Ordinary Shares,Unclassified,1.57,30.290456,True,False,False,26.22,108251.991263,6.497,169955.63
+2026-12-04,OXBR,Oxbridge Re Holdings Limited,Unclassified,1.07,29.665536,True,False,True,1.86,1316040.455358,0.688,1408163.29
+2026-12-04,FOFO,"Hang Feng Technology Innovation Co., Ltd. Class A Ordinary Shares",Unclassified,2.95,29.385965,True,False,True,13.5,1358417.611677,12.095,4007331.95
+2026-12-04,PSNY,Polestar Automotive Holding UK PLC Class A ADS,Unclassified,2.83,28.636364,True,False,True,23.75,2403893.211655,4.548,6803017.79
+2026-12-04,BZFD,"BuzzFeed, Inc. Class A Common Stock",Unclassified,0.5999,28.595927,True,False,True,2.21,1995791.433514,2.3,1197275.28
+2026-12-04,PASW,"Ping An Biomedical Co., Ltd. Class A Ordinary Shares",Unclassified,1.18,27.843987,True,False,True,28.56,44846.743717,0.496,52919.16
+2026-12-04,DAVI,Davion Healthcare Plc Ordinary Shares,Unclassified,0.693,26.344576,True,False,False,12.3,945203.800047,4.331,655026.23
+2026-12-04,BDRX,Biodexa Pharmaceuticals plc American Depositary Shs,Unclassified,2.82,25.333333,True,False,True,357.6,698480.561193,3.331,1969715.18
+2026-12-04,GRAN,Grande Group Limited Class A Ordinary Shares,Unclassified,1.69,25.185185,True,False,True,5.91,278331.228898,13.96,470379.78
+2026-12-04,HIHO,Highway Holdings Ltd,Unclassified,0.843,23.95236,True,False,True,2.21,12002257.026224,1.373,10117902.67
+2026-12-04,ATRC,"AtriCure, Inc.",Unclassified,66.02,23.888159,True,True,True,66.02,2332172.581864,3.577,153970033.85
+2026-12-04,FBYD,"Falcon's Beyond Global, Inc. Class A Common Stock",Unclassified,5.45,23.863636,True,False,True,22,199178.895715,1.076,1085524.98
+2026-12-04,CIGL,Concorde International Group Ltd Class A Ordinary Shares,Unclassified,0.4452,23.666667,True,False,False,3.7606,1759072.977784,0.185,783139.29
+2026-12-04,IZM,ICZOOM Group Inc. Class A Ordinary Shares,Unclassified,0.5706,23.186528,True,False,True,13.65,10973847.134554,119.723,6261677.17
+2026-12-04,OPTH,Optimi Health Corp. Common Shares,Unclassified,2.88,23.076923,True,False,False,6.4,189147.327474,6.19,544744.3
+2026-12-04,CTY,"City Therapeutics, Inc. Common Stock",Unclassified,29.91,23.035788,True,False,False,27.87,318958.602831,1.081,9540051.81
+2026-12-04,BYND,"Beyond Meat, Inc. Common Stock",Unclassified,7.95,22.307692,True,False,True,42.6,6783090.741596,4.335,53925571.4
+2026-12-04,SWRD,"Stewards, Inc. Common Stock",Unclassified,1.47,21.487603,True,False,False,5.5,748653.304312,2.711,1100520.36
+2026-12-04,BNAI,Brand Engagement Network Inc. Common Stock,Unclassified,12.46,20.27027,True,False,True,86.28,2544103.093456,0.477,31699524.54
+2026-12-04,JDZG,JIADE LIMITED Class A Ordinary Shares,Unclassified,0.101,20.238095,True,False,False,1014.975,66064018.933475,3.652,6672465.91
+2026-12-04,S,"SentinelOne, Inc.",Unclassified,31.89,19.977427,True,True,True,27.66,41977258.206063,3.692,1338654764.19
+2026-12-04,VRCA,Verrica Pharmaceuticals Inc. Common Stock,Unclassified,4.31,19.722222,True,False,True,9.78,235095.572605,3.329,1013261.92
+2026-12-04,JMIA,Jumia Technologies AG,Unclassified,4.32,19.337017,True,False,True,14.72,7424763.070538,1.597,32074976.46
+2026-12-04,ALVO,Alvotech Ordinary Shares,Unclassified,4.21,19.263456,True,False,True,6.53,10298924.180332,7.522,43358470.8
+2026-12-04,CABO,"Cable One, Inc.",Unclassified,2.15,18.78453,True,False,True,137.995,1210477.573057,1.955,2602526.78
+2026-12-04,ANVS,"Annovis Bio, Inc.",Unclassified,1.61,18.382353,True,False,True,4.7562,6741685.165249,1.473,10854113.12
+2026-12-04,TMS,Teamshares Inc. Common Stock,Unclassified,4.33,18.306011,True,False,False,13.1999,454471.567359,2.645,1967861.89
+2026-12-04,FSP,Franklin Street Properties Corp,Unclassified,0.445,17.445236,True,False,True,1.01,2043779.882257,2.936,909482.05
+2026-12-04,ADGM,"Adagio Medical Holdings, Inc Common Stock",Unclassified,1.57,17.164179,True,False,True,50.7,238961.507256,1.933,375169.57
+2026-12-04,SPWH,"Sportsman's Warehouse Holdings, Inc.",Unclassified,1.65,17.021277,True,False,True,1.96,1180956.814047,3.879,1948578.74
+2026-12-04,BBCI,Bradbury Capital Inc. Ordinary Shares,Unclassified,4.21,16.944444,True,False,False,15.5,109629.644848,0.616,461540.8
+2026-12-04,FEBO,Fenbo Holdings Limited Class A Ordinary Shares,Unclassified,0.706,16.694215,True,False,False,1.46,135695,,95800.67
+2026-12-04,HXHX,Haoxin Holdings Limited Class A Ordinary Shares,Unclassified,2.48,16.431925,True,False,True,26.46,44538.146732,0.223,110454.6
+2026-12-04,KSCP,"Knightscope, Inc. Class A Common Stock",Unclassified,0.6529,16.422967,True,False,True,5.96,1742926.366891,1.503,1137956.62
+2026-12-04,XPL,Solitario Resources Corp.,Unclassified,0.44,15.942029,True,False,True,0.976,147131.208188,1.203,64737.73
+2026-12-04,SKYE,"Skye Bioscience, Inc. Common Stock",Unclassified,1.795,15.806452,True,False,True,10.3184,117064.815193,0.714,210131.34
+2026-12-04,OFAL,OFA Group Class A Ordinary Shares,Unclassified,2.21,15.706806,True,False,True,90.93,13503347.285426,72.687,29842397.5
+2026-12-04,ONMD,OneMedNet Corp Class A Common Stock,Unclassified,6.625,15.619546,True,False,True,19.8,21193.290271,1.118,140405.55
+2026-12-04,XBP,"XBP Global Holdings, Inc. Common Stock",Unclassified,2.055,15.449438,True,False,True,8.55,92840.0667,6.097,190786.34
+2026-12-04,ASPE,"Aspen Neuroscience, Inc. Common Stock",Unclassified,15.02,15.405302,True,False,False,15.5514,265923.881323,1.002,3994176.7
+2026-12-04,DOCU,"DocuSign, Inc. Common Stock",Unclassified,88.28,15.067779,True,True,True,85.9,10123769.141155,3.942,893726339.78
+2026-12-04,YMAT,"J-Star Holding Co., Ltd. Class A Ordinary Shares",Unclassified,0.448,14.901257,True,False,True,13,9960493.796834,3.025,4462301.22
+2026-12-04,QXL,Quantum X Labs Inc. Common Stock,Unclassified,4.79,14.868106,True,False,False,7.7,18501863.735809,2.957,88623927.29
+2026-12-04,OCGN,"Ocugen, Inc. Common Stock",Unclassified,1.11,14.657577,True,False,True,2.725,15847351.147015,1.534,17590559.77
+2026-12-04,AVZO,"Avenzo Therapeutics, Inc. Common Stock",Unclassified,6.9,14.238411,True,False,False,6.2278,307823.785524,,2123984.12
+2026-12-04,BSEM,"BioStem Technologies, Inc. Common Stock",Unclassified,0.651,13.751529,True,False,False,5.44,187563.054772,0.602,122103.55
+2026-12-04,IPM,Intelligent Protection Management Corp. Common Stock,Unclassified,1.92,13.609467,True,False,True,2.19,49786.1007,,95589.31
+2026-12-04,AMST,Amesite Inc.,Unclassified,0.5195,12.934783,True,False,True,2.75,147422.878303,0.153,76586.19
+2026-12-04,FLWS,1-800-FLOWERS.COM Inc,Unclassified,1.66,12.92517,True,False,True,5.23,592094.112922,1.706,982876.23
+2026-12-04,SXTC,"China SXT Pharmaceuticals, Inc. Class A Ordinary Shares",Unclassified,3.5,12.903226,True,False,True,8375880.0,23594531.106512,95.542,82580858.87
+2026-12-04,ZJYL,JIN MEDICAL INTERNATIONAL LTD. Class A Ordinary Shares,Unclassified,3.83,12.647059,True,False,True,5.4,59934.379533,0.842,229548.67
+2026-12-04,BMGL,Basel Medical Group Ltd Ordinary Shares,Unclassified,0.432,12.5,True,False,True,13.0716,320954.586908,0.063,138652.38
+2026-12-04,MF,MindForge Inc. Class A Ordinary Shares,Unclassified,20.68,12.391304,True,False,False,25.9,20592.402763,0.097,425850.89
+2026-12-04,OBIO,"Orchestra BioMed Holdings, Inc. Ordinary Shares",Unclassified,8.89,12.389381,True,True,True,7.98,1331551.724049,1.898,11837494.83
+2026-12-04,TGL,Treasure Global Inc. Common Stock,Unclassified,4.03,12.256267,True,False,True,1392,70305.578834,0.457,283331.48
+2026-12-04,GIBO,GIBO Holdings Limited Class A Ordinary Shares,Unclassified,73,12.100737,True,False,False,194.905,6058.132474,,442243.67
+2026-12-04,LSTA,"Lisata Therapeutics, Inc. Common Stock",Unclassified,16.25,11.99173,True,False,True,76.05,10932.324543,0.88,177650.27
+2026-12-04,GUER,"Guerrilla RF, Inc. Common Stock",Unclassified,8.41,11.984021,True,False,False,7.65,506933.816783,,4263313.4
+2026-12-04,FPI,Farmland Partners Inc.,Unclassified,10.28,11.860718,True,False,True,13.225,2161219.695664,2.299,22217338.47
+2026-12-04,MOLN,Molecular Partners AG American Depositary Shares,Unclassified,2.7,11.570248,True,False,False,5.36,13296.7516,,35901.23
+2026-12-04,MOBI,"Mobia Medical, Inc. Common Stock",Unclassified,18.18,11.465359,True,False,False,16.5,769283.414128,4.094,13985572.47
+2026-12-04,SCOR,"comScore, Inc. Common Stock",Unclassified,3.5,11.464968,True,False,True,9.3399,42282.594205,0.822,147989.08
+2026-12-04,DWSN,Dawson Geophysical Company New Common Stock,Unclassified,1.76,11.392405,True,False,True,7.85,115392.824053,2.321,203091.37
+2026-12-04,CHPT,"ChargePoint Holdings, Inc.",Unclassified,9.4,11.374408,True,True,True,12.9699,9355426.374457,11.543,87941007.92
+2026-12-04,SNWV,"SANUWAVE Health, Inc. Common Stock",Unclassified,2,11.111111,True,False,True,34.1,14920.254307,0.096,29840.51
+2026-12-04,BRLS,Borealis Foods Inc. Class A Common Shares,Unclassified,0.9545,10.988372,True,False,True,2.58,393,0.076,375.12
+2026-12-04,SGP,"SpyGlass Pharma, Inc. Common Stock",Unclassified,35.3,10.901665,True,False,False,39.92,163563.388412,1.199,5773787.61
+2026-12-04,RGS,Regis Corporation,Unclassified,18.75,10.815603,True,False,True,32,16031.9248,0.473,300598.59
+2026-12-04,VIDA,VIDA Global Inc.,Unclassified,0.61355,10.72911,True,False,False,6.21,124352.3415,1.371,76296.38
+2026-12-04,GTN.A,"Gray Media, Inc. Class A",Unclassified,6.98,10.618067,True,False,False,15.33,30658.3041,2.22,213994.96
+2026-12-04,CLVT,Clarivate Plc,Unclassified,2.3,10.576923,True,False,True,3.82,4112449.916895,1.043,9458634.81
+2026-12-04,IMRN,Immuron Limited American Depositary Shares,Unclassified,1.05,10.514683,True,False,True,1.99,15581.9724,0.771,16361.07
+2026-12-04,PMEC,Primech Holdings Ltd. Ordinary Shares,Unclassified,0.339,10.423453,True,False,True,1.16,30393.0909,0.132,10303.26
+2026-12-04,YRD,Yiren Digital Ltd.,Unclassified,0.3599,10.26348,True,False,True,4.6,34945.742628,0.168,12576.97
+2026-12-04,GDEV,GDEV Inc. Ordinary Shares,Unclassified,7.71,10.142857,True,False,False,23.7335,3844.83079,,29643.65
+2026-12-04,GORO,Goldgroup Mining Inc.,Unclassified,3.08,10.0,True,False,True,7.48,440386.591382,0.604,1356390.7
+2026-12-04,SI,"Shoulder Innovations, Inc.",Unclassified,26.55,9.937888,True,True,True,25.06,772707.098739,3.97,20515373.47
+2026-12-04,HCWB,HCW Biologics Inc. Common Stock,Unclassified,0.885,9.924233,True,False,True,23.94,126104.679735,2.982,111602.64
+2026-12-04,FCUV,Focus Universal Inc. Common Stock,Unclassified,3.88,9.915014,True,False,True,158.4,120133.341377,0.018,466117.36
+2026-12-04,KXIN,Kaixin Holdings Ordinary Shares,Unclassified,3.44,9.904153,True,False,True,330,114412.040533,0.1,393577.42
+2026-12-04,NXTC,"NextCure, Inc. Common Stock",Unclassified,8.24,9.866667,True,False,True,14.65,31401.63453,0.812,258749.47
+2026-12-04,GPRO,"GoPro, Inc.",Unclassified,0.56,9.760878,True,False,True,2.05,31265353.15107,4.092,17508597.76
+2026-12-04,DSC,DSC Holdings Ltd. American Depositary Shares,Unclassified,2.195,9.75,True,False,False,16.35,30725.7908,1.397,67443.11
+2026-12-04,QNRX,"Quoin Pharmaceuticals, Ltd. American Depositary Shares",Unclassified,4.8,9.669165,True,False,True,15.45,22975.6237,0.563,110282.99
+2026-12-04,VSXY,Victorias Secret & Co.,Unclassified,75.92,9.61594,True,False,False,116.3199,4255032.559001,2.021,323042071.88
+2026-12-04,UP,Wheels Up Experience Inc.,Unclassified,1.38,9.52381,True,False,True,24.372,282188.162754,2.091,389419.66
+2026-12-04,BV,"BrightView Holdings, Inc. Common Stock",Unclassified,10.26,9.498399,True,False,True,15,3891209.829242,2.504,39923812.85
+2026-12-04,OKYO,OKYO Pharma Limited Ordinary Shares,Unclassified,2.03,9.139785,True,False,True,3.2,249224.837502,0.773,505926.42
+2026-12-04,ECX,ECARX Holdings Inc. Class A Ordinary shares,Unclassified,0.951,9.034625,True,False,True,2.2,1349134.548898,0.892,1283026.96
+2026-12-04,MRDN,Meridian Holdings Inc. Common Stock,Unclassified,5.81,9.005629,True,False,False,16.0895,120291.2802,2.494,698892.34
+2026-12-04,ARKR,Ark Restaurants Corp,Unclassified,4.6,9.004739,True,False,False,9.5,152692.60442,,702385.98
+2026-12-04,FRSX,Foresight Autonomous Holdings Ltd. American Depositary Shares,Unclassified,0.3883,8.950617,True,False,True,5.7,30857.989092,0.789,11982.16
+2026-12-04,KPRX,"Kiora Pharmaceuticals, Inc. Common Stock",Unclassified,0.94,8.947612,True,False,True,2.91,52198.80959,0.719,49066.88
+2026-12-04,SUPV,Grupo Supervielle S.A.,Unclassified,4.98,8.733624,True,False,True,12.63,1259288.020309,1.509,6271254.34
+2026-12-04,VESI,"Vesicor Therapeutics Holdings, Inc. Class A Common Stock",Unclassified,0.9525,8.720466,True,False,False,2,1936798.9135,,1844800.97
+2026-12-04,IRLA,IRulya Therapeutics Inc. Common Stock,Unclassified,53.25,8.673469,True,False,False,50.56,123712.439712,0.925,6587687.41
+2026-12-04,SMRT,"SmartRent, Inc.",Unclassified,1.76,8.641975,True,False,True,2.2,2362735.942227,1.75,4158415.26
+2026-12-04,IHT,InnSuites Hospitality Trust,Unclassified,0.9798,8.625277,True,False,True,1.9,26212.5929,0.375,25683.1
+2026-12-04,TANH,Tantech Holdings Ltd. Class A Common Shares,Unclassified,48.8,8.58923,True,False,True,56.51,9794.852103,0.07,477988.78
+2026-12-04,PCT,"PureCycle Technologies, Inc. Common stock",Unclassified,2.03,8.55615,True,False,True,14.195,7792611.147131,0.932,15819000.63
+2026-12-04,CURR,Currenc Group Inc. Ordinary Shares,Unclassified,2.43,8.482143,True,False,True,5.08,1638083.457548,2.682,3980542.8
+2026-12-04,IVVD,"Invivyd, Inc. Common Stock",Unclassified,0.7376,8.470588,True,False,True,3.01,9734076.922135,1.066,7179855.14
+2026-12-04,ODYS,Odysight.ai Inc. Common Stock,Unclassified,2.05,8.465608,True,False,True,11.3,5658.8199,0.166,11600.58
+2026-12-04,AMRO,Amaero Inc. Common Stock,Unclassified,6.24,8.333333,True,False,False,8.639,185339.351023,2.421,1156517.55
+2026-12-04,FTNT,"Fortinet, Inc.",Unclassified,178.25,8.305991,True,False,True,197.13,9789512.194344,1.798,1744980548.64
+2026-12-04,AREC,AMERICAN RESOURCES CORP,Unclassified,1.7,8.280255,True,False,True,4.8,2576531.610422,0.867,4380103.74
+2026-12-04,CLAR,Clarus Corporation Common Stock,Unclassified,4.72,8.256881,True,False,True,5.395,525619.75641,1.235,2480925.25
+2026-12-04,EXYN,"Exyn Technologies, Inc. Common Stock",Unclassified,0.9356,8.21189,True,False,False,7.2,255032.37375,2.009,238608.29
+2026-12-04,TTAN,"ServiceTitan, Inc. Class A Common Stock",Unclassified,77.08,8.076276,True,False,True,111.36,2357946.982779,1.76,181750553.43
+2026-12-04,AMBO,Ambow Education Holding Ltd. American Depository Shares (each representing twenty (20) Class A Ordinary Shares),Unclassified,2.28,8.056872,True,False,True,4.5,11721.275,,26724.51
+2026-12-04,LINK,"Interlink Electronics, Inc. Common Stock",Unclassified,4.5,8.043217,True,False,True,6.5,107557.186957,1.894,484007.34
+2026-12-04,LYEL,"Lyell Immunopharma, Inc. Common Stock",Unclassified,16.96,8.025478,True,False,True,45,277791.275233,1.127,4711340.03
+2026-12-04,RHLD,"Resolute Holdings Management, Inc.",Unclassified,169.31,8.012759,True,False,True,236.19,121532.584685,0.822,20576681.91
+2026-12-04,FLNA,"Filana Therapeutics, Inc. Common Stock",Unclassified,0.9561,7.948515,True,False,False,2.2665,562717.136507,0.921,538013.85
+2026-12-04,SUJA,"Suja Life, Inc. Class A Common Stock",Unclassified,6,7.913669,True,False,False,18.48,130710.219091,0.563,784261.31
+2026-12-04,RNXT,"RenovoRx, Inc. Common Stock",Unclassified,0.94,7.897153,True,False,True,2.59,340390.556281,0.648,319967.12
+2026-12-04,WLTH,Wealthfront Corporation Common Stock,Unclassified,10.31,7.845188,True,False,True,14.88,4094889.932004,2.747,42218315.2
+2026-12-04,ZKH,"ZKH Group Limited American Depositary Shares, each representing thirty-five (35) Class A Ordinary Shares",Unclassified,2.34,7.834101,True,False,True,3.9,219135.353425,0.919,512776.73
+2026-12-04,SIF,"SIFCO Industries, Inc.",Unclassified,17.37,7.821229,True,False,True,28.995,62359.3339,0.666,1083181.63
+2026-12-04,SILC,Silicom Ltd,Unclassified,40.97,7.815789,True,False,True,63,908065.003012,3.437,37203423.17
+2026-12-04,SLBT,SL Science Holding Limited Ordinary Shares,Unclassified,0.5,7.758621,True,False,False,14.5,52351.5748,0.53,26175.79
+2026-12-04,OPRT,Oportun Financial Corporation Common Stock,Unclassified,11.39,7.757805,True,False,True,13.335,494448.709779,0.919,5631770.8
+2026-12-04,LUD,Luda Technology Group Limited,Unclassified,4.32,7.730673,True,False,False,11.88,8878.270306,,38354.13
+2026-12-04,NIXX,"Nixxy, Inc. Common Stock",Unclassified,2.585,7.708333,True,False,True,35,18448.507449,0.63,47689.39
+2026-12-04,HIT,"Health In Tech, Inc. Class A Common Stock",Unclassified,0.27,7.698444,True,False,True,2.1,4545815.4331,32.745,1227370.17
+2026-12-04,PPHC,"Public Policy Holding Company, Inc. Common Stock",Unclassified,10.4,7.549121,True,False,False,15.15,202045.6791,1.632,2101275.06
+2026-12-04,AMC,"AMC ENTERTAINMENT HOLDINGS, INC.",Unclassified,3.29,7.51634,True,False,True,3.77,26676574.804916,1.241,87765931.11
+2026-12-04,HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd. Ordinary Shares",Unclassified,3.01,7.5,True,False,True,519.8,75616.89837,0.073,227606.86
+2026-12-04,PHR,"Phreesia, Inc.",Unclassified,11.08,7.468477,True,False,True,21.24,1234677.00072,1.547,13680221.17
+2026-12-04,ZDAI,"DirectBooking Technology Co., Ltd. Class A Ordinary Shares",Unclassified,1.44,7.462687,True,False,True,12,3663.1237,0.313,5274.9
+2026-12-04,BH.A,Biglari Holdings Inc. Class A Common Stock,Unclassified,2030.83,7.451891,True,False,True,2513,18178.021931,1.01,36916472.28
+2026-12-04,BBW,"Build-A-Bear Workshop, Inc.",Unclassified,19.13,7.411567,True,False,True,72.19,1751868.504626,3.053,33513244.49
+2026-12-04,CARL,"Carlsmed, Inc. Common Stock",Unclassified,25.7,7.396573,True,True,True,24.18,342657.109709,1.301,8806287.72
+2026-12-04,OGEN,Oragenics Inc.,Unclassified,0.125,7.388316,True,False,True,1.11,860883.071662,0.297,107610.38
+2026-12-04,AGL,"agilon health, inc.",Unclassified,106.15,7.384927,True,False,True,133.04,306305.163569,1.147,32514293.11
+2026-12-04,WNW,Meiwu Technology Company Limited Ordinary Shares,Unclassified,2.63,7.346939,True,False,True,1352,109398.028413,3.545,287716.81
+2026-12-04,AKAM,Akamai Technologies Inc,Unclassified,108.82,7.275237,True,False,True,165.45,9072985.440484,1.183,987322275.63
+2026-12-04,TYRA,"Tyra Biosciences, Inc. Common Stock",Unclassified,26.91,7.211155,True,False,True,40.65,1617206.020354,2.793,43519014.01
+2026-12-04,PUBM,"PubMatic, Inc. Class A Common Stock",Unclassified,21.51,7.174888,True,False,True,21.69,945369.680213,0.991,20334901.82
+2026-12-04,BMRA,BIOMERICA INC,Unclassified,1.285,7.083333,True,False,True,2.935,7451.1718,0.544,9574.76
+2026-12-04,AZR,"Azora Therapeutics, Inc. Common Stock",Unclassified,4.55,7.058824,True,False,False,4.97,255731.494921,4.429,1163578.3
+2026-12-04,EZGO,EZGO Technologies Ltd. Ordinary Shares,Unclassified,5.63,7.034221,True,False,True,1345.5,2959926.368559,0.495,16664385.45
+2026-12-04,TZOO,Travelzoo Common Stock,Unclassified,5.67,6.981132,True,False,True,12.39,121165.895089,1.916,687010.63
+2026-12-04,RMCF,"Rocky Mountain Chocolate Factory, Inc. Common Stock",Unclassified,0.7867,6.94671,True,False,True,2.99,119992.749337,2.149,94398.3
+2026-12-04,ETON,"Eton Pharmaceutcials, Inc. Common Stock",Unclassified,72.16,6.919544,True,True,True,70.64,1470844.783148,1.999,106136159.55
+2026-12-04,SPRY,"ARS Pharmaceuticals, Inc. Common Stock",Unclassified,3.71,6.916427,True,False,True,13.15,1302127.574379,0.513,4830893.3
+2026-12-04,IH,"iHuman Inc. American depositary shares, each representing five Class A ordinary shares",Unclassified,0.9568,6.905028,True,False,True,2.74,26300.763306,2.958,25164.57
+2026-12-04,DFTX,"Definium Therapeutics, Inc. Common Shares",Unclassified,35.81,6.831742,True,False,False,49.7,2386274.339886,1.284,85452484.11
+2026-12-04,IDAI,T Stamp Inc. Class A Common Stock,Unclassified,3.13,6.825939,True,False,True,4.63,384818.877468,12.014,1204483.09
+2026-12-04,AACG,ATA Creativity Global American Depositary Shares,Unclassified,0.4983,6.748072,True,False,True,1.48,31082,0.073,15488.16
+2026-12-04,IMC,IMC Rare Earths Ltd,Unclassified,9.37,6.719818,True,False,False,12.1,38362.388125,0.943,359455.58
+2026-12-04,EMBC,Embecta Corp. Common Stock,Unclassified,7.705,6.717452,True,False,True,13.445,938016.264214,0.742,7227415.32
+2026-12-04,DTST,Data Storage Corporation Common Stock,Unclassified,2.24,6.666667,True,False,True,5.1499,30107.0844,1.096,67439.87
+2026-12-04,LRE,"Lead Real Estate Co., Ltd American Depositary Shares",Unclassified,0.64,6.666667,True,False,False,1.82,760162.8119,,486504.2
+2026-12-04,CSTE,Caesarstone Ltd.,Unclassified,1.3,6.557377,True,False,True,3.84,183379.514051,1.231,238393.37
+2026-12-04,INSP,"Inspire Medical Systems, Inc.",Unclassified,60.31,6.535948,True,False,True,147.03,632908.509874,1.049,38170712.23
+2026-12-04,GOW,GOWell Energy Technology Ordinary shares,Unclassified,2.397,6.533333,True,False,False,4.92,8131.0489,0.241,19490.12
+2026-12-04,CNSP,"CNS Pharmaceuticals, Inc. Common Stock",Unclassified,4.485,6.532067,True,False,True,10.54,6136.745663,0.695,27523.3
+2026-12-04,EDSA,"Edesa Biotech, Inc. Common Shares",Unclassified,2.62,6.504065,True,False,True,20.32,143469.264996,0.031,375889.47
+2026-12-04,FTCI,"FTC Solar, Inc. Common Stock",Unclassified,0.99,6.474511,True,False,True,12.75,429995.175864,0.588,425695.22
+2026-12-04,INKT,"MiNK Therapeutics, Inc. Common Stock",Unclassified,9.07,6.455399,True,False,True,16.9267,14981.591758,0.878,135883.04
+2026-12-04,YHC,LQR House Inc. Common Stock,Unclassified,1.82,6.432749,True,False,True,119,14745,0.646,26835.9
+2026-12-04,NSRX,Nasus Pharma Ltd.,Unclassified,2.66,6.4,True,False,True,9.5,1765.9991,0.12,4697.56
+2026-12-04,EFOR,"Everforth, Inc.",Unclassified,38.77,6.394072,True,False,False,43.74,515719.349716,0.972,19994439.19
+2026-12-04,SRTM,Stratum Holdings Corp. Common Stock,Unclassified,0.1649,6.387097,True,False,False,6.12,105669714.018209,14.954,17424935.84
+2026-12-04,JFIN,Jiayin Group Inc. American Depositary Shares,Unclassified,1.255,6.355932,True,False,True,7.32,68099.953049,2.458,85465.44
+2026-12-04,DEFT,"Defi Technologies, Inc.",Unclassified,0.3138,6.336835,True,False,True,1.29,1679621.428878,0.601,527065.2
+2026-12-04,MGRX,"Mangoceuticals, Inc. Common Stock",Unclassified,0.2349,6.289593,True,False,True,1.38,333423.921774,0.376,78321.28
+2026-12-04,USNA,USANA Health Sciences Inc,Unclassified,13.7,6.283941,True,False,True,23.59,412970.664601,2.283,5657698.11
+2026-12-04,OPAL,OPAL Fuels Inc. Class A Common Stock,Unclassified,0.8871,6.239521,True,False,True,2.87,432795.960383,0.904,383933.3
+2026-12-04,PALI,"Palisade Bio, Inc. Common Stock",Unclassified,1.37,6.20155,True,False,True,2.855,3728114.305988,1.574,5107516.6
+2026-12-04,NVX,NOVONIX Limited American Depository Shares,Unclassified,2.24,6.161137,True,False,True,16.15,23397.174108,1.112,52409.67
+2026-12-04,DRIO,DarioHealth Corp. Common Stock,Unclassified,2.07,6.153846,True,False,True,13.645,42162.611041,0.573,87276.6
+2026-12-04,VLGEA,Village Super Market,Unclassified,35.35,6.124287,True,False,True,48.205,110823.265249,1.221,3917602.43
+2026-12-04,PBLS,"Parabilis Medicines, Inc. Common Stock",Unclassified,41.88,6.105903,True,False,False,42.485,813961.843736,1.164,34088722.02
+2026-12-04,OCS,Oculis Holding AG Ordinary shares,Unclassified,9.04,6.103286,True,False,True,34.475,991825.964702,3.369,8966106.72
+2026-12-04,PACS,"PACS Group, Inc.",Unclassified,49.79,6.094183,True,False,True,51.68,769617.156711,0.943,38319238.23
+2026-12-04,SCNI,Scinai Immunotherapeutics Ltd. American Depositary Shares,Unclassified,1.57,6.081081,True,False,True,52,28336.5,0.192,44488.31
+2026-12-04,LAB,Standard BioTools Inc. Common Stock,Unclassified,21.11,6.080402,True,False,True,60.2,176386.256943,3.209,3723513.88
+2026-12-04,BH,Biglari Holdings Inc. Class B Common Stock,Unclassified,408.34,6.067848,True,False,True,483.6,60281.506482,0.966,24615350.36
+2026-12-04,CIX,Comp X International Inc.,Unclassified,48.44,6.065251,True,False,True,50.385,12735.523301,0.652,616908.75
+2026-12-04,PLSE,"Pulse Biosciences, Inc Common Stock (DE)",Unclassified,50.44,6.055509,True,False,True,58.94,416917.95301,1.103,21029341.55
+2026-12-04,AUXX,Gold X2 Mining Inc.,Unclassified,3.485,5.927052,True,False,False,8.14,22137.566759,0.57,77149.42
+2026-12-04,NUVB,Nuvation Bio Inc.,Unclassified,5.55,5.916031,True,False,True,9.75,9531496.687984,1.622,52899806.62
+2026-12-04,RTSN,"Retension Pharmaceuticals, Inc. Common Stock",Unclassified,12.05,5.887522,True,False,False,18.64,35120.5836,0.269,423203.03
+2026-12-04,ULTA,"Ulta Beauty, Inc. Common Stock",Unclassified,673.89,5.88263,True,False,True,714.9699,1123300.52466,2.342,756980990.56
+2026-12-04,LU,"Lufax Holding Ltd. American Depositary Shares, (each representing twenty (20) Ordinary Shares)",Unclassified,7.94,5.866667,True,False,True,32.1,403750.965643,0.958,3205782.67
+2026-12-04,TCRT,"Alaunos Therapeutics, Inc. Common Stock",Unclassified,2.54,5.833333,True,False,True,4.5,353949.942053,4.427,899032.85
+2026-12-04,F,Ford Motor Company,Unclassified,11.98,5.830389,True,False,True,17.78,76682772.208534,1.555,918659611.06
+2026-12-04,HOST,Host Digital Inc.,Unclassified,2,5.820106,True,False,False,9.07,20953.112762,0.37,41906.23
+2026-12-04,XWEL,"XWELL, Inc. Common Stock",Unclassified,0.529,5.8,True,False,True,2.2,34010.7079,0.557,17991.66
+2026-12-04,ODTX,"Odyssey Therapeutics, Inc. Common Stock",Unclassified,22.47,5.79096,True,False,False,29.05,176752.685826,0.476,3971632.85
+2026-12-04,PD,"PagerDuty, Inc.",Unclassified,15.54,5.786249,True,False,True,18.06,3152052.431186,2.231,48982894.78
+2026-12-04,TPB,"Turning Point Brands, Inc.",Unclassified,52.97,5.749651,True,False,True,146.9,439238.987802,0.84,23266489.18
+2026-12-04,MNY,MoneyHero Limited Class A Ordinary Shares,Unclassified,0.592,5.714286,True,False,True,1.55,72612,3.894,42986.3
+2026-12-04,SKYX,SKYX Platforms Corp. Common Stock,Unclassified,0.6373,5.688226,True,False,True,3.29,409113.212629,0.399,260727.85
+2026-12-04,COO,"The Cooper Companies, Inc. Common Stock",Unclassified,61.06,5.676705,True,False,True,89.83,5350423.836437,1.663,326696879.45
+2026-12-04,CGTL,Creative Global Technology Holdings Limited Class A Ordinary Shares,Unclassified,1.78,5.637982,True,False,True,96,8582.2546,1.666,15276.41
+2026-12-04,UG,"United-Guardian, Inc.",Unclassified,8.26,5.626598,True,False,True,9.95,17229.962362,0.674,142319.49
+2026-12-04,GT,Goodyear Tire & Rubber,Unclassified,3.49,5.597579,True,False,True,10.62,16757918.550553,1.336,58485135.74
+2026-12-04,PEPG,PepGen Inc. Common Stock,Unclassified,4.435,5.595238,True,False,True,7.8,1506508.500291,0.169,6681365.2
+2026-12-04,VOR,Vor Biopharma Inc. Common Stock,Unclassified,22.84,5.545287,True,False,True,26,2099921.619739,1.757,47962209.79
+2026-12-04,DTCX,"Datacentrex, Inc. Common Stock",Unclassified,0.9075,5.523256,True,False,False,4.9845,47267.558498,0.373,42895.31
+2026-12-04,ENHA,Enhanced Group Inc.,Unclassified,7.07,5.522388,True,False,False,101.7,76177.056937,0.868,538571.79
+2026-12-04,MTR,Mesa Royalty Trust,Unclassified,2.55,5.520152,True,False,True,5.83,7644.9053,0.79,19494.51
+2026-12-04,AMN,AMN Healthcare Services,Unclassified,36.11,5.492258,True,False,True,49.62,561325.08649,0.72,20269448.87
+2026-12-04,QH,Quhuo Limited Class A Ordinary Shares,Unclassified,3.5,5.46616,True,False,False,12.81,8542.248304,,29897.87
+2026-12-04,CDLX,"Cardlytics, Inc. Common Stock",Unclassified,1.255,5.462185,True,False,True,15.55,12161.922388,0.249,15263.21
+2026-12-04,CALY,Callaway Golf Company,Unclassified,18.22,5.439815,True,False,False,20.28,3965023.224018,2.109,72242723.14
+2026-12-04,MTA,Metalla Royalty & Streaming Ltd.,Unclassified,7.39,5.420827,True,False,True,11.6,564408.459529,1.058,4170978.52
+2026-12-04,NAMM,Namib Minerals Ordinary Shares,Unclassified,0.7196,5.420451,True,False,True,7.42,264954.943714,0.801,190661.58
+2026-12-04,CLRO,"ClearOne, Inc. Common Stock",Unclassified,4.09,5.412371,True,False,True,16.5,84044.334547,0.03,343741.33
+2026-12-04,NLST,"Netlist, Inc. Common Stock",Unclassified,5.65,5.410448,True,False,False,5.98,2332332.759904,,13177680.09
+2026-12-04,GTEC,Greenland Technologies Holding Corporation Class A Ordinary Shares,Unclassified,0.3962,5.344323,True,False,True,1.61,69329.1528,0.248,27468.21
+2026-12-04,MYSE,"Myseum.AI, Inc. Common Stock",Unclassified,0.7373,5.313527,True,False,True,5.7699,505221.4256,13.401,372499.76
+2026-12-04,MNTN,"MNTN, Inc.",Unclassified,5.55,5.313093,True,False,True,13.66,1322726.47418,0.618,7341131.93
+2026-12-04,AGEN,Agenus Inc.,Unclassified,7.59,5.270458,True,False,True,10.31,1132313.407589,1.508,8594258.76
+2026-12-04,ARTL,"Artelo Biosciences, Inc. Common Stock",Unclassified,1.8,5.263158,True,False,True,179.1891,49698.831581,0.99,89457.9
+2026-12-04,TLS,Telos Corporation Common Stock,Unclassified,10,5.263158,True,True,True,9.79,1082615.335183,0.711,10826153.35
+2026-12-04,ALG,"Alamo Group, Inc.",Unclassified,151.48,5.260232,True,False,True,219.88,321734.517673,1.853,48736344.74
+2026-12-04,CHRS,"Coherus Oncology, Inc. Common Stock",Unclassified,0.5348,5.254871,True,False,True,2.6158,1737536.309464,0.496,929234.42
+2026-12-04,OOMA,"Ooma, Inc. Common Stock",Unclassified,19.67,5.243446,True,False,True,26.19,319146.572645,1.161,6277613.08
+2026-12-04,IMA,"ImageneBio, Inc. Common Stock",Unclassified,4.23,5.223881,True,False,True,7.6,5459.1907,0.276,23092.38
+2026-12-04,LITS,"Lite Strategy, Inc. Common Stock",Unclassified,0.775,5.19886,True,False,True,1.86,221527.988386,0.839,171684.19
+2026-12-04,ATCX,Atlas Critical Minerals Corporation Common Stock,Unclassified,1.62,5.194805,True,False,False,14.01,28964.231028,3.227,46922.05
+2026-12-04,ASTH,Astrana Health Inc. Common Stock,Unclassified,32.62,5.191874,True,False,True,51.6,381692.856407,0.904,12450820.98
+2026-12-04,LOMA,"Loma Negra Compañía Industrial Argentina Sociedad Anónima American Depositary Shares (ADSs), each representing five ordinary shares",Unclassified,9.53,5.187638,True,False,True,13.1999,704420.470611,1.527,6713127.08
+2026-12-04,ABSI,Absci Corporation Common Stock,Unclassified,11.16,5.183789,True,False,True,12.5449,4279859.835668,0.857,47763235.77
+2026-12-04,ZIP,"ZipRecruiter, Inc.",Unclassified,6.7,5.180534,True,False,True,6.99,1017831.099299,0.721,6819468.37
+2026-12-04,AZI,Autozi Internet Technology (Global) Ltd. Class A Ordinary Shares,Unclassified,0.2726,5.169753,True,False,True,46,428426.2078,0.121,116788.98
+2026-12-04,WETO,Wetour Robotics Limited Ordinary Shares,Unclassified,0.5929,5.142756,True,False,True,139.99,2125774.327553,0.092,1260371.6
+2026-12-04,QTTB,Q32 Bio Inc. Common Stock,Unclassified,11.88,5.132743,True,False,True,23.5699,370803.659291,1.045,4405147.47
+2026-12-04,SIEB,Siebert Financial Corp,Unclassified,1.85,5.113636,True,False,True,4.1448,6507.3395,0.331,12038.58
+2026-12-04,KLRS,"Kalaris Therapeutics, Inc. Common Stock",Unclassified,1.24,5.084746,True,False,True,11.88,354680.620917,1.498,439803.97
+2026-12-04,HKPD,"Cellyan Biotechnology Co., Ltd Class A Ordinary Shares",Unclassified,1.45,5.072464,True,False,True,18,34127,0.8,49484.15
+2026-12-04,QDEL,QuidelOrtho Corporation Common Stock,Unclassified,8.92,5.064782,True,False,True,35.575,1883996.055525,0.738,16805244.82
+2026-12-04,ADRX,"ADARx Pharmaceuticals, Inc. Common Stock",Unclassified,16.6,5.063291,True,False,False,23.21,340053.406579,0.651,5644886.55
+2026-12-04,AVAH,Aveanna Healthcare Holdings Inc. Common Stock,Unclassified,12.87,5.061224,True,False,True,14.71,2928435.595835,1.353,37688966.12
+2026-12-04,IZEA,"IZEA Worldwide, Inc. Common Stock",Unclassified,2.7,5.058366,True,False,True,5.08,110008.178249,1.471,297022.08
+2026-12-04,HRB,"H&R Block, Inc.",Unclassified,49.08,5.05137,True,False,True,58.67,2583199.231643,1.434,126783418.29
+2026-12-04,CLWT,Euro Tech Holdings Co Ltd. New,Unclassified,1.25,5.042017,True,False,True,2.68,8939.447,0.475,11174.31
+2026-12-04,NWGL,CL Workshop Group Limited American Depositary Shares,Unclassified,2.5,5.042017,True,False,True,158.4,167670.0649,0.054,419175.16
+2026-12-04,REED,"Reed's, Inc.",Unclassified,1.67,5.031447,True,False,True,5.97,16663.768059,0.295,27828.49
+2026-12-04,CMPR,Cimpress PLC Ordinary Shares (Ireland),Unclassified,55.98,5.028143,True,False,True,106.575,152290.722677,0.527,8525234.66
+2026-12-04,ATEX,Anterix Inc. Common Stock,Unclassified,115.06,5.010496,True,True,True,113.39,368806.691511,1.114,42434897.93
+2026-12-04,RIBB,Ribbon Acquisition Corp Class A Ordinary Shares,Unclassified,8.61,5.0,True,False,False,18.47,348.069941,,2996.88
+2026-12-04,KRSA,"Korsana Biosciences, Inc. Common Stock",Unclassified,45.09,4.982538,True,False,False,48.1,332124.766199,1.174,14975505.71
+2026-12-04,NDRA,ENDRA Life Sciences Inc. Common Stock,Unclassified,3.8,4.972376,True,False,True,6.75,9277.881258,0.861,35255.95
+2026-12-04,CURX,Curanex Pharmaceuticals Inc Common Stock,Unclassified,4.11,4.954035,True,False,True,13.332,1605.05,0.324,6596.76
+2026-12-04,FTLF,"FitLife Brands, Inc. Common Stock",Unclassified,6.36,4.950495,True,False,True,18.5,4905.5416,0.313,31199.24
+2026-12-04,HYFM,"Hydrofarm Holdings Group, Inc. Common Stock",Unclassified,0.552,4.942966,True,False,True,3.2,33443.831273,0.514,18460.99
+2026-12-04,NP,Neptune Insurance Holdings Inc.,Unclassified,27.39,4.942529,True,False,True,35.15,3476658.223413,4.795,95225668.74
+2026-12-04,ARAY,Accuray Incorporated,Unclassified,5.95,4.938272,True,False,True,45.2,161764.868752,0.941,962500.97
+2026-12-04,NRDS,"NerdWallet, Inc. Class A Common Stock",Unclassified,7.88,4.926764,True,False,True,15.87,911114.770175,0.796,7179584.39
+2026-12-04,PRAA,"PRA Group, Inc.",Unclassified,11.32,4.911956,True,False,True,22.55,394387.90994,0.437,4464471.14
+2026-12-04,PRPL,"Purple Innovation, Inc. Common Stock",Unclassified,0.97,4.876203,True,False,True,21.7475,54224.298296,0.957,52597.57
+2026-12-04,MBRX,"Moleculin Biotech, Inc.",Unclassified,7.57,4.847645,True,False,True,159.6,21763.949359,0.491,164753.1
+2026-12-04,CNTX,Context Therapeutics Inc. Common Stock,Unclassified,0.205,4.805726,True,False,True,3.62,609164.316542,0.626,124878.68
+2026-12-04,GNLX,Genelux Corporation Common Stock,Unclassified,2.51,4.80167,True,False,True,5.0201,207572.0083,0.654,521005.74
+2026-12-04,RDWR,Radware Ltd.,Unclassified,42.65,4.791155,True,True,True,41.49,730385.282126,1.621,31150932.28
+2026-12-04,STHO,Star Holdings Shares of Beneficial Interest,Unclassified,7.44,4.788732,True,False,True,9.94,14036.1569,0.479,104429.01
+2026-12-04,OPNW,"OpenWorld, Inc. Common Stock",Unclassified,0.4599,4.76082,True,False,False,8.18,103605.5152,0.336,47648.18
+2026-12-04,RWT,"Redwood Trust, Inc.",Unclassified,2.65,4.743083,True,False,True,6.97,4819674.646714,1.092,12772137.81
+2026-12-04,CMC,Commercial Metals Company,Unclassified,61.81,4.727211,True,False,True,84.87,928649.893217,0.904,57399849.9
+2026-12-04,MYSZ,"My Size, Inc",Unclassified,0.8074,4.721141,True,False,True,9.7592,135651.290601,0.991,109524.85
+2026-12-04,LFST,"LifeStance Health Group, Inc. Common Stock",Unclassified,14.43,4.716981,True,False,True,15.66,8912689.8629,0.732,128610114.72
+2026-12-04,BYAH,"Park Ha Biological Technology Co., Ltd. Ordinary Shares",Unclassified,2.23,4.694836,True,False,True,92.6,416820.611341,0.145,929509.96
+2026-12-04,FINV,"FinVolution Group American depositary shares, each representing five Class A ordinary shares",Unclassified,2.92,4.659498,True,False,True,6.39,1343841.157157,1.03,3924016.18
+2026-12-04,XRX,Xerox Holdings Corporation Common Stock,Unclassified,0.6701,4.654068,True,False,True,3.78,6944679.139381,0.672,4653629.49
+2026-12-04,HELP,Helus Pharma Inc. Common Stock,Unclassified,8.77,4.653938,True,False,False,15.15,1692357.473048,0.591,14841975.04
+2026-12-04,TCBS,"Texas Community Bancshares, Inc. Common Stock",Unclassified,18.48,4.643262,True,False,False,20,53397.3804,,986783.59
+2026-12-04,RBLX,Roblox Corporation,Unclassified,59.74,4.623468,True,False,True,99.98,10592159.5145,1.154,632775609.4
+2026-12-04,AWRE,Aware Inc,Unclassified,0.9404,4.605117,True,False,True,2.3134,75591.5237,1.338,71086.27
+2026-12-04,SONM,"DNA X, Inc. Common Stock",Unclassified,1.8201,4.603448,True,False,True,7.9699,6484.523717,0.497,11802.48
+2026-12-04,FORR,Forrester Research Inc,Unclassified,10.68,4.60333,True,False,True,12.75,108324.819204,1.251,1156909.07
+2026-12-04,MAMO,Massimo Group Common Stock,Unclassified,0.91,4.597701,True,False,True,5.59,20899.185586,0.802,19018.26
+2026-12-04,OMCL,Omnicell Inc,Unclassified,34.16,4.592774,True,False,True,55,708710.29457,1.226,24209543.66
+2026-12-04,NVNO,enVVeno Medical Corporation Common Stock,Unclassified,5.825,4.578097,True,False,True,14.0962,7068.586916,0.676,41174.52
+2026-12-04,SBAC,SBA Communications Corp,Unclassified,181.7,4.57554,True,False,True,224.46,796617.734228,0.88,144745442.31
+2026-12-04,GENI,Genius Sports Limited,Unclassified,5.72,4.570384,True,False,True,11.47,8139429.96184,1.021,46557539.38
+2026-12-04,DOCS,"Doximity, Inc.",Unclassified,29.31,4.566536,True,False,True,51.4,1637556.71369,0.763,47996787.28
+2026-12-04,INNV,InnovAge Holding Corp. Common Stock,Unclassified,10.08,4.564315,True,False,True,12.64,521682.225168,1.351,5258556.83
+2026-12-04,PSNYW,Polestar Automotive Holding UK PLC Class C-1 ADS (ADW),Unclassified,2.98,4.561404,True,False,True,9.075,8369.166666,0.054,24940.12
+2026-12-04,PLYX,"Polaryx Therapeutics, Inc. Common Stock",Unclassified,1.38,4.545455,True,False,False,48.91,17931.6225,0.66,24745.64
+2026-12-04,HAO,Haoxi Health Technology Limited Class A Ordinary Shares,Unclassified,1.87,4.5452,True,False,True,4352,163442.4,2.152,305637.29
+2026-12-04,ALPS,ALPS Group Inc Ordinary Share,Unclassified,0.5,4.536902,True,False,True,6.95,274482.108799,4.46,137241.05
+2026-12-04,RENX,RenX Enterprises Corp. Common Stock,Unclassified,0.8154,4.525061,True,False,False,7,98286.1626,1.154,80142.54
+2026-12-04,BAH,Booz Allen Hamilton Holding Corporation,Unclassified,102.49,4.517642,True,False,True,109.1,4294194.087063,2.332,440111951.98
+2026-12-04,KRT,Karat Packaging Inc. Common Stock,Unclassified,36.65,4.505275,True,False,True,56.0614,252309.780442,0.782,9247153.45
+2026-12-04,COSM,Cosmos Holdings Inc. Common Stock,Unclassified,3.02,4.49827,True,False,True,11.8,221356.2529,1.289,668495.88
+2026-12-04,DRUG,Bright Minds Biosciences Inc. Common Stock,Unclassified,34.5,4.482132,True,False,True,123.75,326546.20286,1.656,11265844.0
+2026-12-04,BHM,"Bluerock Homes Trust, Inc.",Unclassified,7.94,4.473684,True,False,True,13.3,9261.4314,,73535.77
+2026-12-04,NNBR,NN Inc,Unclassified,3.51,4.464286,True,False,True,4.79,1856592.477301,0.967,6516639.6
+2026-12-04,WAY,Waystar Holding Corp. Common Stock,Unclassified,28.14,4.454343,True,False,True,35.56,1806303.127463,1.275,50829370.01
+2026-12-04,BUDA,"Buda Juice, Inc.",Unclassified,6.62,4.416404,True,False,False,12,8799.2741,0.543,58251.19
+2026-12-04,BOX,"BOX, INC.",Unclassified,50.13,4.415747,True,True,True,50.805,4145256.083686,1.489,207801687.48
+2026-12-04,AD,"Array Digital Infrastructure, Inc.",Unclassified,31.95,4.411765,True,False,True,60.82,451546.254786,1.127,14426902.84
+2026-12-04,CMCL,Caledonia Mining Corporation Plc,Unclassified,18.95,4.407713,True,False,True,34,146412.028245,0.901,2774507.94
+2026-12-04,BHC,Bausch Health Companies Inc,Unclassified,9.26,4.396843,True,True,True,9.04,4697244.921907,1.389,43496487.98
+2026-12-04,JAKK,Jakks Pacific Inc,Unclassified,32.26,4.367519,True,False,True,37.45,159125.665892,0.79,5133393.98
+2026-12-04,ICCM,IceCure Medical Ltd. Ordinary Shares,Unclassified,0.9497,4.362637,True,False,True,22.2,89023.1285,0.341,84545.27
+2026-12-04,CLYM,"Climb Bio, Inc. Common Stock",Unclassified,12.34,4.35518,True,False,True,18.33,706301.728131,0.748,8715763.33
+2026-12-04,FA,First Advantage Corporation Common Stock,Unclassified,23,4.30839,True,False,True,25.15,1713373.681022,0.614,39407594.66
+2026-12-04,LEGN,Legend Biotech Corporation American Depositary Shares,Unclassified,19.275,4.301948,True,False,True,37.5,2527677.170211,0.765,48720977.46
+2026-12-04,GROY,Gold Royalty Corp.,Unclassified,2.91,4.301075,True,False,True,5.4547,1759980.463028,0.966,5121543.15
+2026-12-04,RMTI,"Rockwell Medical, Inc. (DE) Common Stock",Unclassified,6.07,4.295533,True,False,True,12.9,10386.474344,0.411,63045.9
+2026-12-04,NUE,Nucor Corporation,Unclassified,274.16,4.282997,True,False,True,287.7,1132767.022731,0.747,310559406.95
+2026-12-04,CNCK,Coincheck Group N.V. Ordinary Shares,Unclassified,1.22,4.273504,True,False,True,6,83667.843489,2.259,102074.77
+2026-12-04,MIRA,"MIRA Pharmaceuticals, Inc. Common Stock",Unclassified,0.1562,4.272363,True,False,True,1.69,208462786.017788,86.099,32561887.18
+2026-12-04,JBS,JBS N.V.,Unclassified,13.18,4.272152,True,False,True,18.65,10313538.613823,0.804,135932438.93
+2026-12-04,GAU,Galiano Gold Inc.,Unclassified,2.2,4.265403,True,False,True,3.62,1457372.73766,0.607,3206220.02
+2026-12-04,TRX,TRX Gold Corporation,Unclassified,0.7899,4.263464,True,False,True,2.8,754347.769507,0.501,595859.3
+2026-12-04,EGG,Enigmatig Limited,Unclassified,12,4.257168,True,False,True,13.07,257733.846524,,3092806.16
+2026-12-04,HQI,"HireQuest, Inc. Common Stock (DE)",Unclassified,16.18,4.252577,True,False,True,20.8388,21359.655773,0.44,345599.23
+2026-12-04,PRTS,"CarParts.com, Inc. Common Stock",Unclassified,6.88,4.242424,True,False,True,10.9799,12115.151302,0.469,83352.24
+2026-12-04,MSLE,Satellos Bioscience Inc. Common Stock,Unclassified,7.4,4.225352,True,False,False,13.3949,81110.057131,0.733,600214.42
+2026-12-04,APUS,"Apimeds Pharmaceuticals US, Inc.",Unclassified,3.22,4.20712,True,False,False,59.7,175586.230897,0.046,565387.66
+2026-12-04,BMA,Banco Macro S.A.,Unclassified,51.85,4.200161,True,False,True,106.15,313188.667908,0.927,16238832.43
+2026-12-04,TXR,Torex Resources Inc.,Unclassified,50.11,4.178794,True,False,False,49.575,32881.793324,,1647706.66
+2026-12-04,TLPH,"Talphera, Inc. Common Stock",Unclassified,0.8337,4.173435,True,False,True,1.5,184878.120054,0.774,154132.89
+2026-12-04,IRTC,"iRhythm Holdings, Inc. Common Stock",Unclassified,101,4.145185,True,False,True,191.4,902352.846271,0.79,91137637.47
+2026-12-04,BRCB,"Black Rock Coffee Bar, Inc. Class A Common Stock",Unclassified,12.57,4.142502,True,False,True,24.81,340105.112871,0.521,4275121.27
+2026-12-04,NSP,"Insperity, Inc",Unclassified,51.56,4.140578,True,False,True,55.9,424754.591824,1.271,21900346.75
+2026-12-04,SEG,Seaport Entertainment Group Inc.,Unclassified,19.65,4.133545,True,False,True,29.61,100990.891414,0.761,1984471.02
+2026-12-04,SGHT,"Sight Sciences, Inc. Common Stock",Unclassified,12.88,4.122878,True,True,True,12.52,1473029.046662,3.204,18972614.12
+2026-12-04,RELX,RELX PLC,Unclassified,41.98,4.117063,True,False,True,43.36,2758766.61758,1.512,115813022.61
+2026-12-04,YOU,"Clear Secure, Inc.",Unclassified,56.48,4.110599,True,False,True,69.07,1627134.225236,1.03,91900541.04
+2026-12-04,INTA,"Intapp, Inc. Common Stock",Unclassified,47.69,4.103907,True,True,True,48.19,828961.690051,1.493,39533183.0
+2026-12-04,PCLA,PicoCELA Inc. American Depositary Shares,Unclassified,6.35,4.098361,True,False,True,19.613,17142.510672,0.76,108854.94
+2026-12-04,ANT,"Anthropic, PBC Class A Common Stock",Unclassified,126,4.097819,True,False,False,123.2,189537306.095897,,23881700568.08
+2026-12-04,ABEO,Abeona Therapeutics Inc. Common Stock,Unclassified,2.8,4.089219,True,False,True,7.65,1324743.555524,0.496,3709281.96
+2026-12-04,WATR,Air Water Ventures Limited Ordinary Shares,Unclassified,1.02,4.081633,True,False,False,3.75,20631.667912,0.523,21044.3
+2026-12-04,GRDN,"Guardian Pharmacy Services, Inc.",Unclassified,55.1,4.080091,True,True,True,53.8399,776280.973289,0.794,42773081.63
+2026-12-04,FLYW,Flywire Corporation Voting Common Stock,Unclassified,24.24,4.079004,True,True,True,24.065,4297301.080788,1.597,104166578.2
+2026-12-04,BARK,"BARK, Inc.",Unclassified,9.2,4.072398,True,False,True,19.8,45954.397763,1.385,422780.46
+2026-12-04,HRL,Hormel Foods Corporation,Unclassified,20.3,4.049206,True,False,True,26.6,9663562.717899,1.556,196170323.17
+2026-12-04,TLSA,Tiziana Life Sciences Ltd. Common Shares,Unclassified,1.03,4.040404,True,False,True,1.85,206202.333026,0.451,212388.4
+2026-12-04,QNST,"QuinStreet, Inc.",Unclassified,19.59,4.036113,True,False,True,22.29,527772.59618,0.615,10339065.16
+2026-12-04,ITOC,iTonic Holdings Ltd Class A Ordinary Shares,Unclassified,1.55,4.026846,True,False,False,18.4,31540.300992,0.65,48887.47
+2026-12-04,STI,"Solidion Technology, Inc. Common Stock",Unclassified,3.62,4.022989,True,False,True,46,135685.488358,1.311,491181.47
+2026-12-04,STAA,Staar Surgical Co,Unclassified,26.14,4.019101,True,False,True,35.87,333418.069696,0.496,8715548.34
+2026-12-04,AORT,"Artivion, Inc.",Unclassified,19.96,4.012507,True,False,True,48.25,484928.993378,0.598,9679182.71
+2026-12-04,YUMC,"Yum China Holdings, Inc. Common Stock",Unclassified,52.74,4.003155,True,False,True,58.39,2283336.015266,0.973,120423141.45
+2026-12-04,TU,Telus Corporation,Unclassified,10.41,3.996004,True,False,True,14.42,5296932.48481,0.415,55141067.17
+2026-12-04,GGAL,Grupo Financiero Galicia SA,Unclassified,27.37,3.989362,True,False,True,58.14,1500569.638528,1.114,41070591.01
+2026-12-04,EAT,"Brinker International, Inc.",Unclassified,222.21,3.982218,True,False,True,254.99,840342.856984,0.828,186732586.25
+2026-12-04,APPF,"AppFolio, Inc. Class A",Unclassified,218.95,3.979674,True,False,True,241.49,269933.071368,1.05,59101845.98
+2026-12-04,PXED,"Phoenix Education Partners, Inc.",Unclassified,19.97,3.956273,True,False,True,35.77,145146.550849,0.919,2898576.62
+2026-12-04,USGO,U.S. GoldMining Inc. Common stock,Unclassified,4.73,3.956044,True,False,True,17.98,210514.555015,1.206,995733.85
+2026-12-04,HAE,Haemonetics Corporation,Unclassified,127.74,3.938161,True,False,True,132,594580.948798,1.029,75951770.4
+2026-12-04,MZTI,The Marzetti Company Common Stock,Unclassified,118.1,3.924674,True,False,True,176.26,377025.079747,1.354,44526661.92
+2026-12-04,CTW,CTW Class A Ordinary Shares,Unclassified,1.06,3.921569,True,False,True,3.1,31752.2177,,33657.35
+2026-12-04,XLAB,Exascale Labs Holdings Inc. Class A Common Stock,Unclassified,1.86,3.910615,True,False,False,7.39,533429.904203,0.105,992179.62
+2026-12-04,JMKE,Jersey Mike's Subs Inc.,Unclassified,19.97,3.902185,True,False,False,24.99,2935208.076803,1.013,58616105.29
+2026-12-04,FBGL,FBS Global Limited Ordinary Shares,Unclassified,1.6,3.896104,True,False,True,14,6210.4,0.426,9936.64
+2026-12-04,LB,LandBridge Corporation,Unclassified,83.84,3.890954,True,False,True,91.69,446128.877127,0.844,37403445.06
+2026-12-04,OMEX,"Odyssey Marine Exploration, Inc",Unclassified,10.48,3.865213,True,False,True,66.75,111984.51175,4.822,1173597.68
+2026-12-04,CHWM,Chilwa Minerals Limited American Depository Shares,Unclassified,2.7,3.846154,True,False,False,7.08,1863.8234,,5032.32
+2026-12-04,KLC,"KinderCare Learning Companies, Inc.",Unclassified,1.08,3.846154,True,False,True,5.62,465394.363632,0.35,502625.91
+2026-12-04,CLF,Cleveland-Cliffs Inc.,Unclassified,11.89,3.842795,True,False,True,15.35,25331715.526925,1.722,301194097.62
+2026-12-04,CBRL,"Cracker Barrel Old Country Store, Inc,.",Unclassified,75.03,3.833379,True,False,True,77.24,944137.678523,1.2,70838650.02
+2026-12-04,BCHT,Birchtech Corp.,Unclassified,0.76,3.825137,True,False,False,2.5922,74590.883,0.513,56689.07
+2026-12-04,ARVN,"Arvinas, Inc",Unclassified,8.16,3.816794,True,False,True,14.51,1116953.083443,1.049,9114337.16
+2026-12-04,MWC,"Micware Co., Ltd. American Depositary Shares",Unclassified,1.65,3.773585,True,False,False,13.95,50863.1136,0.447,83924.14
+2026-12-04,OSPN,OneSpan Inc. Common Stock,Unclassified,25.58,3.772819,True,False,True,27.4499,477732.034445,0.796,12220385.44
+2026-12-04,CTNM,"Contineum Therapeutics, Inc. Class A Common Stock",Unclassified,11.28,3.771849,True,False,True,17.785,311914.445648,1.139,3518394.95
+2026-12-04,PLRZ,Polyrizon Ltd. Ordinary Shares,Unclassified,8.0008,3.771725,True,False,True,17.95,9971,0.728,79775.98
+2026-12-04,PRZO,ParaZero Technologies Ltd. Ordinary Shares,Unclassified,0.3746,3.767313,True,False,True,1.515,112115.725955,0.455,41998.55
+2026-12-04,KR,The Kroger Co.,Unclassified,70.3,3.763838,True,False,True,76.58,8118732.16916,1.31,570746871.49
+2026-12-04,RCI,"Rogers Communications, Inc.",Unclassified,36.45,3.757472,True,False,True,41.14,1343597.246087,1.035,48974119.62
+2026-12-04,CCI,Crown Castle Inc.,Unclassified,85.9,3.743961,True,False,True,95.07,2730960.781992,0.786,234589531.17
+2026-12-04,PETS,"PetMed Express, Inc.",Unclassified,0.8263,3.741368,True,False,True,4.1,109761.366585,0.679,90695.82
+2026-12-04,CON,"Concentra Group Holdings Parent, Inc.",Unclassified,44.48,3.731343,True,True,True,44.22,725274.409201,0.798,32260205.72
+2026-12-04,BTSG,"BrightSpring Health Services, Inc. Common Stock",Unclassified,69.88,3.7103,True,False,True,73.7499,2468861.206165,1.129,172524021.09
+2026-12-04,ZTS,ZOETIS INC.,Unclassified,81.5,3.702761,True,False,True,132.49,5539298.440708,1.156,451452822.92
+2026-12-04,RELY,"Remitly Global, Inc. Common Stock",Unclassified,24.17,3.689404,True,False,True,28,2407607.860257,0.673,58191881.98
+2026-12-04,TOMZ,"TOMI Environmental Solutions, Inc.",Unclassified,2.26,3.669725,True,False,True,3.243,5300.9827,0.208,11980.22
+2026-12-04,STKH,Steakholder Foods Ltd. American Depositary Shares,Unclassified,1.555,3.666667,True,False,True,61.35,8201.630403,0.086,12753.54
+2026-12-04,UNFI,United Natural Foods Inc,Unclassified,50.78,3.653807,True,False,True,57.02,539045.847346,1.082,27372748.13
+2026-12-04,BRCC,BRC Inc.,Unclassified,7.66,3.653586,True,False,True,18.55,83175.023643,0.48,637120.68
+2026-12-04,SITE,"SiteOne Landscape Supply, Inc.",Unclassified,120.6,3.643864,True,False,True,168.56,744137.344626,0.65,89742963.76
+2026-12-04,CLW,Clearwater Paper Corporation,Unclassified,18.52,3.637381,True,False,True,23.59,213149.877423,0.887,3947535.73
+2026-12-04,CWH,"Camping World Holdings, Inc.",Unclassified,4.85,3.632479,True,False,True,15.18,1469102.771534,0.765,7125148.44
+2026-12-04,YEXT,"Yext, Inc.",Unclassified,7.71,3.629032,True,False,True,9.03,536312.384087,0.891,4134968.48
+2026-12-04,KNSA,"Kiniksa Pharmaceuticals International, plc Class A Ordinary Shares",Unclassified,108.905,3.620362,True,True,True,106.195,1016431.187575,1.829,110694438.48
+2026-12-04,REPL,"Replimune Group, Inc.",Unclassified,26.62,3.620086,True,True,True,26.3,1905550.116623,0.717,50725744.1
+2026-12-04,UFPT,UFP Technologies Inc,Unclassified,307.74,3.605696,True,False,True,342.11,92073.357235,1.126,28334654.96
+2026-12-04,ENOV,Enovis Corporation,Unclassified,28.19,3.601617,True,False,True,31.665,592717.408728,0.417,16708703.75
+2026-12-04,SSII,SS Innovations International Inc. Common Stock,Unclassified,1.44,3.597122,True,False,True,6.55,51519.338239,0.279,74187.85
+2026-12-04,KMPR,Kemper Corporation,Unclassified,31.22,3.583278,True,False,True,41.74,555960.659222,0.627,17357091.78
+2026-12-04,YDES,YD Bio Limited Ordinary Shares,Unclassified,6.65,3.582555,True,False,True,15.72,25811.619777,0.48,171647.27
+2026-12-04,FRSH,Freshworks Inc. Class A Common Stock,Unclassified,12.74,3.577236,True,False,True,15.51,2865566.386077,0.588,36507315.76
+2026-12-04,LKFT,Lakefront Biotherapeutics American Depositary Shares,Unclassified,38.81,3.576194,True,False,False,37.56,510730.697964,1.895,19821458.39
+2026-12-04,LAW,"CS Disco, Inc.",Unclassified,6.38,3.571429,True,False,True,9.11,504336.672732,1.301,3217667.97
+2026-12-04,SOS,SOS Limited,Unclassified,3.2306,3.544872,True,False,True,44,2813.45,0.061,9089.13
+2026-12-04,SBH,"Sally Beauty Holdings, Inc.",Unclassified,18.16,3.534778,True,False,True,21.06,1266515.872554,0.865,22999928.25
+2026-12-04,STAK,STAK Inc. Class A Ordinary Shares,Unclassified,2.64,3.529412,True,False,True,12,434720.281878,0.076,1147661.54
+2026-12-04,GSHD,"Goosehead Insurance, Inc. Class A Common Stock",Unclassified,45.05,3.515625,True,False,True,79.85,299636.717451,0.698,13498634.12
+2026-12-04,WRLD,World Acceptance Corp,Unclassified,128.11,3.514867,True,False,True,227.68,56504.685753,0.797,7238815.29
+2026-12-04,MPAA,"Motorcar Parts of America, Inc.",Unclassified,7.68,3.504043,True,False,True,16.43,90139.084298,0.524,692268.17
+2026-12-04,XOS,"Xos, Inc. Common Stock",Unclassified,1.48,3.496503,True,False,True,8.2699,96925.486412,0.809,143449.72
+2026-12-04,NUTX,Nutex Health Inc. Common Stock,Unclassified,173.5,3.495586,True,False,True,226.1575,108307.865114,0.882,18791414.6
+2026-12-04,DIN,"Dine Brands Global, Inc.",Unclassified,38.27,3.488372,True,False,True,39.68,289341.885731,0.681,11073113.97
+2026-12-04,STLD,Steel Dynamics Inc,Unclassified,232.91,3.478763,True,False,True,288.74,789507.353349,0.799,183884157.67
+2026-12-04,PRGO,PERRIGO COMPANY PLC,Unclassified,16.67,3.476102,True,False,True,17.07,1310206.460379,0.699,21841141.69
+2026-12-04,TOUR,Tuniu Corporation,Unclassified,3.88,3.466667,True,False,True,8.22,10067.1931,0.942,39060.71
+2026-12-04,CSV,"Carriage Services, Inc.",Unclassified,32.03,3.456072,True,False,True,52.0989,185455.748894,0.507,5940147.64
+2026-12-04,LGCY,Legacy Education Inc.,Unclassified,8.7,3.448276,True,False,True,14.7,75928.9568,0.95,660581.92
+2026-12-04,GM,General Motors Company Common Stock,Unclassified,84.39,3.444472,True,False,True,93.7,6000831.985849,0.964,506410211.29
+2026-12-04,ANF,Abercrombie & Fitch Co.,Unclassified,184.17,3.431428,True,False,True,193.48,1419328.132542,0.966,261397662.17
+2026-12-04,EVAX,Evaxion A/S American Depositary Share,Unclassified,2.565,3.427419,True,False,True,6.92,19946.7434,0.303,51163.4
+2026-12-04,SUNS,"Sunrise Realty Trust, Inc. Common Stock",Unclassified,6.65,3.421462,True,False,True,10.45,43932.054813,0.527,292148.16
+2026-12-04,RDNT,"RadNet, Inc. Common Stock",Unclassified,72.6,3.418803,True,False,True,81.87,512023.052486,0.673,37172873.61
+2026-12-04,DC,Dakota Gold Corp.,Unclassified,4.24,3.414634,True,False,True,7.25,1309853.316898,0.769,5553778.06
+2026-12-04,IGC,"IGC Pharma, Inc.",Unclassified,0.2151,3.413462,True,False,True,0.36,555886.955714,1.171,119571.28
+2026-12-04,DUOL,"Duolingo, Inc. Class A Common Stock",Unclassified,161.3,3.410694,True,False,True,213.37,1181811.477801,0.991,190626191.37
+2026-12-04,YHGJ,Yunhong Green CTI Ltd. Common Stock,Unclassified,3.5,3.397341,True,False,False,5.43,4906.697,0.065,17173.44
+2026-12-04,APMD,"Apnimed, Inc. Common Stock",Unclassified,20.5,3.378719,True,False,False,35.29,223393.091951,0.683,4579558.38
+2026-12-04,SNOW,Snowflake Inc.,Unclassified,293.19,3.377878,True,False,True,384.56,7287341.1401,1.28,2136575548.87
+2026-12-04,CPOP,"Pop Culture Group Co., Ltd Class A Ordinary Shares",Unclassified,2.45,3.375527,True,False,True,382.5,55748.539999,4.732,136583.92
+2026-12-04,TCX,"Tucows, Inc",Unclassified,15.63,3.373016,True,False,True,25.17,103119.599003,1.072,1611759.33
+2026-12-04,LVWR,"LiveWire Group, Inc.",Unclassified,1.84,3.370787,True,False,True,5.13,597032.760562,0.071,1098540.28
+2026-12-04,EVLV,"Evolv Technologies Holdings, Inc. Class A Common Stock",Unclassified,4.92,3.361345,True,False,True,7.48,3208113.182808,1.098,15783916.86
+2026-12-04,BOXL,Boxlight Corporation Class A Common Stock,Unclassified,0.2769,3.359462,True,False,True,34.7616,53197525.038827,24.718,14730394.68
+2026-12-04,VC,VISTEON CORPORATION,Unclassified,94.81,3.346414,True,False,True,126.9549,795176.730548,1.343,75390705.82
+2026-12-04,AARD,"Aardvark Therapeutics, Inc. Common Stock",Unclassified,1.24,3.333333,True,False,True,16.6,143397.712746,0.473,177813.16
+2026-12-04,ACI,"Albertsons Companies, Inc.",Unclassified,12.4,3.333333,True,False,True,18.83,7665070.504187,1.152,95046874.25
+2026-12-04,MDXH,MDxHealth SA Ordinary Shares,Unclassified,2.48,3.333333,True,False,True,86.8,67086.879439,1.235,166375.46
+2026-12-04,FSLY,"Fastly, Inc. Class A Common Stock",Unclassified,19.85,3.331598,True,False,True,34.82,3885454.211911,0.629,77126266.11
+2026-12-04,AVO,"Mission Produce, Inc. Common Stock",Unclassified,11.49,3.327338,True,False,True,15.53,473659.974426,1.022,5442353.11
+2026-12-04,BVN,Compania de Minas Buenaventura S.A.,Unclassified,22.69,3.324226,True,False,True,44.67,1550177.249933,0.887,35173521.8
+2026-12-04,MTNB,"Matinas BioPharma Holdings, Inc.",Unclassified,0.9299,3.322222,True,False,True,14.625,19374.880945,0.591,18016.7
+2026-12-04,NAUT,"Nautilus Biotechnolgy, Inc. Common Stock",Unclassified,2.49,3.319502,True,False,True,4.3101,3321318.98104,0.932,8270084.26
+2026-12-04,SSTK,"SHUTTERSTOCK, INC.",Unclassified,2.18,3.317536,True,False,True,20.685,1235791.637879,1.09,2694025.77
+2026-12-04,VRSN,VeriSign Inc,Unclassified,337.42,3.316084,True,True,True,338.28,1192486.893607,1.148,402368927.64
+2026-12-04,CVLT,"Commault Systems, Inc.",Unclassified,180.26,3.312701,True,True,True,178.265,804659.01511,1.24,145047834.06
+2026-12-04,TREE,"LendingTree, Inc.",Unclassified,38.39,3.310011,True,False,True,68.93,212868.069953,0.651,8172005.21
+2026-12-04,AMT,American Tower Corporation,Unclassified,187.78,3.300693,True,False,True,202.5,2438617.087394,1.005,457923516.67
+2026-12-04,BALY,Bally's Corporation,Unclassified,9.72,3.294368,True,False,True,18.25,54603.76364,0.738,530748.58
+2026-12-04,RBRK,"Rubrik, Inc.",Unclassified,122.65,3.292909,True,False,True,139.92,5408709.820757,1.349,663378259.52
+2026-12-04,QFIN,"Qfin Holdings, Inc. American Depositary Shares",Unclassified,5.34,3.288201,True,False,True,20.295,3562359.887464,1.183,19023001.8
+2026-12-04,IMTE,Integrated Media Technology Limited Ordinary Shares,Unclassified,0.346,3.283582,True,False,True,1.1,524587.360265,11.915,181507.23
+2026-12-04,RYAM,Rayonier Advanced Materials Inc.,Unclassified,5.37,3.269231,True,False,True,11.85,1221286.357185,0.889,6558307.74
+2026-12-04,CRMD,CorMedix Inc.,Unclassified,5.7,3.26087,True,False,True,13.02,1384147.338776,0.638,7889639.83
+2026-12-04,NXDR,"Nextdoor Holdings, Inc. Class A Common Stock",Unclassified,2.22,3.255814,True,False,True,3.72,2695049.660722,1.095,5983010.25
+2026-12-04,AGI,Alamos Gold Inc. Class A Common Shares,Unclassified,30.16,3.252311,True,False,True,55.41,5025616.760901,1.084,151572601.51
+2026-12-04,GLOB,GLOBANT S.A.,Unclassified,47.42,3.244067,True,False,True,72.1,734422.488931,0.533,34826314.43
+2026-12-04,NEM,Newmont Corporation,Unclassified,114.43,3.238903,True,False,True,135.29,7970814.122258,1.012,912100260.01
+2026-12-04,BHR,Braemar Hotels & Resorts Inc. Common Stock,Unclassified,1.92,3.225806,True,False,True,3.19,616394.781479,1.03,1183477.98
+2026-12-04,HQY,"HealthEquity, Inc",Unclassified,101.12,3.225806,True,False,True,110.26,969154.437385,1.116,98000896.71
+2026-12-04,NSIT,Insight Enterprises Inc,Unclassified,170.5,3.220729,True,False,True,182.12,485391.284464,0.728,82759214.0
+2026-12-04,CXM,"Sprinklr, Inc.",Unclassified,6.43,3.210273,True,False,True,8.275,3642128.412592,1.612,23418885.69
+2026-12-04,RPC,"Ridgepost Capital, Inc.",Unclassified,10.3,3.206413,True,False,False,11.29,586761.889565,1.068,6043647.46
+2026-12-04,FIGS,"FIGS, Inc.",Unclassified,22.25,3.200371,True,False,True,24.26,2235162.491744,0.627,49732365.44
+2026-12-04,MATV,"Mativ Holdings, Inc.",Unclassified,10.98,3.195489,True,False,True,15.48,435850.184813,0.864,4785635.03
+2026-12-04,NICM,Nicola Mining Inc. American Depositary Shares,Unclassified,4.37,3.187721,True,False,False,10.6,2720,,11886.4
+2026-12-04,RGLD,Royal Gold Inc,Unclassified,267.42,3.18722,True,False,True,306.2499,501887.15002,0.716,134214661.66
+2026-12-04,WPP,WPP PLC,Unclassified,26.9,3.183736,True,False,True,28.77,227336.277575,1.153,6115345.87
+2026-12-04,NCNA,NuCana plc American Depositary Share,Unclassified,1.135,3.181818,True,False,True,4.55,22649.607992,0.671,25707.31
+2026-12-04,MNST,Monster Beverage Corporation,Unclassified,45.15,3.176417,True,False,True,50.17,10442906.545838,0.905,471497230.54
+2026-12-04,YSWY,"Yesway, Inc. Class A Common Stock",Unclassified,23.4,3.174603,True,False,False,29.08,561661.543624,0.827,13142880.12
+2026-12-04,RYET,Ruanyun Edai Technology Inc. Ordinary shares,Unclassified,0.37865,3.174387,True,False,True,2.03,5706.5917,0.166,2160.8
+2026-12-04,SNDA,"Sonida Senior Living, Inc.",Unclassified,37.45,3.168044,True,False,True,44.385,815634.638963,1.336,30545517.23
+2026-12-04,VNTG,Vantage Corp,Unclassified,0.5479,3.163246,True,False,True,1.54,93224.9274,0.612,51077.94
+2026-12-04,GPRE,"Green Plains, Inc.",Unclassified,12.44,3.150912,True,False,True,19.645,1725379.253318,1.188,21463717.91
+2026-12-04,WGO,"Winnebago Industries, Inc.",Unclassified,30.87,3.140662,True,False,True,50.16,520300.210149,0.913,16061667.49
+2026-12-04,VMD,"Viemed Healthcare, Inc. Common Shares",Unclassified,9.53,3.138528,True,False,True,12.61,177919.9432,0.776,1695577.06
+2026-12-04,INN,"Summit Hotel Properties, Inc.",Unclassified,6.91,3.134328,True,False,True,7.53,6437874.762309,3.563,44485714.61
+2026-12-04,BJRI,"BJ's Restaurants, Inc.",Unclassified,66.7,3.123067,True,False,True,74.6,519196.161135,0.96,34630383.95
+2026-12-04,SNOA,"Sonoma Pharmaceuticals, Inc. Common Stock",Unclassified,1.03,3.113425,True,False,True,3.95,32593.6909,0.288,33571.5
+2026-12-04,NIQ,NIQ Global Intelligence plc,Unclassified,17.59,3.106682,True,False,True,21.515,1742274.970972,1.174,30646616.74
+2026-12-04,CIA,"Citizens, Inc.",Unclassified,3.32,3.10559,True,False,True,6.54,82397.072676,0.575,273558.28
+2026-12-04,CHKP,Check Point Software Technologies Ltd,Unclassified,181.75,3.103018,True,False,True,199.9,2387553.663861,1.828,433937878.41
+2026-12-04,PAYC,"PAYCOM SOFTWARE, INC.",Unclassified,256.66,3.101149,True,False,True,275.22,798828.642729,0.75,205027359.44
+2026-12-04,PGNY,"Progyny, Inc. Common Stock",Unclassified,37.92,3.099511,True,True,True,37.21,1138404.290381,0.966,43168290.69
+2026-12-04,ESLA,"Estrella Immunopharma, Inc. Common Stock",Unclassified,0.366,3.098592,True,False,True,2.16,124845.149245,0.138,45693.32
+2026-12-04,CERS,Cerus Corp,Unclassified,2.33,3.097345,True,False,True,3.4698,1963122.571676,0.656,4574075.59
+2026-12-04,DG,Dollar General Corp.,Unclassified,138.17,3.096553,True,False,True,158.23,3620206.532831,1.442,500203936.64
+2026-12-04,ENVA,"Enova International, Inc.",Unclassified,165.81,3.083618,True,False,True,267.4499,300892.679719,0.986,49891015.22
+2026-12-04,ANIK,Anika Therapeutics Inc,Unclassified,15.05,3.082192,True,False,True,22.88,84156.25681,0.616,1266551.66
+2026-12-04,KBR,"KBR, Inc.",Unclassified,37.8,3.081538,True,False,True,45.365,1933499.939792,1.154,73086297.72
+2026-12-04,LIFE,Ethos Technologies Inc. Class A Common Stock,Unclassified,37.5,3.078615,True,False,False,49.98,1244943.869904,0.795,46685395.12
+2026-12-04,DORM,"Dorman Products, Inc. New",Unclassified,139,3.077494,True,False,True,155.37,166499.169826,0.938,23143384.61
+2026-12-04,VNDA,Vanda Pharmaceuticals Inc.,Unclassified,4.36,3.073286,True,False,True,9.94,1201326.558941,0.954,5237783.8
+2026-12-04,ARL,"American Realty Investors, Inc.",Unclassified,18.46,3.07091,True,False,True,24.44,1196.3162,0.367,22084.0
+2026-12-04,COPR,Idaho Copper Corporation,Unclassified,0.876,3.058824,True,False,False,4.25,16376.5398,0.24,14345.85
+2026-12-04,DOO,BRP Inc. Common Subordinate Voting Shares,Unclassified,58.55,3.044703,True,False,True,81.885,455889.119726,2.353,26692307.96
+2026-12-04,ASAN,"Asana, Inc. Class A Common Stock",Unclassified,9.14,3.043968,True,False,True,15.28,6631475.09961,1.335,60611682.41
+2026-12-04,LAND,Gladstone Land Corporation,Unclassified,6.615,3.037383,True,False,True,13,670462.445523,0.558,4435109.08
+2026-12-04,GEN,Gen Digital Inc. Common Stock,Unclassified,32.27,3.033206,True,True,True,31.82,8165291.731805,0.868,263493964.19
+2026-12-04,EHC,Encompass Health Corporation Common Stock,Unclassified,137.28,3.032122,True,False,True,143.9,541238.713974,0.635,74301250.65
+2026-12-04,CMRE,Costamare Inc.,Unclassified,13.27,3.02795,True,False,True,18.055,412415.764153,0.886,5472757.19
+2026-12-04,FRO,Frontline Plc,Unclassified,48.32,3.027719,True,False,True,59.75,2570817.948349,0.72,124221923.26
+2026-12-04,MSGE,Madison Square Garden Entertainment Corp.,Unclassified,84.53,3.022547,True,False,True,90.41,393856.085696,0.845,33292654.92
+2026-12-04,SPHR,Sphere Entertainment Co.,Unclassified,140.07,3.015371,True,False,True,181.63,1127662.079513,1.418,157951627.48
+2026-12-04,HROW,"Harrow, Inc. Common Stock",Unclassified,36.92,3.013393,True,False,True,54.85,606390.644754,0.825,22387942.6
+2026-12-04,CVNA,Carvana Co.,Unclassified,73.18,3.012387,True,False,True,97.378,7016223.515331,0.839,513447236.85
+2026-12-04,WVVI,Willamette Valley Vineyards,Unclassified,1.71,3.012048,True,False,True,3.4,3086.834,0.293,5278.49
+2026-12-04,ANTX,"AN2 Therapeutics, Inc. Common Stock",Unclassified,6.51,3.006329,True,False,True,7.19,551816.587174,1.592,3592325.98
+2026-12-04,RGR,"Sturm, Ruger & Company, Inc.",Unclassified,54.14,3.006088,True,True,True,54,175394.215929,0.624,9495842.85
+2026-12-04,MRNA,"Moderna, Inc. Common Stock",Unclassified,253.34,3.000488,True,False,True,280.8,7780595.754926,0.757,1971136128.55
+2026-12-04,SMTK,"SmartKem, Inc. Common Stock",Unclassified,0.9579,3.0,True,False,True,460,21002.846967,0.007,20118.63
+2026-12-04,AAUC,Allied Gold Corporation,Unclassified,22.37,2.992634,True,False,True,32.2,424711.451907,0.731,9500795.18
+2026-12-04,SIND,Sinda Ltd.,Unclassified,11.02,2.990654,True,False,False,18.95,196309.619566,0.388,2163332.01
+2026-12-04,TRDA,"Entrada Therapeutics, Inc. Common Stock",Unclassified,6.55,2.987421,True,False,True,16.45,546224.258579,1.021,3577768.89
+2026-12-04,ENSG,"The Ensign Group, Inc.",Unclassified,193.42,2.987061,True,False,True,218,326317.828156,1.077,63116394.32
+2026-12-04,CTRM,Castor Maritime Inc. Common Stock,Unclassified,1.38,2.985075,True,False,True,2.66,35279.2625,0.846,48685.38
+2026-12-04,DLTR,Dollar Tree Inc.,Unclassified,152.82,2.978437,True,False,True,156.99,2150764.937605,0.827,328679897.76
+2026-12-04,BNGO,"Bionano Genomics, Inc. Common Stock",Unclassified,1.04,2.970297,True,False,True,2.23,171541.094424,0.452,178402.74
+2026-12-04,VTRS,Viatris Inc. Common Stock,Unclassified,20.46,2.9693,True,False,True,21.2,6936012.541089,0.664,141910816.59
+2026-12-04,TRGP,Targa Resources Corp.,Unclassified,312.09,2.966018,True,False,True,316.6,1376311.630329,0.925,429533096.71
+2026-12-04,ESNT,Essent Group LTD,Unclassified,65.4,2.959698,True,False,True,71.84,636145.347357,0.96,41603905.72
+2026-12-04,WSO.B,"Watsco, Inc. Class B",Unclassified,313.45,2.959532,True,False,False,453.37,78.9806,,24756.47
+2026-12-04,MMS,"MAXIMUS, Inc.",Unclassified,63.8,2.953042,True,False,True,100,516799.237406,0.718,32971791.35
+2026-12-04,PRPO,"Precipio, Inc. Common Stock",Unclassified,20.57,2.952953,True,False,True,33.63,5441.19892,0.244,111925.46
+2026-12-04,ACM,Aecom,Unclassified,86.14,2.952074,True,False,True,109,1367476.665651,0.755,117794439.98
+2026-12-04,TNK,Teekay Tankers Ltd.,Unclassified,90.4,2.937827,True,False,True,110.65,309974.794841,0.636,28021721.45
+2026-12-04,HURN,Huron Consulting Group Inc.,Unclassified,185.59,2.933999,True,False,True,203.37,179945.175212,0.701,33396025.07
+2026-12-04,XPO,"XPO, Inc.",Unclassified,200.72,2.933333,True,False,True,232.05,1323332.110473,1.27,265619221.21
+2026-12-04,CHE,Chemed Corporation,Unclassified,556.22,2.927461,True,False,True,566.576,93293.738667,0.592,51891843.32
+2026-12-04,VRSK,"Verisk Analytics, Inc. Common Stock",Unclassified,202.52,2.927424,True,False,True,226.3899,1482487.916452,1.189,300233452.84
+2026-12-04,AMTM,"Amentum Holdings, Inc.",Unclassified,25.7,2.923508,True,False,True,38.11,3229359.070376,1.148,82994528.11
+2026-12-04,NEPH,Nephros Inc.,Unclassified,3.17,2.922078,True,False,True,5.9723,63926.077136,0.706,202645.66
+2026-12-04,GHRS,GH Research PLC Ordinary Shares,Unclassified,20.08,2.921579,True,False,True,31.439,251906.039693,0.714,5058273.28
+2026-12-04,TNET,"TRINET GROUP, INC.",Unclassified,66.24,2.921069,True,False,True,76.59,232996.285616,0.941,15433673.96
+2026-12-04,CDXS,"Codexis, Inc.",Unclassified,1.41,2.919708,True,False,True,2.98,1601186.447824,1.266,2257672.89
+2026-12-04,ZBH,"Zimmer Biomet Holdings, Inc.",Unclassified,109.18,2.912621,True,False,True,112.545,1677643.321006,0.717,183165097.79
+2026-12-04,TGS,Transportadora de Gas del Sur S.A. ADS,Unclassified,20.86,2.910705,True,False,True,36.3499,259867.963224,1.017,5420845.71
+2026-12-04,HMY,Harmony Gold Mining Company Limited,Unclassified,14.88,2.904564,True,False,True,26.06,3032626.830785,0.814,45125487.24
+2026-12-04,TDOC,"Teladoc Health, Inc.",Unclassified,7.84,2.887139,True,False,True,9.8868,3666147.565157,0.86,28742596.91
+2026-12-04,EVI,"EVI Industries, Inc.",Unclassified,21.39,2.886003,True,False,True,27,67229.394607,0.606,1438036.75
+2026-12-04,HBB,Hamilton Beach Brands Holding Company Class A Common Stock,Unclassified,31.38,2.885246,True,False,True,39.99,99067.729238,1.293,3108745.34
+2026-12-04,IMKTA,Ingles Markets Inc,Unclassified,72.09,2.882831,True,False,True,95.62,116991.193534,1.072,8433895.14
+2026-12-04,TNGX,"Tango Therapeutics, Inc.",Unclassified,27.87,2.879291,True,False,True,34.39,2902783.281528,1.005,80900570.06
+2026-12-04,ACHC,"Acadia Healthcare Company, Inc.",Unclassified,38.26,2.877118,True,False,True,39.7,1443193.67416,0.568,55216589.97
+2026-12-04,IOT,Samsara Inc.,Unclassified,43.02,2.86944,True,False,True,47.47,12722730.516216,3.227,547331866.81
+2026-12-04,TDAY,"USA TODAY Co., Inc.",Unclassified,6.47,2.861685,True,False,True,9.21,1902295.670041,0.619,12307852.99
+2026-12-04,FIZZ,National Beverage Corp.,Unclassified,39.18,2.861643,True,True,True,38.45,315696.041692,1.001,12368970.91
+2026-12-04,WNC,Wabash National Corp.,Unclassified,11.55,2.84951,True,False,True,14.55,553350.513142,0.744,6391198.43
+2026-12-04,PAYS,"Paysign, Inc. Common Stock",Unclassified,12.64,2.847844,True,False,True,16.1547,881195.340596,0.571,11138309.11
+2026-12-04,BF.B,Brown-Forman Corporation Class B,Unclassified,30.45,2.836879,True,False,True,31.64,2985341.678757,1.148,90903654.12
+2026-12-04,MIRM,"Mirum Pharmaceuticals, Inc. Common Stock",Unclassified,108.91,2.832594,True,False,True,130,1101586.831548,1.7,119973821.82
+2026-12-04,AQB,"AquaBounty Technologies, Inc.",Unclassified,0.9152,2.831461,True,False,True,1.6399,23724.51062,0.115,21712.67
+2026-12-04,GYRO,"Gyrodyne, LLC Common Stock",Unclassified,4.73,2.826087,True,False,False,9.632,1270.4077,0.342,6009.03
+2026-12-04,ADUS,Addus HomeCare Corp.,Unclassified,122.7,2.824101,True,False,True,131.59,90093.999677,0.469,11054533.76
+2026-12-04,NOMD,Nomad Foods Limited,Unclassified,12.02,2.822926,True,False,True,13.08,834927.333527,0.795,10035826.55
+2026-12-04,BCO,The Brink's Company,Unclassified,127.46,2.815197,True,False,True,136.37,588844.166286,1.354,75054077.43
+2026-12-04,UBCP,United Bancorp Inc/OH,Unclassified,13.725,2.808989,True,False,True,17.335,4851.5892,0.646,66588.06
+2026-12-04,ABCL,AbCellera Biologics Inc. Common Shares,Unclassified,12.47,2.802968,True,False,True,15.015,2004403.129284,0.721,24994907.02
+2026-12-04,BF.A,Brown-Forman Corporation Class A,Unclassified,31.23,2.797893,True,False,True,32.32,148460.564538,1.086,4636423.43
+2026-12-04,DBX,"Dropbox, Inc. Class A",Unclassified,37.86,2.796633,True,True,True,38.218,5816313.549365,0.903,220205630.98
+2026-12-04,GLSI,"Greenwich LifeSciences, Inc.",Unclassified,20.59,2.795806,True,False,True,34.1,186825.32082,0.674,3846733.36
+2026-12-04,MO,"Altria Group, Inc.",Unclassified,79.28,2.787502,True,False,True,79.97,8327235.542292,1.149,660183233.79
+2026-12-04,CVSA,Covista Inc.,Unclassified,118.03,2.786728,True,False,False,142.13,281349.542842,0.69,33207686.54
+2026-12-04,APXC,Apex Critical Metals Corp. American Depositary Shares,Unclassified,4.06,2.78481,True,False,False,8.89,12490.321628,0.358,50710.71
+2026-12-04,RLJ,RLJ Lodging Trust,Unclassified,13.29,2.784223,True,False,True,13.398,1788759.631255,0.891,23772615.5
+2026-12-04,UAA,"Under Armour, Inc.",Unclassified,4.8,2.783726,True,False,True,8.15,11310623.103772,1.087,54290990.9
+2026-12-04,ONC,BeOne Medicines Ltd. American Depositary Shares,Unclassified,451.11,2.779613,True,True,True,439.26,357059.068783,0.915,161072916.52
+2026-12-04,ACN,Accenture PLC,Unclassified,256.63,2.77533,True,False,True,291.09,5713890.874349,1.245,1466355815.08
+2026-12-04,NET,"Cloudflare, Inc. Class A common stock, par value $0.001 per share",Unclassified,384.01,2.772648,True,False,True,389,6288110.514422,1.347,2414697318.64
+2026-12-04,BMY,Bristol-Myers Squibb Co.,Unclassified,64.88,2.772058,True,False,True,68.64,12818345.911618,1.207,831654282.75
+2026-12-04,NFGC,New Found Gold Corp,Unclassified,1.49,2.758621,True,False,True,3.59,1571545.227864,1.117,2341602.39
+2026-12-04,GRND,Grindr Inc.,Unclassified,15.28,2.757229,True,False,True,18.4999,2195182.682814,1.084,33542391.39
+2026-12-04,TTEK,Tetra Tech Inc,Unclassified,38.81,2.753508,True,False,True,43.14,1407035.110382,0.467,54607032.63
+2026-12-04,MSGR,MSG Rangers Corp.,Unclassified,278.66,2.750737,True,False,False,286.78,197396.159851,1.076,55006413.9
+2026-12-04,TRON,Tron Inc. Common Stock,Unclassified,1.5,2.739726,True,False,True,2.9499,516507.228454,0.599,774760.84
+2026-12-04,VRTX,Vertex Pharmaceuticals Inc,Unclassified,547.34,2.73862,True,False,True,571.75,1247393.583162,0.836,682748403.81
+2026-12-04,USPH,US Physical Therapy Inc,Unclassified,99.1,2.736886,True,False,True,101.8,207696.621198,1.01,20582735.16
+2026-12-04,AEMD,AETHLON MEDICAL INC,Unclassified,5.26,2.734375,True,False,True,20.45,11817.618716,0.388,62160.67
+2026-12-04,VYX,NCR Voyix Corporation,Unclassified,9.77,2.733964,True,False,True,11.31,2029118.678736,0.727,19824489.49
+2026-12-04,TFX,Teleflex Incorporated,Unclassified,168.94,2.730313,True,True,True,169.41,838091.300407,0.975,141587144.29
+2026-12-04,LILA,Liberty Latin America Ltd. Class A Common Stock,Unclassified,9.8,2.725367,True,False,True,10.33,371010.985752,0.803,3635907.66
+2026-12-04,TILE,Interface Inc,Unclassified,31.34,2.72042,True,False,True,40.84,334074.705922,0.574,10469901.28
+2026-12-04,FTFT,Future FinTech Group Inc.,Unclassified,3.4,2.719033,True,False,True,84.4736,32781.29835,0.425,111456.41
+2026-12-04,TMDX,"TransMedics Group, Inc. Common Stock",Unclassified,98.37,2.714838,True,False,True,151.85,447605.514371,0.392,44030954.45
+2026-12-04,SBRA,"Sabra Healthcare REIT, Inc.",Unclassified,22.14,2.713987,True,False,True,22.77,2980881.687305,1.066,65996720.56
+2026-12-04,FOCL,EDAP TMS S.A. American Depositary Shares,Unclassified,2.65,2.713178,True,False,False,6.4,99293.155732,0.31,263126.86
+2026-12-04,NABL,"N-able, Inc.",Unclassified,5.68,2.712477,True,False,True,7.74,1879466.722876,1.043,10675370.99
+2026-12-04,VEEV,Veeva Systems Inc.,Unclassified,274.73,2.710483,True,False,True,325.99,2824079.613287,1.863,775859392.16
+2026-12-04,ACIW,"ACI Worldwide, Inc.",Unclassified,47.88,2.702703,True,False,True,63.1,863375.34221,0.568,41338411.39
+2026-12-04,SJM,The J.M. Smucker Company,Unclassified,136.16,2.700256,True,True,True,136.3,1482754.184874,1.013,201891809.81
+2026-12-04,MSGM,Motorsport Games Inc. Class A Common Stock,Unclassified,3.45,2.678571,True,False,True,5.65,19513.1108,0.32,67320.23
+2026-12-04,UA,"Under Armour, Inc. Class C Common Stock, $0.0003 1/3 par value",Unclassified,4.6,2.678571,True,False,True,7.9067,2672032.538586,0.892,12291349.68
+2026-12-04,MOGU,"MOGU Inc. American Depositary Shares, each representing three-hundred (300) Class A Ordinary Shares",Unclassified,1.92,2.673797,True,False,False,3.11,2331.345075,0.182,4476.18
+2026-12-04,CSGP,CoStar Group Inc,Unclassified,33.43,2.67199,True,False,True,70.57,3621824.451212,0.709,121077591.4
+2026-12-04,EGP,EastGroup Properties Inc.,Unclassified,201.05,2.67082,True,False,True,226.71,639862.711739,1.344,128644398.2
+2026-12-04,EROK,"EagleRock Land, LLC",Unclassified,23.17,2.658396,True,False,False,27.42,344962.777504,0.416,7992787.55
+2026-12-04,CLDT,CHATHAM LODGING TRUST,Unclassified,16.25,2.65319,True,False,True,16.6092,731798.161278,1.36,11891720.12
+2026-12-04,BDMD,Baird Medical Investment Holdings Ltd Ordinary Share,Unclassified,0.1201,2.649573,True,False,True,3.6999,7490579.183265,0.174,899618.56
+2026-12-04,WU,The Western Union Company,Unclassified,6.59,2.647975,True,False,True,10.3507,12833824.599227,1.218,84574904.11
+2026-12-04,BRID,Bridgford Foods Corp,Unclassified,5.05,2.642276,True,False,False,8.5,8473.259412,,42789.96
+2026-12-04,AGIG,Abundia Global Impact Group Inc.,Unclassified,0.6376,2.640052,True,False,True,5.31,39863.256345,0.274,25416.81
+2026-12-04,THC,Tenet Healthcare Corporation New,Unclassified,281.2,2.638975,True,False,True,301.44,471973.933393,0.606,132719070.07
+2026-12-04,EEFT,Euronet Worldwide Inc,Unclassified,70.1,2.635432,True,False,True,83.97,709944.294608,1.068,49767095.05
+2026-12-04,LTC,"LTC Properties, Inc.",Unclassified,43.32,2.629709,True,False,True,46.92,590836.737069,0.867,25595047.45
+2026-12-04,RDN,Radian Group Inc.,Unclassified,37.08,2.629394,True,False,True,41.05,825712.675439,0.788,30617426.01
+2026-12-04,BBAR,Banco BBVA Argentina S.A.,Unclassified,8.59,2.628435,True,False,True,22.465,561620.225283,0.765,4824317.74
+2026-12-04,ALLT,Allot Ltd. Ordinary Shares,Unclassified,9.38,2.625821,True,False,True,11.92,488563.050466,1.22,4582721.41
+2026-12-04,CBIO,"Crescent Biopharma, Inc. Common Stock",Unclassified,23.88,2.621401,True,False,True,27.41,1427244.446009,2.231,34082597.37
+2026-12-04,ZG,ZILLOW GROUP INC CLASS A,Unclassified,30.16,2.619939,True,False,True,74.8,848100.169085,0.842,25578701.1
+2026-12-04,NCNO,"nCino, Inc. Common Stock",Unclassified,19.66,2.609603,True,False,True,26.5099,1820301.021589,1.038,35787118.08
+2026-12-04,NNVC,NanoViricides Inc.,Unclassified,1.18,2.608696,True,False,True,1.93,159417.619052,0.92,188112.79
+2026-12-04,VSTS,Vestis Corporation,Unclassified,16.53,2.607076,True,False,True,16.9,2057257.899059,1.49,34006473.07
+2026-12-04,BLMN,"Bloomin' Brands, Inc. Common Stock",Unclassified,11.42,2.605571,True,False,True,12.63,1512607.798658,0.598,17273981.06
+2026-12-04,TRI,Thomson Reuters Corporation Common Shares,Unclassified,110.27,2.605378,True,False,True,138.0617,891128.120568,0.505,98264697.86
+2026-12-04,NEXR,Nexera Technologies Ltd Ordinary Shares,Unclassified,1.58,2.597403,True,False,False,299.1912,9797.875,0.12,15480.64
+2026-12-04,WFCF,"Where Food Comes From, Inc. Common Stock",Unclassified,13.85,2.592593,True,False,False,22.15,1489.547475,0.094,20630.23
+2026-12-04,RPD,"Rapid7, Inc. Common Stock",Unclassified,18.61,2.590959,True,False,True,19.11,1013853.699343,0.627,18867817.34
+2026-12-04,EW,Edwards Lifesciences Corp,Unclassified,107.67,2.581936,True,True,True,108,5476544.273654,1.273,589659521.94
+2026-12-04,AXSM,"Axsome Therapeutics, Inc",Unclassified,151.38,2.581826,True,False,True,260.19,828881.449274,0.981,125476073.79
+2026-12-04,SMMT,Summit Therapeutics Inc. Common Stock,Unclassified,29.05,2.577684,True,False,True,29.23,10768328.586454,0.854,312819945.44
+2026-12-04,BCG,"Binah Capital Group, Inc. Common Stock",Unclassified,1.99,2.57732,True,False,True,3.25,58003.610651,0.569,115427.19
+2026-12-04,OABI,"OmniAb, Inc. Common Stock",Unclassified,5.18,2.574257,True,False,True,5.47,908142.485963,0.659,4704178.08
+2026-12-04,WS,"Worthington Steel, Inc.",Unclassified,39.85,2.574003,True,False,True,49.17,300148.084087,1.122,11960901.15
+2026-12-04,AUNA,Auna S.A.,Unclassified,3.99,2.570694,True,False,True,6.29,234702.957875,1.004,936464.8
+2026-12-04,INCY,Incyte Genomics Inc,Unclassified,120.37,2.564758,True,False,True,132.6,1272073.889046,0.847,153119534.02
+2026-12-04,TRSG,Tungray Technologies Inc Class A Ordinary Shares,Unclassified,1.1999,2.564322,True,False,False,1.75,2885,,3461.71
+2026-12-04,OLMA,"Olema Oncology, Inc. Common Stock",Unclassified,9.6,2.564103,True,False,True,36.2591,1589732.349325,1.071,15261430.55
+2026-12-04,IT,"Gartner, Inc.",Unclassified,189.74,2.562162,True,False,True,256.895,862403.293421,0.915,163632400.89
+2026-12-04,GCT,GigaCloud Technology Inc Class A Ordinary Shares,Unclassified,71.71,2.560069,True,True,True,70,575563.503756,0.815,41273658.85
+2026-12-04,MGNI,"Magnite, Inc. Common Stock",Unclassified,28.86,2.558635,True,False,True,29.78,3208816.37153,1.158,92606440.48
+2026-12-04,IAG,IAMGold Corporation,Unclassified,18.47,2.554137,True,False,True,24.87,5100345.610384,0.92,94203383.42
+2026-12-04,SUPN,"Supernus, Inc. Common Stock",Unclassified,31.33,2.553191,True,False,True,59.68,2130735.7928,0.673,66755952.39
+2026-12-04,IDCC,"InterDigital, Inc.",Unclassified,267.86,2.54977,True,False,True,387.3,863818.462968,3.627,231382413.49
+2026-12-04,GMED,GLOBUS MEDICAL INC,Unclassified,75.3,2.546643,True,False,True,101.3975,1103149.907268,0.524,83067188.02
+2026-12-04,HOFT,Hooker Furnishings Corporation Common Stock,Unclassified,14.1,2.545455,True,False,True,18.09,62126.3843,1.259,875982.02
+2026-12-04,MSM,"MSC Industrial Direct Co., Inc. Class A",Unclassified,121.29,2.53614,True,False,True,133.95,1147574.097203,1.342,139189262.25
+2026-12-04,FNV,Franco-Nevada Corporation,Unclassified,269.09,2.526099,True,False,True,285.67,423105.912243,0.514,113853569.93
+2026-12-04,DRH,Diamondrock Hospitality Company Common Stock,Unclassified,15.04,2.522154,True,True,True,14.86,4690773.102376,1.383,70549227.46
+2026-12-04,EQX,Equinox Gold Corp.,Unclassified,10.18,2.517623,True,False,True,18.96,10671617.654428,0.915,108637067.72
+2026-12-04,GDDY,GoDaddy Inc,Unclassified,100.62,2.516556,True,False,True,131.525,1395316.881687,0.946,140396784.64
+2026-12-04,LSF,"Laird Superfood, Inc.",Unclassified,2.04,2.512563,True,False,True,5.11,52907.792338,0.793,107931.9
+2026-12-04,RKDA,"Arcadia Biosciences, Inc.",Unclassified,0.1714,2.511962,True,False,True,3.87,57004.61066,0.043,9770.59
+2026-12-04,SPNT,SiriusPoint Ltd.,Unclassified,26.95,2.51046,True,False,True,27.55,1071941.532005,0.943,28888824.29
+2026-12-04,PRGS,Progress Software Corp (DE),Unclassified,38.01,2.508091,True,False,True,47.25,326327.476759,0.703,12403707.39
+2026-12-04,ATEN,A10 NETWORKS INC,Unclassified,35.21,2.503639,True,False,True,38.49,3469572.50219,2.456,122163647.8
+2026-12-04,LOCO,"El Pollo Loco Holdings, Inc.",Unclassified,15.6,2.496715,True,False,True,17.4,200992.96055,0.614,3135490.18
+2026-12-04,FIEE,"FiEE, Inc Common Stock",Unclassified,2.88,2.491103,True,False,True,10.59,13219.2881,0.675,38071.55
+2026-12-04,XERS,"Xeris Biopharma Holdings, Inc. Common Stock",Unclassified,18.94,2.489177,True,True,True,18.74,2033012.656386,0.542,38505259.71
+2026-12-04,SKY,"Champion Homes, Inc.",Unclassified,99,2.484472,True,True,True,99.73,344500.445236,0.568,34105544.08
+2026-12-04,B,Barrick Mining Corporation,Unclassified,37.96,2.483801,True,False,True,54.69,9328366.279902,0.803,354104783.99
+2026-12-04,ALC,Alcon Inc. Ordinary Shares,Unclassified,77.17,2.4834,True,False,True,87.64,2125304.988262,0.712,164009785.94
+2026-12-04,AIFU,AIFU Inc. Class A Ordinary Share,Unclassified,11.57,2.480071,True,False,True,68,42499.76,,491722.22
+2026-12-04,ELOG,Eastern International Ltd. Ordinary Shares,Unclassified,2.48,2.479339,True,False,True,2.83,2908037.761501,2.374,7211933.65
+2026-12-04,AGCC,Agencia Comercial Spirits Ltd Class A Ordinary Shares,Unclassified,10.77,2.473834,True,False,True,25.725,202601.053363,1.978,2182013.34
+2026-12-04,DXC,DXC Technology Company,Unclassified,15.76,2.470741,True,False,True,16.38,2435703.636241,0.956,38386689.31
+2026-12-04,ADSE,ADS-TEC ENERGY PLC Ordinary Shares,Unclassified,11.2,2.470265,True,False,True,13.5,4294.2925,0.138,48096.08
+2026-12-04,CLPS,CLPS Incorporation Common Stock,Unclassified,0.83,2.469136,True,False,True,1.24,434.664,0.031,360.77
+2026-12-04,HAFN,Hafnia Limited,Unclassified,9.13,2.469136,True,False,True,11.115,1327470.537631,0.576,12119806.01
+2026-12-04,FIVN,"FIVE9, INC.",Unclassified,26.17,2.466719,True,False,True,40,1879394.360387,0.886,49183750.41
+2026-12-04,NGVC,"NATURAL GROCERS BY VITAMIN COTTAGE, INC",Unclassified,27.43,2.465446,True,False,True,34.59,117614.175202,0.893,3226156.83
+2026-12-04,KEQU,Kewaunee Scientific Corp,Unclassified,34.96,2.461899,True,False,True,43.36,5431.5446,,189886.8
+2026-12-04,VIOT,"Viomi Technology Co., Ltd American Depositary Shares",Unclassified,1.25,2.459016,True,False,True,2.55,38893,0.706,48616.25
+2026-12-04,FUN,Six Flags Entertainment Corporation,Unclassified,12.1,2.455546,True,False,True,26.28,2435777.091594,0.547,29472902.81
+2026-12-04,FWRG,"First Watch Restaurant Group, Inc. Common Stock",Unclassified,13.79,2.451709,True,False,True,18.15,1003801.146512,0.693,13842417.81
+2026-12-04,MFA,"MFA Financial, Inc",Unclassified,6.27,2.45098,True,False,True,10.43,2368326.719026,0.723,14849408.53
+2026-12-04,RS,"Reliance, Inc.",Unclassified,429.8,2.45042,True,False,True,454.93,295030.462979,0.908,126804092.99
+2026-12-04,FRNM,"Freenome, Inc. Common stock",Unclassified,9.63,2.446809,True,False,False,17.5,828682.756338,0.867,7980214.94
+2026-12-04,PLX,"Protalix BioTherapeutics, Inc. Common Stock",Unclassified,3.35,2.446483,True,False,True,3.37,920357.16103,0.683,3083196.49
+2026-12-04,CGAU,Centerra Gold Inc.,Unclassified,20.53,2.44511,True,False,True,24.5199,862628.413883,0.747,17709761.34
+2026-12-04,AEO,American Eagle Outfitters,Unclassified,20.95,2.444988,True,False,True,28.46,5328786.845965,0.981,111638084.42
+2026-12-04,NEXN,Nexxen International Ltd. Ordinary Shares,Unclassified,9.22,2.444444,True,False,True,11.3,310906.173498,0.418,2866554.92
+2026-12-04,PLBL,Polibeli Group Ltd Class A Ordinary Shares,Unclassified,8.39,2.442002,True,False,False,11.75,161993.359752,0.866,1359124.29
+2026-12-04,BRSL,Brightstar Lottery PLC,Unclassified,8.81,2.44186,True,False,True,16.41,1429573.822216,0.684,12594545.37
+2026-12-04,BIYA,Baiya International Group Inc Class A Ordinary Shares,Unclassified,1.26,2.439024,True,False,True,87.9,40712.845133,1.14,51298.18
+2026-12-04,FDS,Factset Research Systems,Unclassified,332.06,2.427589,True,False,True,348,324393.637062,0.682,107718151.12
+2026-12-04,FFTT,Masonglory Limited Ordinary Shares,Unclassified,3.8,2.425876,True,False,False,4.3,1645972.678063,8.711,6254696.18
+2026-12-04,ETD,Ethan Allen Interiors Inc,Unclassified,14.37,2.423378,True,False,True,25.26,1038706.60131,1.143,14926213.86
+2026-12-04,DRTS,Alpha Tau Medical Ltd. Ordinary Shares,Unclassified,12.26,2.422723,True,False,True,15.79,327897.765639,0.475,4020026.61
+2026-12-04,DAC,Danaos Corporation,Unclassified,150.97,2.415033,True,False,True,172.7616,202456.65423,1.113,30564881.09
+2026-12-04,TM,Toyota Motor Corporation American Depositary Shares (Each representing ten Ordinary Shares),Unclassified,217.22,2.413956,True,False,True,248.9,278552.996747,0.727,60507281.95
+2026-12-04,MOH,"Molina Healthcare, Inc.",Unclassified,215.15,2.413366,True,False,True,244.89,599191.016996,0.769,128915947.31
+2026-12-04,LXRX,"Lexicon Pharmaceuticals, Inc.",Unclassified,2.13,2.403846,True,False,True,2.68,2416844.234997,0.872,5147878.22
+2026-12-04,FUND,"Sprott Focus Trust, Inc.",Unclassified,9.8,2.403344,True,False,True,10.99,17308.2499,0.711,169620.85
+2026-12-04,ADXN,Addex Therapeutics Ltd American Depositary Shares,Unclassified,3.41,2.402402,True,False,False,10.43,6706.554045,,22869.35
+2026-12-04,HMC,"Honda Motor Co., Ltd. American Depositary Share, each representing three (3) shares of Common Stock",Unclassified,34.57,2.399289,True,False,True,36.88,546283.778229,0.757,18885030.21
+2026-12-04,PARR,"Par Pacific Holdings, Inc. Common Stock",Unclassified,66.65,2.396682,True,False,True,90.74,525240.336066,0.738,35007268.4
+2026-12-04,RJET,Republic Airways Holdings Inc. Common Stock,Unclassified,21.9,2.384292,True,False,True,26.7,117740.116094,0.883,2578508.54
+2026-12-04,LLY,Eli Lilly & Co.,Unclassified,1424.07,2.381106,True,False,True,1475.25,2976298.910244,0.938,4238457989.11
+2026-12-04,PTCT,"PTC Therapeutics, Inc.",Unclassified,62.78,2.380952,True,False,True,90.87,765534.94106,0.92,48060283.6
+2026-12-04,SLS,"SELLAS Life Sciences Group, Inc. Common Stock",Unclassified,18.08,2.378256,True,False,True,24.89,8719779.302245,0.506,157653609.78
+2026-12-04,METCI,"Ramaco Resources, Inc. 8.250% Senior Notes due 2030",Unclassified,24.99,2.376075,True,False,True,25.5799,5652.2217,,141249.02
+2026-12-04,ASBH,"American Savings Bank, N.A.",Unclassified,19.42,2.372167,True,False,False,22.505,105063.0716,0.415,2040324.85
+2026-12-04,YPF,YPF Sociedad Anonima American Depositary Shares (Each representing ten (10) Class D shares of Capital Stock),Unclassified,33.25,2.37069,True,False,True,57.87,4120329.447689,1.776,137000954.14
+2026-12-04,SPT,"Sprout Social, Inc Class A Common Stock",Unclassified,10.82,2.365184,True,False,True,13.35,1015243.344104,1.166,10984932.98
+2026-12-04,MHH,"Mastech Digital, Inc.",Unclassified,5.63,2.363636,True,False,True,8.2,11132.3776,1.463,62675.29
+2026-12-04,HDB,HDFC Bank Limited,Unclassified,28.63,2.359671,True,False,True,36.73,8230874.845493,0.78,235649946.83
+2026-12-04,BXBL,"BOXABL, Inc. Common stock",Unclassified,0.9137,2.352414,True,False,False,11.9899,289550.933588,0.987,264562.69
+2026-12-04,AU,AngloGold Ashanti plc,Unclassified,82.91,2.345389,True,False,True,129.14,2357944.379167,0.786,195497168.48
+2026-12-04,ATTO,"Attovia Therapeutics, Inc. Common Stock",Unclassified,17.48,2.34192,True,False,False,28,769381.7984,3.197,13448793.84
+2026-12-04,UPBD,"Upbound Group, Inc. Common Stock",Unclassified,30.31,2.329507,True,True,True,29.91,1530160.112791,1.061,46379153.02
+2026-12-04,EVTC,"EVERTEC, INC.",Unclassified,31.19,2.329396,True,False,True,35.285,244361.69462,0.643,7621641.26
+2026-12-04,COGT,"Cogent Biosciences, Inc. Common Stock",Unclassified,39.99,2.328557,True,False,True,43.73,3963820.553912,1.369,158513183.95
+2026-12-04,OGG,Osisko Gold Group Inc.,Unclassified,2.2,2.325581,True,False,False,3.2497,695476.473819,0.317,1530048.24
+2026-12-04,VIRT,"Virtu Financial, Inc. Class A",Unclassified,60.98,2.315436,True,False,True,68.7599,1757420.311228,1.309,107167490.58
+2026-12-04,LRN,"Stride, Inc.",Unclassified,83.58,2.313625,True,False,True,103.67,1000606.024383,1.235,83630651.52
+2026-12-04,NHC,National Healthcare Corp.,Unclassified,193.5,2.294354,True,False,True,248.2,84179.380369,0.752,16288710.1
+2026-12-04,OHI,Omega Healthcare Investors Inc.,Unclassified,48.65,2.291842,True,False,True,52.39,2431462.593556,1.177,118290655.18
+2026-12-04,FENG,Phoenix New Media Limited American Depositary Shares (each representing forty-eight (48) Class A Ordinary Shares),Unclassified,1.34,2.290076,True,False,True,2.1,5610.25,,7517.74
+2026-12-04,CALM,Cal-Maine Foods Inc,Unclassified,68,2.286402,True,False,True,95.25,821211.34235,0.871,55842371.28
+2026-12-04,CSTL,"Castle Biosciences, Inc. Common Stock",Unclassified,36.74,2.282851,True,False,True,44.28,361328.628421,0.619,13275213.81
+2026-12-04,CBL,"CBL & Associates Properties, Inc.",Unclassified,51.23,2.275903,True,False,True,60.3999,115724.005753,0.518,5928540.81
+2026-12-04,CPIX,Cumberland Pharmaceuticals Inc,Unclassified,8.11,2.269861,True,False,True,9.2799,158437.662218,0.688,1284929.44
+2026-12-04,SCHL,Scholastic Corp,Unclassified,38.8,2.266737,True,False,True,48.07,241761.530487,0.958,9380347.38
+2026-12-04,EDRY,EuroDry Ltd. Common Shares,Unclassified,39.34,2.261502,True,False,True,73.07,28203.53926,0.301,1109527.23
+2026-12-04,MATX,"Matsons, Inc.",Unclassified,204.4,2.261357,True,False,True,240.87,290018.019047,0.748,59279683.09
+2026-12-04,CIM,Chimera Investment Corp.,Unclassified,6.8,2.255639,True,False,True,14.175,1573448.793247,0.78,10699451.79
+2026-12-04,OR,OR Royalties Inc.,Unclassified,36.3,2.253521,True,False,True,48.06,486029.703407,0.473,17642878.23
+2026-12-04,WHF,"WhiteHorse Finance, Inc.",Unclassified,8.17,2.252816,True,False,True,8.535,66665.741624,0.775,544659.11
+2026-12-04,TRMD,TORM plc Class A Common Stock,Unclassified,35.89,2.250712,True,False,True,43.31,524965.955513,0.494,18841028.14
+2026-12-04,MKC.V,"McCormick & Company, Incorporated Voting CS",Unclassified,49.53,2.250206,True,False,True,72.14,6691.44063,1.231,331427.05
+2026-12-04,PPTA,Perpetua Resources Corp. Common Shares,Unclassified,17.74,2.247839,True,False,True,37.37,1364092.793707,0.646,24199006.16
+2026-12-04,CNS,Cohen & Steers Inc.,Unclassified,69.18,2.246527,True,False,True,86.56,257132.187645,0.976,17788404.74
+2026-12-04,WEST,Westrock Coffee Company Common Stock,Unclassified,8.68,2.237927,True,False,True,10.998,389201.50123,0.651,3378269.03
+2026-12-04,AEI,Alset Inc. Common Stock (TX),Unclassified,3.1999,2.233227,True,False,True,19.8945,2735.027954,0.02,8751.82
+2026-12-04,CTRE,"CareTrust REIT, Inc",Unclassified,38.92,2.232729,True,False,True,43.62,2469713.602122,0.666,96121253.39
+2026-12-04,BAX,Baxter International Inc.,Unclassified,26.57,2.231628,True,False,True,30,5606506.086548,1.017,148964866.72
+2026-12-04,BRC,Brady Corporation,Unclassified,76.6,2.228747,True,False,True,99.285,352966.5579,0.885,27037238.34
+2026-12-04,GSL,"Global Ship Lease, Inc.",Unclassified,41.3,2.227723,True,False,True,46.57,203133.876205,0.69,8389429.09
+2026-12-04,WDFC,Wd-40 Co,Unclassified,233.41,2.220373,True,False,True,298.899,150770.970597,1.556,35191452.25
+2026-12-04,LQDT,"Liquidity Services, Inc.",Unclassified,34.1,2.218225,True,False,True,47.305,227052.765897,0.53,7742499.32
+2026-12-04,RPAY,Repay Holdings Corporation Class A Common Stock,Unclassified,4.15,2.216749,True,False,True,4.805,626910.590554,1.13,2601678.95
+2026-12-04,ARDT,"Ardent Health, Inc.",Unclassified,16.62,2.214022,True,False,True,18.57,802732.204908,0.527,13341409.25
+2026-12-04,AHR,"American Healthcare REIT, Inc.",Unclassified,61.99,2.209398,True,True,True,60.77,5403198.647381,1.776,334944284.15
+2026-12-04,EXEL,Exelixis Inc,Unclassified,70.32,2.209302,True,False,True,73.69,1734909.400355,0.703,121998829.03
+2026-12-04,ICFI,"ICF International, Inc.",Unclassified,85.65,2.207637,True,False,True,100.63,255293.586547,1.21,21865895.69
+2026-12-04,VCEL,Vericel Corporation,Unclassified,63.04,2.204929,True,True,True,62.49,547490.330129,0.591,34513790.41
+2026-12-04,ENSC,"Ensysce Biosciences, Inc. Common Stock",Unclassified,0.3203,2.201659,True,False,True,1.685,552621.038852,2.399,177004.52
+2026-12-04,DGX,Quest Diagnostics Inc.,Unclassified,270.37,2.199962,True,True,True,271.19,915767.608573,0.938,247596088.33
+2026-12-04,RXST,"RxSight, Inc. Common Stock",Unclassified,6.97,2.199413,True,False,True,13.22,913948.913183,1.012,6370223.92
+2026-12-04,Z,"Zillow Group, Inc. Class C Capital Stock",Unclassified,29.75,2.198557,True,False,True,77.07,3370904.912641,0.845,100284421.15
+2026-12-04,CARS,Cars.com Inc. Common Stock,Unclassified,13.02,2.197802,True,False,True,14.02,647792.561168,0.665,8434259.15
+2026-12-04,HLMN,Hillman Solutions Corp. Common Stock,Unclassified,8.37,2.197802,True,False,True,10.85,1150197.3631,0.718,9627151.93
+2026-12-04,CPRT,Copart Inc,Unclassified,28.38,2.196615,True,False,True,41.79,11252722.288354,0.975,319352258.54
+2026-12-04,PTGX,"Protagonist Therapeutics, Inc",Unclassified,146.22,2.194576,True,False,True,160.81,730698.654497,1.264,106842757.26
+2026-12-04,AEM,Agnico Eagle Mines Ltd.,Unclassified,182.71,2.192516,True,False,True,255.24,1834411.640661,0.724,335165350.87
+2026-12-04,IIIV,"i3 Verticals, Inc. Class A Common Stock",Unclassified,20.06,2.190525,True,False,True,27.86,129549.639683,0.465,2598765.77
+2026-12-04,GWW,"W.W. Grainger, Inc.",Unclassified,1480.64,2.18428,True,False,True,1521.41,223443.78915,0.676,330839811.97
+2026-12-04,GNK,GENCO SHIPPING & TRADING LTD,Unclassified,23.88,2.182285,True,False,True,28.42,365064.731256,0.478,8717745.78
+2026-12-04,DOGZ,Dogness (International) Corporation Class A Common Stock,Unclassified,0.6707,2.17855,True,False,True,12.8,267046.134513,0.031,179107.84
+2026-12-04,BNL,"Broadstone Net Lease, Inc.",Unclassified,18.32,2.175125,True,False,True,23.1,1992784.455091,0.974,36507811.22
+2026-12-04,SWIM,"Latham Group, Inc. Common Stock",Unclassified,8.93,2.173913,True,True,True,8.9662,805157.830188,0.779,7190059.42
+2026-12-04,HNI,HNI Corporation,Unclassified,50.3,2.173471,True,False,True,52.79,568848.627248,1.254,28613085.95
+2026-12-04,CRD.B,Crawford & Company Class B,Unclassified,11.29,2.171946,True,False,True,13.59,3338.28987,0.606,37689.29
+2026-12-04,THO,"Thor Industries, Inc.",Unclassified,74.34,2.171523,True,False,True,122.83,893002.783304,1.116,66385826.91
+2026-12-04,WK,Workiva Inc.,Unclassified,69.19,2.170703,True,False,True,93.71,726912.637644,0.956,50295085.4
+2026-12-04,DPRO,Draganfly Inc. Common Shares,Unclassified,2.83,2.166065,True,False,True,10.62,796920.096214,0.834,2255283.87
+2026-12-04,SON,Sonoco Products Company,Unclassified,48.15,2.164227,True,False,True,60.67,780909.108235,0.831,37600773.56
+2026-12-04,LVS,Las Vegas Sands Corp.,Unclassified,36.36,2.163529,True,False,True,68.37,9451177.363505,1.489,343644808.94
+2026-12-04,TKO,"TKO Group Holdings, Inc.",Unclassified,208.37,2.162189,True,False,True,226.94,1738901.276181,1.439,362334858.92
+2026-12-04,HWBK,Hawthorn Bancshars Inc.,Unclassified,41.27,2.153465,True,True,True,40.735,39371.656856,1.534,1624868.28
+2026-12-04,PTON,"Peloton Interactive, Inc. Class A Common Stock",Unclassified,5.93,2.153316,True,False,True,7.02,8556750.578484,0.75,50741530.93
+2026-12-04,VZ,Verizon Communications,Unclassified,48.45,2.150538,True,False,True,51.68,22625156.350421,1.157,1096188825.18
+2026-12-04,RKT,"Rocket Companies, Inc.",Unclassified,15.22,2.147651,True,False,True,24.36,47644225.880405,0.947,725145117.9
+2026-12-04,CNMD,CONMED Corporation,Unclassified,46.2,2.144594,True,False,True,54.8,248052.640555,0.738,11460031.99
+2026-12-04,BKD,"Brookdale Senior Living, Inc.",Unclassified,9.53,2.143623,True,False,True,17.09,3610209.374835,0.403,34405295.34
+2026-12-04,RECT,Rectitude Holdings Ltd Ordinary Shares,Unclassified,1.43,2.142857,True,False,True,2.9,2824.4206,0.389,4038.92
+2026-12-04,TPL,Texas Pacific Land Corporation,Unclassified,279.7,2.139936,True,False,True,547.2,534213.800144,0.876,149419599.9
+2026-12-04,MD,"Pediatrix Medical Group, Inc.",Unclassified,30.58,2.137609,True,False,True,33.7399,324401.332404,0.583,9920192.74
+2026-12-04,MTDR,MATADOR RESOURCES COMPANY,Unclassified,49.52,2.124149,True,False,True,66.8387,2239167.177393,1.5,110883558.62
+2026-12-04,MCFT,"MasterCraft Boat Holdings, Inc. Common Stock",Unclassified,22.14,2.121771,True,False,True,28.44,91977.438238,0.526,2036380.48
+2026-12-04,SFD,"Smithfield Foods, Inc. Common Stock",Unclassified,19.3,2.116402,True,False,True,29.805,1510017.948133,0.998,29143346.4
+2026-12-04,LEGH,Legacy Housing Corporation Common Stock,Unclassified,30.01,2.109561,True,False,True,39.38,49430.681518,0.499,1483414.75
+2026-12-04,ZBIO,"Zenas BioPharma, Inc. Common Stock",Unclassified,26.18,2.106084,True,False,True,44.6,375190.621311,0.723,9822490.47
+2026-12-04,AKO.B,Embotelladora Andina S.A. Series B,Unclassified,28.65,2.102637,True,False,True,33.86,2664.210567,0.48,76329.63
+2026-12-04,SNN,Smith & Nephew plc,Unclassified,31.57,2.102199,True,False,True,37.09,1109436.725707,0.762,35024917.43
+2026-12-04,HOG,"Harley-Davidson, Inc.",Unclassified,34.06,2.098321,True,False,True,35.38,1869059.967874,1.003,63660182.51
+2026-12-04,SENEB,Seneca Foods Corp,Unclassified,36.99,2.097709,True,False,False,41.706,6168.5372,,228174.19
+2026-12-04,LILAK,Liberty Latin America Ltd. Class C Common Stock,Unclassified,9.75,2.094241,True,False,True,10.42,1113809.148514,0.571,10859639.2
+2026-12-04,SVV,"Savers Value Village, Inc.",Unclassified,9.77,2.089864,True,False,True,12.69,1609149.214254,0.995,15721387.82
+2026-12-04,ERAS,"Erasca, Inc. Common Stock",Unclassified,19.1,2.084447,True,False,True,24.28,6661566.462032,1.009,127235919.42
+2026-12-04,EXPE,"Expedia Group, Inc. Common Stock",Unclassified,258.23,2.083333,True,False,True,342,1220451.382904,0.642,315157160.61
+2026-12-04,VOXR,Vox Royalty Corp. Common Stock,Unclassified,4.41,2.083333,True,False,True,6.7,424844.294576,0.612,1873563.34
+2026-12-04,VTR,"Ventas, Inc.",Unclassified,90.74,2.081224,True,False,True,101.6,2362138.172579,0.721,214340417.78
+2026-12-04,TAK,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),Unclassified,23.12,2.075055,True,True,True,23.11,3814745.01337,1.068,88196904.71
+2026-12-04,IBN,ICICI Bank Limited,Unclassified,37.42,2.073104,True,True,True,37.39,5371920.443182,0.615,201017262.98
+2026-12-04,FGBI,FIRST GUARANTY BANCSHARES INC,Unclassified,9.85,2.072539,True,False,True,13.25,21448.263549,0.486,211265.4
+2026-12-04,HCSG,Healthcare Services Group,Unclassified,26.11,2.071931,True,False,True,27.05,264190.549234,0.514,6898015.24
+2026-12-04,PARA,"Parabolic Technologies, Inc. Class A Common Stock",Unclassified,2.96,2.068966,True,False,False,1940,131950.783603,0.069,390574.32
+2026-12-04,RYZ,Ryerson Holding Corporation,Unclassified,29.62,2.06754,True,False,False,33.72,284867.82308,0.536,8437784.92
+2026-12-04,TFPM,Triple Flag Precious Metals Corp.,Unclassified,31.6,2.067183,True,False,True,41.7,398271.574962,0.559,12585381.77
+2026-12-04,ZD,"Ziff Davis, Inc. Common Stock",Unclassified,52.38,2.065472,True,False,True,60.4801,445035.782128,0.826,23310974.27
+2026-12-04,TX,Ternium S.A. American Depositary Shares,Unclassified,52.93,2.063247,True,False,True,60.21,344900.010927,0.591,18255557.58
+2026-12-04,FNF,"Fidelity National Financial, Inc.",Unclassified,43.62,2.058961,True,False,True,59.3,3015467.670569,0.841,131534699.79
+2026-12-04,FOUR,"Shift4 Payments, Inc.",Unclassified,43.73,2.053676,True,False,True,71.57,1077532.281116,0.433,47120486.65
+2026-12-04,NXTS,Nexentis Technologies Inc. Common Stock,Unclassified,1.99,2.051282,True,False,False,119,11513.383673,0.536,22911.63
+2026-12-04,PHOE,Phoenix Asia Holdings Limited Ordinary Shares,Unclassified,19.9,2.051282,True,False,False,133.12,1328.796922,,26443.06
+2026-12-04,HCKT,Hackett Group Inc (The).,Unclassified,12.97,2.045633,True,False,True,20.68,156735.679362,0.688,2032861.76
+2026-12-04,AMCX,AMC Global Media Inc. Class A Common Stock,Unclassified,9.5,2.040816,True,False,True,12.925,401223.504589,0.797,3811623.29
+2026-12-04,ANGO,"AngioDynamics, Inc.",Unclassified,11,2.040816,True,False,True,16.29,213908.324611,0.533,2352991.57
+2026-12-04,CTSH,Cognizant Technology Solutions,Unclassified,66.02,2.040185,True,False,True,87.03,6127455.795068,1.209,404534631.59
+2026-12-04,FDMT,"4D Molecular Therapeutics, Inc. Common Stock",Unclassified,11.52,2.037201,True,False,True,16.93,1065655.159252,0.913,12276347.43
+2026-12-04,SBLK,Star Bulk Carriers Corp.,Unclassified,28.21,2.025316,True,False,True,32.88,1258390.479565,0.751,35499195.43
+2026-12-04,QUCY,Quantum Cyber N.V. Ordinary Shares,Unclassified,1.01,2.020202,True,False,False,4.93,1777510.963279,1.888,1795286.07
+2026-12-04,PK,Park Hotels & Resorts Inc. Common Stock,Unclassified,17.21,2.015412,True,True,True,17.14,3706447.313228,1.189,63787958.26
+2026-12-04,SBFM,Sunshine Biopharma Inc.,Unclassified,2.54,2.008032,True,False,True,464,18451.9477,0.393,46867.95
+2026-12-04,ADNT,Adient plc Ordinary Shares,Unclassified,15.26,2.005348,True,False,True,27.32,845863.268393,0.565,12907873.48
+2026-12-04,MDLN,Medline Inc. Class A common stock,Unclassified,39.17,2.005208,True,False,False,50.8762,5136316.467106,0.444,201189516.02
+2026-12-04,ADSK,Autodesk Inc,Unclassified,241.85,2.003374,True,False,True,309.22,1386808.159459,0.669,335399553.37
+2026-12-04,PRMB,Primo Brands Corporation,Unclassified,23.95,2.001704,True,False,True,26.2124,4065155.773988,0.63,97360480.79
+2026-12-04,HTLM,HomesToLife Ltd Ordinary Shares,Unclassified,1.02,2.0,True,False,False,4.19,514.963963,0.033,525.26
+2026-12-04,NTIP,"Network-1 Technologies, Inc.",Unclassified,1.53,2.0,True,False,True,1.75,27947.4718,1.436,42759.63
+2026-12-04,AXTA,Axalta Coating Systems Ltd.,Unclassified,39.18,1.9516,False,True,True,38.78,2640460.577222,2.018,103453245.42
+2026-12-04,EXLS,"ExlService Holdings, Inc.",Unclassified,45.97,1.906451,False,True,True,45.765,2050519.372196,1.169,94262375.54
+2026-12-04,PCTY,Paylocity Holding Corporation Common Stock,Unclassified,186.6,1.889265,False,True,True,185.925,456884.457347,0.643,85254639.74
+2026-12-04,ICCC,Immucell Corp,Unclassified,13.06,1.872075,False,True,True,13.065,18776.052678,0.852,245215.25
+2026-12-04,IBEX,IBEX Limited Common Shares,Unclassified,61.51,1.854612,False,True,True,60.84,87477.485229,0.501,5380740.12
+2026-12-04,SN,"SharkNinja, Inc.",Unclassified,262.71,1.829528,False,True,True,258.98,1484577.702254,0.602,390013408.16
+2026-12-04,FCN,"FTI Consulting, Inc.",Unclassified,213.91,1.789198,False,True,True,213.7299,386238.011082,0.944,82620172.95
+2026-12-04,WEN,The Wendy's Company,Unclassified,9.71,1.781971,False,True,True,9.575,7143378.121314,1.071,69362201.56
+2026-12-04,REGN,Regeneron Pharmaceuticals Inc,Unclassified,1018.84,1.74461,False,True,True,1013.729,985958.149092,1.072,1004533600.62
+2026-12-04,AMGN,Amgen Inc,Unclassified,485.35,1.639722,False,True,True,485.99,2302632.171986,0.812,1117582524.67
+2026-12-04,ABM,"ABM Industries, Inc.",Unclassified,55.63,1.625868,False,True,True,55.7,351526.09779,0.981,19555396.82
+2026-12-04,WSBK,"Winchester Bancorp, Inc. Common Stock",Unclassified,14.095,1.622206,False,True,True,13.9718,15726.0007,1.523,221657.98
+2026-12-04,CLMB,"Climb Global Solutions, Inc. Common Stock",Unclassified,45.71,1.600356,False,True,True,45.7,141835.042604,0.748,6483279.8
+2026-12-04,III,"Information Services Group, Inc.",Unclassified,6.53,1.55521,False,True,True,6.53,309484.884453,1.183,2020936.3
+2026-12-04,ADP,Automatic Data Processing,Unclassified,320.06,1.538657,False,True,True,319.92,1777883.497675,0.807,569029392.27
+2026-12-04,CDW,CDW Corporation,Unclassified,183.99,1.534132,False,True,True,185.73,1053103.793879,0.741,193760567.04
+2026-12-04,ZIM,ZIM Integrated Shipping Services Ltd.,Unclassified,31.27,1.525974,False,True,True,31.1,1032002.863601,0.631,32270729.54
+2026-12-04,EXPO,Exponent Inc,Unclassified,94.04,1.522185,False,True,True,93.79,268655.293068,0.671,25264343.76
+2026-12-04,WTRG,"Essential Utilities, Inc.",Unclassified,47.57,1.450203,False,True,True,46.98,2147588.443713,0.965,102160782.27
+2026-12-04,LH,Labcorp Holdings Inc.,Unclassified,381.83,1.396819,False,True,True,382.84,477326.941914,0.715,182257746.23
+2026-12-04,KIDS,OrthoPediatrics Corp. Common Stock,Unclassified,34.15,1.36539,False,True,True,34.71,255007.923198,1.257,8708520.58
+2026-12-04,OMC,Omnicom Group Inc.,Unclassified,93.47,1.300531,False,True,True,93.29,2454399.236771,0.93,229412696.66
+2026-12-04,RMNI,"Rimini Street, Inc. (DE) Common Stock",Unclassified,5.62,1.261261,False,True,True,5.68,794054.390393,1.096,4462585.67
+2026-12-04,NATL,NCR Atleos Corporation,Unclassified,49.86,1.259139,False,True,True,50,952415.983163,1.271,47487460.92
+2026-12-04,ELAN,Elanco Animal Health Incorporated Common Stock,Unclassified,27.61,1.246791,False,True,True,27.98,6590716.490091,1.102,181969682.29
+2026-12-04,CACI,CACI INTERNATIONAL CLA,Unclassified,713.57,1.171116,False,True,True,707.81,210785.642337,1.064,150410310.8
+2026-12-04,AWK,"American Water Works Company, Inc",Unclassified,157.04,1.133436,False,True,True,155.39,1605800.702144,0.756,252174942.26
+2026-12-04,BBY,"Best Buy Company, Inc.",Unclassified,105.61,1.129944,False,True,True,106.83,2771018.267523,0.863,292647239.23
+2026-12-04,PLMR,"Palomar Holdings, Inc. Common stock",Unclassified,169.69,1.060092,False,True,True,169.315,196622.50993,0.59,33364873.71
+2026-12-04,MAS,Masco Corporation,Unclassified,87.93,1.05735,False,True,True,87.86,1818745.460405,0.932,159922288.33
+2026-12-04,AJG,Arthur J. Gallagher & Co.,Unclassified,290.77,1.056546,False,True,True,294.615,1145219.078701,0.746,332995351.51
+2026-12-04,LIVN,LivaNova PLC Ordinary Shares,Unclassified,98.1,1.05068,False,True,True,99.3799,1027126.597529,1.608,100761119.22
+2026-12-04,YUM,"Yum! Brands, Inc.",Unclassified,168.6,1.000419,False,True,True,170.14,1610414.837941,0.811,271515941.68
+2026-12-04,SHO,"Sunstone Hotel Investors, Inc.",Unclassified,13.41,0.978916,False,True,True,13.35,1620304.554104,0.731,21728284.07
+2026-12-04,LLYVK,"Liberty Live Holdings, Inc. Series C Liberty Live Group Common Stock",Unclassified,114.29,0.927234,False,True,True,114.32,180190.190501,0.456,20593936.87
+2026-12-04,FWONA,Liberty Media Corporation Series A Common Stock,Unclassified,106.8,0.868908,False,True,True,106.53,185092.901697,0.598,19767921.9
+2026-12-04,OSW,OneSpaWorld Holdings Limited Common Shares,Unclassified,32.84,0.859951,False,True,True,33.14,734082.903749,0.907,24107282.56
+2026-12-04,DEO,Diageo plc,Unclassified,105.04,0.815817,False,True,True,104.25,779009.47016,0.703,81827154.75
+2026-12-04,LLYVA,"Liberty Live Holdings, Inc. Series A Liberty Live Group Common Stock",Unclassified,111.93,0.792436,False,True,True,112.085,62634.667891,0.398,7010698.38
+2026-12-04,CRAI,"CRA International, Inc.",Unclassified,235.21,0.710769,False,True,True,238.205,103368.905799,0.786,24313400.33
+2026-12-04,RHP,"Ryman Hospitality Properties, Inc",Unclassified,141.01,0.707042,False,True,True,140.57,678407.065884,1.286,95662180.36
+2026-12-04,SIRI,"Sirius XM Holdings,  Inc",Unclassified,33.6,0.689242,False,True,True,33.76,3798406.971265,0.998,127626474.23
+2026-12-04,WTW,Willis Towers Watson Public Limited Company Ordinary Shares,Unclassified,355.61,0.670932,False,True,True,360.22,431108.020561,0.809,153306323.19
+2026-12-04,USFD,US Foods Holding Corp.,Unclassified,114.16,0.643569,False,True,True,113.46,1809654.466086,0.879,206590153.85
+2026-12-04,RPRX,Royalty Pharma plc Class A Ordinary Shares,Unclassified,72.76,0.636238,False,True,True,72.47,2939397.667605,0.75,213870574.29
+2026-12-04,RYTM,"Rhythm Pharmaceuticals, Inc. Common Stock",Unclassified,121.15,0.631282,False,True,True,122.2,1080348.54112,0.671,130884225.76
+2026-12-04,SMA,"SmartStop Self Storage REIT, Inc.",Unclassified,41.06,0.587947,False,True,True,40.83,515285.066125,0.428,21157604.82
+2026-12-04,TGT,Target Corporation,Unclassified,176.84,0.505826,False,True,True,178.41,3028065.679894,0.64,535483134.83
+2026-12-04,PBA,PEMBINA PIPELINE CORPORATION,Unclassified,51.87,0.503778,False,True,True,51.93,575961.880317,0.579,29875142.73
+2026-12-04,VLTO,Veralto Corporation,Unclassified,120.33,0.492734,False,True,True,121.04,1539418.789755,0.731,185238262.97
+2026-12-04,WAT,Waters Corp,Unclassified,486.44,0.472994,False,True,True,485.52,887005.215795,0.955,431474817.17
+2026-12-04,PLUS,ePlus Inc,Unclassified,104,0.424874,False,True,True,104.839,178171.555559,0.779,18529841.78
+2026-12-04,PG,Procter & Gamble Company,Unclassified,175.88,0.416786,False,True,True,175.37,8895758.99931,0.935,1564586092.8
+2026-12-04,AVPT,"AvePoint, Inc. Class A Common Stock",Unclassified,18.73,0.375134,False,True,True,18.88,1945824.598541,0.795,36445294.73
+2026-12-04,SWBI,"Smith & Wesson Brands, Inc. Common Stock",Unclassified,16.49,0.365186,False,True,True,17.5625,3294272.174295,4.13,54322548.15
+2026-12-04,ASND,Ascendis Pharma A/S Ordinary Share,Unclassified,281.35,0.313759,False,True,True,282.57,533711.077333,0.719,150159611.61
+2026-12-04,ALEC,"Alector, Inc. Common Stock",Unclassified,3.29,0.304878,False,True,True,3.375,4123081.921018,1.658,13564939.52
+2026-12-04,DD,"DuPont de Nemours, Inc. Common Stock",Unclassified,160.72,0.280776,False,True,True,160.34,1040058.103822,0.739,167158138.45
+2026-12-04,ASUR,"Asure Software, Inc",Unclassified,11.88,0.253165,False,True,True,11.91,273078.16258,0.995,3244168.57
+2026-12-04,TENB,"Tenable Holdings, Inc.",Unclassified,56.11,0.250134,False,True,True,56.79,2414431.785421,0.766,135473767.48
+2026-12-04,MSI,"Motorola Solutions, Inc. New",Unclassified,566.97,0.229816,False,True,True,566.62,1077504.442718,0.854,610912693.89
+2026-12-04,CBLL,"CeriBell, Inc. Common Stock",Unclassified,29.53,0.203597,False,True,True,30.128,1053801.442005,2.063,31118756.58
+2026-12-04,MANH,Manhattan Associates Inc,Unclassified,257.15,0.194818,False,True,True,263.47,443953.514199,0.698,114162646.18
+2026-12-04,COKE,"Coca-Cola Consolidated, Inc. Common Stock",Unclassified,221.54,0.162763,False,True,True,222.98,533376.848077,0.996,118164306.92
+2026-12-04,TXNM,"TXNM Energy, Inc.",Unclassified,59.3,0.152001,False,True,True,59.53,693051.524436,0.603,41097955.4
+2026-12-04,APLE,"Apple Hospitality REIT, Inc.",Unclassified,20.13,0.149254,False,True,True,20.25,5899457.009321,1.884,118756069.6
+2026-12-04,MCGA,Yorkville Acquisition Corp. Class A Ordinary Share,Unclassified,10.452,0.114943,False,True,True,10.45,25505,,266578.26
+2026-12-04,NRC,NRC Health Common Stock,Unclassified,27.2,0.110416,False,True,True,27.666,277783.819951,2.129,7555719.9
+2026-12-04,SPOT,Spotify Technology S.A.,Unclassified,630.52,0.100017,False,True,True,636.04,931380.830669,0.701,587254241.35
+2026-12-04,OGN,Organon & Co.,Unclassified,13.94,0.071788,False,True,True,13.94,5845130.301297,1.743,81481116.4
+2026-12-04,ARX,Accelerant Holdings,Unclassified,20.01,0.05,False,True,True,20.03,905383.418416,1.147,18116722.2
+2026-12-04,QLYS,"Qualys, Inc. Common Stock",Unclassified,243.81,0.045137,False,True,True,245.9337,870428.868115,0.949,212219262.34
+2026-12-04,CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,Unclassified,121.01,0.008264,False,True,True,121.1095,1215328.401584,0.726,147066889.88
+2026-12-04,TGTX,"TG Therapeutics, Inc.",Unclassified,70.48,0.0,False,True,True,71.65,1699547.342114,0.748,119784096.67
+2026-12-04,WEC,"WEC Energy Group, Inc.",Unclassified,119.32,-0.00838,False,True,True,120.15,2084801.633948,0.667,248758530.96
+2026-12-04,OGE,OGE Energy Corp.,Unclassified,52.08,-0.019198,False,True,True,52.375,1586830.249393,0.75,82642119.39
+2026-12-04,LTH,"Life Time Group Holdings, Inc.",Unclassified,49.56,-0.120919,False,True,True,49.8399,2271899.779787,0.79,112595353.09
+2026-12-04,ALLE,Allegion Public Limited Company,Unclassified,192.37,-0.191968,False,True,True,195.42,1034429.659671,1.317,198993233.63
+2026-12-04,NTSK,"Netskope, Inc. Class A Common Stock",Unclassified,36.91,-0.324062,False,True,True,37.25,13221901.731873,1.618,488020392.92
+2026-12-04,DRI,"Darden Restaurants, Inc.",Unclassified,243.13,-0.348389,False,True,True,245.48,1039141.923482,1.098,252646575.86
+2026-12-04,IPAR,"Interparfums, Inc. Common Stock",Unclassified,141.1,-0.360144,False,True,True,143.34,228415.52534,0.848,32229430.63
+2026-12-04,PCOR,"Procore Technologies, Inc.",Unclassified,80.95,-0.44275,False,True,True,81.65,2493787.966429,0.881,201872135.88
+2026-12-04,APPN,Appian Corporation Class A Common Stock,Unclassified,56.05,-0.46173,False,True,True,57.9,709914.272184,0.713,39790694.96
+2026-12-04,ULCC,"Frontier Group Holdings, Inc. Common Stock",Unclassified,8.54,-0.4662,False,True,True,8.73,3554247.899217,0.879,30353277.06
+2026-12-04,CHH,Choice Hotels Intnl.,Unclassified,124.28,-0.552133,False,True,True,126.18,462757.602717,0.886,57511514.87
+2026-12-04,ARGX,argenx SE American Depositary Shares,Unclassified,1187.72,-0.628331,False,True,True,1195.33,513154.257467,1.292,609483574.68
+2026-12-04,SIBN,"SI-BONE, Inc. Common Stock",Unclassified,25.75,-0.73246,False,True,True,26.19,818286.571755,1.081,21070879.22
+2026-12-04,CHYM,"Chime Financial, Inc. Class A Common Stock",Unclassified,35.24,-0.760349,False,True,True,35.55,7138547.272833,0.816,251562405.89
+2026-12-04,CRVL,Corvel Corp,Unclassified,92.7,-0.834403,False,True,True,94.7929,122717.981681,0.602,11375956.9
+2026-12-04,GEO,"The GEO Group, Inc.",Unclassified,34.25,-1.239908,False,True,True,34.76,2446147.951132,0.761,83780567.33
+2026-12-04,ELF,"e.l.f. Beauty, Inc.",Unclassified,123.65,-1.261679,False,True,True,125.58,1224792.582436,0.777,151445602.82
+2026-12-04,ENTX,Entera Bio Ltd. Ordinary Shares,Unclassified,3.78,-1.5625,False,True,True,4.2,695172.437031,1.764,2627751.81
+2026-12-04,TRNS,Transcat Inc,Unclassified,109.69,-1.605669,False,True,True,112.8699,107821.123933,0.761,11826899.08
+2026-12-04,KOD,Kodiak Sciences Inc Common Stock,Unclassified,119.03,-1.717447,False,True,True,121.65,658143.138856,0.818,78338777.82
+2026-12-04,COTY,COTY INC,Unclassified,4.47,-1.758242,False,True,True,4.5699,4702499.874506,0.671,21020174.44
+2026-12-04,AMRX,"Amneal Pharmaceuticals, Inc. Class A Common Stock",Unclassified,22.99,-2.00341,False,True,True,23.59,2371479.456849,1.009,54520312.71
+2026-12-04,CROX,"Crocs, Inc.",Unclassified,161.09,-2.138388,False,True,True,167.67,759245.586303,0.683,122306871.5
+2026-12-04,BIIB,Biogen Inc. Common Stock,Unclassified,301.54,-2.176805,False,True,True,309.22,1982802.393759,1.493,597894233.81
+2026-12-04,DCBO,Docebo Inc. Common Shares,Unclassified,33.97,-2.49713,False,True,True,35.15,59034.570403,0.661,2005404.36
+2026-12-04,VCTR,"Victory Capital Holdings, Inc. Class A Common Stock",Unclassified,125,-2.503705,False,True,True,129.31,497258.630161,0.741,62157328.77

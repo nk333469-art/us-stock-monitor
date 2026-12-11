@@ -14,7 +14,6 @@ concurrency:
 
 jobs:
   observe:
-    if: github.event.repository.private == true
     runs-on: ubuntu-latest
     timeout-minutes: 100
 
@@ -31,7 +30,7 @@ jobs:
       - name: Collect stock data
         env:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
-        run: python monitor.py
+        run: python monitor.py --sectors classifications.csv
 
       - name: Save reports
         run: |

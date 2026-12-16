@@ -1,9 +1,6 @@
 name: US stocks daily
 
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/daily.yml']
   schedule:
     - cron: '17 7 * * *'
   workflow_dispatch:

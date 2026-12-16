@@ -2,7 +2,7 @@ name: US stocks daily
 
 on:
   schedule:
-    - cron: '17 1 * * 2-6'
+    - cron: '17 7 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   observe:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 120
 
     steps:
       - uses: actions/checkout@v4
@@ -32,7 +32,7 @@ jobs:
       - name: Collect stock data
         env:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
-        run: python monitor.py --sectors classifications.csv
+        run: python monitor.py --catch-up --sectors classifications.csv
 
       - name: Save reports
         run: |
@@ -42,6 +42,7 @@ jobs:
             git add reports
             if ! git diff --cached --quiet; then
               git commit -m 'Record US stock daily observations'
-              git push
+              git pull --rebase origin main
+              git push origin HEAD:main
             fi
           fi

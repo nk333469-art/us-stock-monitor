@@ -124,12 +124,31 @@ def write_csv(path, rows, fields):
         writer.writerows(rows)
     temporary.replace(path)
 
+REPORTS = ('all_stocks.csv', 'signals.csv', 'sector_all.csv', 'sector_top10.csv',
+           'sector_gainers_top10.csv', 'sectors.csv', 'summary.md', 'run.json')
+
+def complete_report(folder):
+    try:
+        return (all((folder / f).stat().st_size for f in REPORTS)
+                and json.loads((folder / 'run.json').read_text())['session_date'] == folder.name)
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+def pending(root, yesterday):
+    start = max(dt.date(2026, 11, 30), yesterday - dt.timedelta(days=29))
+    dates = [start + dt.timedelta(days=i) for i in range((yesterday-start).days+1)]
+    missing = [d for d in dates if d.weekday() < 5 and not complete_report(root / d.isoformat())]
+    return missing[-1:] + missing[:-1]
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', help='US session date YYYY-MM-DD; default previous New York calendar day')
     parser.add_argument('--output', default='reports')
     parser.add_argument('--sectors', help='Optional CSV: ticker,sector (maintained separately)')
+    parser.add_argument('--catch-up', action='store_true', help='Fill missing weekdays in the last 30 days')
     args = parser.parse_args()
+    if args.date and args.catch_up:
+        parser.error('Choose either --date or --catch-up')
     target = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo('America/New_York')).date() - dt.timedelta(days=1)
     if target >= dt.datetime.now(ZoneInfo('America/New_York')).date():
         raise SystemExit('Only completed prior US dates are accepted')
@@ -138,10 +157,24 @@ def main():
     def daily(day):
         data = api.get(grouped + day.isoformat(), adjusted='true', include_otc='false')
         return {b['T']: b for b in data.get('results', [])}
-    today = daily(target)
-    if not today:
-        print('No target-date data: holiday or data not yet available. No report created.')
-        return
+    dates = pending(Path(args.output), target) if args.catch_up else [target]
+    history = {}
+    saved = 0
+    for day in dates:
+        key = day.isoformat()
+        if key not in history:
+            history[key] = daily(day)
+        if not history[key]:
+            print(f'{key}: no data, retry on next catch-up')
+            continue
+        print(f'Processing {key}', flush=True)
+        build_report(args, day, api, daily, history)
+        saved += 1
+        if saved >= 4:
+            break
+    print(f'Saved {saved} reports')
+
+def build_report(args, target, api, daily, history):
     universe = {}
     url = '/v3/reference/tickers'
     params = dict(market='stocks', locale='us', active='true', date=target.isoformat(), limit=1000)
@@ -154,17 +187,18 @@ def main():
     if not universe:
         raise RuntimeError('Empty stock universe')
     # Re-fetch each run so split-adjusted historical prices share a current basis.
-    history = {target.isoformat(): today}
     start = target - dt.timedelta(days=380)
     day = start
     count = 0
     while day < target:
-        if day.weekday() < 5:
+        if day.weekday() < 5 and day.isoformat() not in history:
             history[day.isoformat()] = daily(day)
             count += 1
             if count % 25 == 0:
                 print(f'Loaded {count} historical dates', flush=True)
         day += dt.timedelta(days=1)
+    # Limit each run to its original historical window, excluding later sessions.
+    history = {d: bars for d, bars in history.items() if start.isoformat() <= d <= target.isoformat()}
     sectors = {}
     if args.sectors:
         with open(args.sectors, encoding='utf-8-sig') as stream:

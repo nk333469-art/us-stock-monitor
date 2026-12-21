@@ -124,13 +124,70 @@ def write_csv(path, rows, fields):
         writer.writerows(rows)
     temporary.replace(path)
 
+def pullback_stats(history, target, rows):
+    """v1: compare adjacent sessions on the same adjusted price basis."""
+    dates = sorted(d for d, bars in history.items() if bars and d <= target)[-56:]
+    events = []
+    eligible = current = new = previous = rebounds = 0
+
+    def candidate(prices):
+        # Rising SMA50 versus five sessions ago. Overlapping terms cancel.
+        rising = sum(prices[-5:]) > sum(prices[:5])
+        peak = max(prices[-20:])
+        return rising and 85 * peak <= 100 * prices[-1] <= 95 * peak
+
+    for row in rows:
+        ticker = row['ticker']
+        prices = [history[d].get(ticker, {}).get('c') for d in dates]
+        if len(prices) != 56 or any(not p or p <= 0 for p in prices):
+            continue
+        eligible += 1
+        was, now = candidate(prices[:-1]), candidate(prices[1:])
+        bounce = was and prices[-1] > prices[-2]
+        current += now
+        previous += was
+        new += now and not was
+        rebounds += bounce
+        if now or was:
+            events.append(dict(date=target, ticker=ticker, candidate=now,
+                               new_candidate=now and not was, prior_candidate=was,
+                               rebound=bounce, change_pct=row['change_pct'],
+                               drawdown_pct=round(100*(prices[-1]/max(prices[-20:])-1), 4)))
+    stats = dict(version=1, eligible=eligible, excluded=len(rows)-eligible,
+                 candidates=current if eligible else None,
+                 share_pct=round(100*current/eligible, 2) if eligible else None,
+                 new_candidates=new if eligible else None,
+                 prior_candidates=previous if eligible else None,
+                 rebounds=rebounds if eligible else None)
+    return stats, events
+
+def save_pullbacks(output, history, target, rows):
+    stats, events = pullback_stats(history, target, rows)
+    write_csv(output / 'pullbacks.csv', events,
+              ['date','ticker','candidate','new_candidate','prior_candidate',
+               'rebound','change_pct','drawdown_pct'])
+    with (output / 'summary.md').open('a', encoding='utf-8') as f:
+        f.write('\n## 押し目候補（暫定 v1）\n\n')
+        f.write('50日線が5営業日前より上向き、当日を含む20営業日の最高終値から5〜15%下落。'
+                '直近56営業日の終値が揃った銘柄で比較。\n\n')
+        if stats['eligible']:
+            f.write('候補 {candidates} / {eligible} 銘柄（{share_pct}%）、新規 {new_candidates}。'
+                    '同じ母集団で前日候補 {prior_candidates} のうち本日上昇 {rebounds}。'
+                    '履歴不足等 {excluded}。\n'.format(**stats))
+        else:
+            f.write('判定可能な銘柄なし。\n')
+    return stats
+
 REPORTS = ('all_stocks.csv', 'signals.csv', 'sector_all.csv', 'sector_top10.csv',
            'sector_gainers_top10.csv', 'sectors.csv', 'summary.md', 'run.json')
 
 def complete_report(folder):
     try:
+        meta = json.loads((folder / 'run.json').read_text())
+        if 'pullbacks' in meta and not (folder / 'pullbacks.csv').stat().st_size:
+            return False
         return (all((folder / f).stat().st_size for f in REPORTS)
-                and json.loads((folder / 'run.json').read_text())['session_date'] == folder.name)
+                and meta['session_date'] == folder.name)
     except (OSError, ValueError, KeyError, TypeError):
         return False
 
@@ -226,6 +283,7 @@ def build_report(args, target, api, daily, history):
                     missing_sector_etfs=missing_sector_etfs,
                     sector_ranking_complete=not missing_sector_etfs,
                     generated_at=dt.datetime.now(dt.timezone.utc).isoformat())
+    metadata['pullbacks'] = save_pullbacks(output, history, target.isoformat(), rows)
     (output / 'run.json').write_text(json.dumps(metadata, indent=2), encoding='utf-8')
     print(json.dumps(metadata, indent=2))
 

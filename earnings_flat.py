@@ -114,7 +114,7 @@ def assess(stock, sessions, status, info):
 
 
 def download(url, path):
-    contact = os.getenv('SEC_USER_AGENT', 'us-stock-monitor nk333469-art@users.noreply.github.com')
+    contact = os.getenv('SEC_USER_AGENT','').strip() or 'nk333469-art US Stock Monitor nk333469-art@users.noreply.github.com'
     print('Fetching',url,flush=True)
     for attempt in range(3):
         try:

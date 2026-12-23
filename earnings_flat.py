@@ -157,6 +157,19 @@ def download(url, path):
             time.sleep(15*(attempt+1))
 
 
+def from_member(raw, cik, day):
+    # The ZIP member name already matched the dated ticker-to-CIK mapping.
+    try:
+        doc = json.loads(raw)
+        embedded = doc.get('cik')
+        if embedded not in (None,'') and int(embedded) != cik:
+            return 'cik_mismatch', {}
+        doc['cik'] = cik
+        return financials(doc, day)
+    except (ValueError, TypeError, KeyError, AttributeError, OverflowError):
+        return 'invalid_sec_record', {}
+
+
 def scan(stocks, sessions, folder):
     ids = json.loads((folder/'ids.json').read_text())
     archive = folder/'facts.zip'
@@ -168,7 +181,7 @@ def scan(stocks, sessions, folder):
             cik = ids.get(stock['ticker']) or ids.get(stock['ticker'].replace('.','-'))
             if cik not in cache:
                 key = members.get(f'CIK{cik:010d}.json') if cik else None
-                cache[cik] = financials(json.loads(z.read(key)), sessions[0][0]) if key else ('no_sec_match',{})
+                cache[cik] = from_member(z.read(key), cik, sessions[0][0]) if key else ('no_sec_match',{})
             rows.append(assess(stock,sessions,*cache[cik]))
     if not any('sales_yoy_pct' in r for r in rows):
         raise RuntimeError('No comparable SEC data. No report published.')

@@ -133,16 +133,8 @@ def download(url, path):
 
 
 def scan(stocks, sessions, folder):
-    # Use the same point-in-time reference table as the price scanner in production.
-    if (folder/'ids.json').exists():
-        ids = json.loads((folder/'ids.json').read_text())
-    else:
-        tickers = folder/'tickers.json'
-        download('https://www.sec.gov/files/company_tickers.json', tickers)
-        ids = {r['ticker']:int(r['cik_str']) for r in json.loads(tickers.read_bytes()).values()}
+    ids = json.loads((folder/'ids.json').read_text())
     archive = folder/'facts.zip'
-    if not archive.exists():
-        download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip', archive)
     cache = {}
     rows = []
     with zipfile.ZipFile(archive) as z:
@@ -156,6 +148,50 @@ def scan(stocks, sessions, folder):
     if not any('sales_yoy_pct' in r for r in rows):
         raise RuntimeError('No comparable SEC data. No report published.')
     return rows
+
+
+def income_fallback(api, day):
+    """Massive standardised statements. Only pair dates from a common filing."""
+    by_ticker = {}
+    for mode in ('quarterly','annual'):
+        url = '/stocks/financials/v1/income-statements'
+        params = {'filing_date.gte':(day-timedelta(days=45)).isoformat(),
+                  'filing_date.lte':day.isoformat(),'timeframe':mode,'limit':5000}
+        while url:
+            page = api.get(url,**params)
+            for item in page.get('results',[]):
+                if item.get('timeframe')!=mode or not item.get('period_end'):
+                    continue
+                filed = item['filing_date']
+                for t in item.get('tickers') or []:
+                    by_ticker.setdefault(t,{}).setdefault((filed,mode,item['cik']),{})[item['period_end']] = item
+            url,params=page.get('next_url'),{}
+    result = {}
+    for t,groups in by_ticker.items():
+        key = max(groups,key=lambda k:(max(groups[k]),k[0],k[1]=='annual'))
+        filed,mode,cik=key
+        periods=groups[key]
+        end=max(periods)
+        if not 0 <= (day-date.fromisoformat(end)).days <= 145:
+            continue
+        doc={'cik':cik,'facts':{'us-gaap':{}}}
+        for tag,name in [('Revenues','revenue'),(OPERATING,'operating_income')]:
+            values=[]
+            for e,item in periods.items():
+                if item.get(name) is None:
+                    continue
+                start=date.fromisoformat(e)-timedelta(days=90 if mode=='quarterly' else 364)
+                values.append(dict(start=start.isoformat(),end=e,form='10-Q' if mode=='quarterly' else '10-K',
+                                   val=item[name],filed=filed,accn='standardized'))
+            doc['facts']['us-gaap'][tag]={'units':{'USD':values}}
+        if not any(item.get('operating_income') is not None and item.get('revenue') is not None
+                   for e,item in periods.items() if e==end):
+            continue
+        status,info=financials(doc,day)
+        info.update(sec_url=f'https://www.sec.gov/edgar/browse/?CIK={int(cik)}',
+                    form='annual' if mode=='annual' else 'quarterly',sales_tag='Massive/revenue')
+        result[t]=(status,info)
+    return result
 
 
 def publish(rows, sessions, root):
@@ -177,8 +213,10 @@ def publish(rows, sessions, root):
              '', '営業利益率の改善幅順。全候補は candidates.csv、除外理由は all.csv。','',
              '|銘柄|提出日|比較|売上前年比|営業利益率|改善幅|20日騰落|','|---|---|---|---:|---:|---:|---:|']
     for r in picks[:50]:
-        period = '通期' if r['form']=='10-K' else '四半期'
+        period = '通期' if r['form'] in ('10-K','annual') else '四半期'
         lines.append(f"|[{r['ticker']}]({r['sec_url']})|{r['filed']}|{period}|{r['sales_yoy_pct']:+.1f}%|{r['operating_margin_pct']:.1f}%|{r['margin_change_pt']:+.1f}pt|{r['return_20d_pct']:+.2f}%|")
+    if any(r.get('sales_tag')=='Massive/revenue' for r in rows):
+        lines.insert(2,'決算はMassive標準化データ。提出日は比較値を含む最新提出日。リンクは発行会社別。')
     lines.extend(['','判定内訳（未取得はゼロ補完なし）','']+[f'- {k} {v}' for k,v in sorted(counts.items())])
     report = '\n'.join(lines)+'\n'
     (target/'README.md').write_text(report,encoding='utf-8')
@@ -202,47 +240,58 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         folder_tmp = Path(tmp)
         archive = folder_tmp/'facts.zip'
+        day = date.fromisoformat(folder.name)
         try:
-            download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip', archive)
+            download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip',archive)
             if not zipfile.is_zipfile(archive):
                 raise ValueError('Invalid EDGAR archive')
-        except HTTPError as exc:
-            if exc.code not in (403,404):
-                raise
-            # The separate official JSON API exposes the same Company Facts.
-            print('Bulk unavailable, checking data.sec.gov',flush=True)
-            sample = folder_tmp/'sample.json'
-            download('https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json',sample)
-            if not json.loads(sample.read_bytes()).get('facts'):
-                raise ValueError('Invalid SEC response')
+        except (OSError,ValueError) as exc:
+            print('::warning::SEC bulk unavailable',type(exc).__name__,flush=True)
             archive.unlink(missing_ok=True)
-        ids = {}
-        url = '/v3/reference/tickers'
-        params = dict(market='stocks', locale='us', active='true',date=folder.name,limit=1000)
-        while url:
-            page = api.get(url, **params)
-            for item in page.get('results',[]):
-                if item.get('cik'):
-                    ids[item['ticker']] = int(item['cik'])
-            url, params = page.get('next_url'), {}
-        if not ids:
-            raise RuntimeError('No CIK mapping')
-        (folder_tmp/'ids.json').write_text(json.dumps(ids))
-        sessions = prices(date.fromisoformat(folder.name),api)
-        if not archive.exists():
-            # Sequential requests, no more than 4/s. Stop on access/rate errors.
-            with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
-                for cik in sorted({ids[s['ticker']] for s in stocks if s['ticker'] in ids}):
-                    key = f'CIK{cik:010d}.json'
-                    time.sleep(0.26)
-                    try:
-                        download('https://data.sec.gov/api/xbrl/companyfacts/'+key,sample)
-                    except HTTPError as exc:
-                        if exc.code==404:
-                            continue
-                        raise
-                    z.write(sample,key)
-        rows = scan(stocks,sessions,folder_tmp)
+        if archive.exists():
+            ids = {}
+            url = '/v3/reference/tickers'
+            params = dict(market='stocks', locale='us', active='true',date=folder.name,limit=1000)
+            while url:
+                page = api.get(url, **params)
+                for item in page.get('results',[]):
+                    if item.get('cik'):
+                        ids[item['ticker']] = int(item['cik'])
+                url, params = page.get('next_url'), {}
+            if not ids:
+                raise RuntimeError('No CIK mapping')
+            (folder_tmp/'ids.json').write_text(json.dumps(ids))
+            sessions = prices(day,api)
+            rows = scan(stocks,sessions,folder_tmp)
+        else:
+            try:
+                stats = income_fallback(api,day)
+            except (OSError,RuntimeError) as exc:
+                print('::warning::Massive financials unavailable',getattr(exc,'code',type(exc).__name__))
+                stats = {}
+            sessions = prices(day,api)
+            rows = [assess(stock,sessions,*stats.get(stock['ticker'],('no_comparable_filing',{})))
+                    for stock in stocks]
+            if not any('sales_yoy_pct' in r for r in rows):
+                target=root/folder.name
+                target.mkdir(parents=True,exist_ok=True)
+                selected=[r for r in rows if 'return_20d_pct' in r and
+                          abs(r['close']-r['close_20d_ago'])*100 <= 5*r['close_20d_ago']]
+                with (target/'price_only.csv').open('w',encoding='utf-8-sig',newline='') as f:
+                    writer=csv.DictWriter(f,fieldnames=FIELDS)
+                    writer.writeheader()
+                    for r in selected:
+                        writer.writerow(dict(r,status='earnings_unavailable'))
+                note=(f'# {day} 決算判定保留（好決算候補数は未算出）\n\n'
+                      f'決算データ取得不可。全{len(stocks)}銘柄、うち20営業日の株価のみで±5%以内 {len(selected)}銘柄。'
+                      f' [株価だけの一覧]({day}/price_only.csv) は好決算リストではありません。\n')
+                (root/'README.md').write_text(note,encoding='utf-8')
+                print('::warning::Price-only report. Earnings unavailable.')
+                if os.getenv('GITHUB_STEP_SUMMARY'):
+                    with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+                        f.write(note)
+                return
+    (root/folder.name/'price_only.csv').unlink(missing_ok=True)
     publish(rows,sessions,root)
 
 

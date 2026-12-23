@@ -12,6 +12,7 @@ import shutil
 import tempfile
 import time
 import urllib.request
+from urllib.error import HTTPError
 import zipfile
 
 from monitor import API, complete_report
@@ -114,12 +115,17 @@ def assess(stock, sessions, status, info):
 
 def download(url, path):
     contact = os.getenv('SEC_USER_AGENT', 'us-stock-monitor nk333469-art@users.noreply.github.com')
+    print('Fetching',url,flush=True)
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent':contact})
             with urllib.request.urlopen(req, timeout=180) as response, path.open('wb') as out:
                 shutil.copyfileobj(response, out)
             return
+        except HTTPError as exc:
+            if exc.code in (403,404,429) or attempt==2:
+                raise
+            time.sleep(20)
         except OSError:
             if attempt==2:
                 raise
@@ -127,17 +133,22 @@ def download(url, path):
 
 
 def scan(stocks, sessions, folder):
-    tickers = folder/'tickers.json'
+    # Use the same point-in-time reference table as the price scanner in production.
+    if (folder/'ids.json').exists():
+        ids = json.loads((folder/'ids.json').read_text())
+    else:
+        tickers = folder/'tickers.json'
+        download('https://www.sec.gov/files/company_tickers.json', tickers)
+        ids = {r['ticker']:int(r['cik_str']) for r in json.loads(tickers.read_bytes()).values()}
     archive = folder/'facts.zip'
-    download('https://www.sec.gov/files/company_tickers.json', tickers)
-    ids = {r['ticker']:int(r['cik_str']) for r in json.loads(tickers.read_bytes()).values()}
-    download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip', archive)
+    if not archive.exists():
+        download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip', archive)
     cache = {}
     rows = []
     with zipfile.ZipFile(archive) as z:
         members = {Path(name).name:name for name in z.namelist()}
         for stock in stocks:
-            cik = ids.get(stock['ticker'].replace('.','-'))
+            cik = ids.get(stock['ticker']) or ids.get(stock['ticker'].replace('.','-'))
             if cik not in cache:
                 key = members.get(f'CIK{cik:010d}.json') if cik else None
                 cache[cik] = financials(json.loads(z.read(key)), sessions[0][0]) if key else ('no_sec_match',{})
@@ -187,9 +198,51 @@ def main():
         stocks = list(csv.DictReader(stream))
     if not stocks or any(s['date']!=folder.name for s in stocks):
         raise ValueError('Invalid universe')
-    sessions = prices(date.fromisoformat(folder.name), API())
+    api = API()
     with tempfile.TemporaryDirectory() as tmp:
-        rows = scan(stocks,sessions,Path(tmp))
+        folder_tmp = Path(tmp)
+        archive = folder_tmp/'facts.zip'
+        try:
+            download('https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip', archive)
+            if not zipfile.is_zipfile(archive):
+                raise ValueError('Invalid EDGAR archive')
+        except HTTPError as exc:
+            if exc.code not in (403,404):
+                raise
+            # The separate official JSON API exposes the same Company Facts.
+            print('Bulk unavailable, checking data.sec.gov',flush=True)
+            sample = folder_tmp/'sample.json'
+            download('https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json',sample)
+            if not json.loads(sample.read_bytes()).get('facts'):
+                raise ValueError('Invalid SEC response')
+            archive.unlink(missing_ok=True)
+        ids = {}
+        url = '/v3/reference/tickers'
+        params = dict(market='stocks', locale='us', active='true',date=folder.name,limit=1000)
+        while url:
+            page = api.get(url, **params)
+            for item in page.get('results',[]):
+                if item.get('cik'):
+                    ids[item['ticker']] = int(item['cik'])
+            url, params = page.get('next_url'), {}
+        if not ids:
+            raise RuntimeError('No CIK mapping')
+        (folder_tmp/'ids.json').write_text(json.dumps(ids))
+        sessions = prices(date.fromisoformat(folder.name),api)
+        if not archive.exists():
+            # Sequential requests, no more than 4/s. Stop on access/rate errors.
+            with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
+                for cik in sorted({ids[s['ticker']] for s in stocks if s['ticker'] in ids}):
+                    key = f'CIK{cik:010d}.json'
+                    time.sleep(0.26)
+                    try:
+                        download('https://data.sec.gov/api/xbrl/companyfacts/'+key,sample)
+                    except HTTPError as exc:
+                        if exc.code==404:
+                            continue
+                        raise
+                    z.write(sample,key)
+        rows = scan(stocks,sessions,folder_tmp)
     publish(rows,sessions,root)
 
 

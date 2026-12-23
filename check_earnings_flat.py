@@ -16,12 +16,19 @@ class TestScreen(unittest.TestCase):
         self.sessions = [(self.day,{'TEST':105})]+[(date(2026,11,20),{'TEST':100}) for _ in range(20)]
         self.facts = {}
         self.doc = dict(cik=123, facts={'us-gaap':self.facts})
-        for tag,values in [('Revenues',[1000,1100]), ('OperatingIncomeLoss',[100,143])]:
+        for tag,values in [('Revenues',[1000,1150]), ('OperatingIncomeLoss',[100,149.5])]:
             self.facts[tag] = {'units':{'USD':[dict(form='10-Q',filed='2026-11-10',accn='123-00',
                 start=f'{year}-07-01',end=f'{year}-09-30',val=v) for year,v in zip([2025,2026],values)]}}
 
     def result(self):
         return ef.assess(self.stock,self.sessions,*ef.financials(self.doc,self.day))
+
+    def test_sales_cutoff(self):
+        self.facts['OperatingIncomeLoss']['units']['USD'][1]['val'] = 160
+        for sales,expected in [(1149.9,'below_threshold'),(1150,'flat'),(1150.1,'flat')]:
+            with self.subTest(sales=sales):
+                self.facts['Revenues']['units']['USD'][1]['val'] = sales
+                self.assertEqual(self.result()['status'],expected)
 
     def test_boundary(self):
         for c,expected in [(105,'flat'),(95,'flat'),(105.01,'up'),(94.99,'down')]:
@@ -60,7 +67,7 @@ class TestScreen(unittest.TestCase):
                     return {'results':[]}
                 return {'results':[dict(cik='123',tickers=['TEST'],timeframe='quarterly',
                       period_end=f'{y}-09-30',filing_date='2026-11-10',revenue=sales,
-                      operating_income=op) for y,sales,op in [(2025,1000,100),(2026,1100,143)]]}
+                      operating_income=op) for y,sales,op in [(2025,1000,100),(2026,1150,149.5)]]}
         self.assertEqual(ef.income_fallback(Fake(),self.day)['TEST'][0],'good')
 
     def test_bulk(self):
@@ -77,6 +84,7 @@ class TestScreen(unittest.TestCase):
             rows=ef.scan([self.stock],self.sessions,root)
             with patch.dict('os.environ',GITHUB_STEP_SUMMARY=''):
                 ef.publish(rows,self.sessions,root)
+            self.assertIn('売上+15%以上',(root/'README.md').read_text())
             self.assertIn('[TEST]',(root/'README.md').read_text())
             self.assertTrue((root/str(self.day)/'candidates.csv').exists())
 

@@ -1,4 +1,4 @@
-"""独立した好決算・横ばいスクリーナー v1。python earnings_flat.py
+"""独立した好決算・横ばいスクリーナー v2。python earnings_flat.py
 MASSIVE_API_KEY は monitor と共通。SEC の公開一括ファイルを一時保存する。
 既存の reports/ は読み取り専用。判定日より後に提出された数値を使わない。
 """
@@ -23,7 +23,8 @@ OPERATING = 'OperatingIncomeLoss'
 FIELDS = ['date','ticker','status','sector','close','close_20d_ago','return_20d_pct',
           'filed','form','period_end','sales_yoy_pct','operating_margin_pct',
           'margin_change_pt','sec_url','sales_tag']
-VERSION = 'v1'
+VERSION = 'v2'
+MIN_SALES_YOY = 15
 
 
 def prices(day, api):
@@ -93,7 +94,7 @@ def financials(doc, day):
             growth = 100*(sales-old)/old
             info.update(sales_tag=tag, sales_yoy_pct=round(growth,4),
                         operating_margin_pct=round(margin,4), margin_change_pt=round(delta,4))
-            good = growth>=10 and margin>0 and delta>=3-1e-10
+            good = growth>=MIN_SALES_YOY and margin>0 and delta>=3-1e-10
             return ('good' if good else 'below_threshold'), info
     return 'missing_comparable_usd', info
 
@@ -208,7 +209,7 @@ def publish(rows, sessions, root):
     eligible = sum(counts[k] for k in ('flat','up','down','below_threshold'))
     lines = [f'# 好決算・横ばい {day}（{VERSION}）','',
              f'全{len(rows)}銘柄中、判定可能 {eligible}、横ばい候補 **{len(picks)}**、好決算で上昇 {counts["up"]}、下落 {counts["down"]}。',
-             '',f'米国の直近45暦日以内の提出分。提出当日は保留。10-Qは単独四半期、10-Kは通期。前年同期比で売上+10%以上、営業黒字、営業利益率+3pt以上。',
+             '',f'米国の直近45暦日以内の提出分。提出当日は保留。10-Qは単独四半期、10-Kは通期。前年同期比で売上+{MIN_SALES_YOY}%以上、営業黒字、営業利益率+3pt以上。',
              f'{sessions[-1][0]} から {day} の分割調整終値で±5%以内。期間中の変動幅や決算直後の値動きは条件外。受注・市場予想・一時利益は未判定。',
              '', '営業利益率の改善幅順。全候補は candidates.csv、除外理由は all.csv。','',
              '|銘柄|提出日|比較|売上前年比|営業利益率|改善幅|20日騰落|','|---|---|---|---:|---:|---:|---:|']
@@ -282,8 +283,8 @@ def main():
                     writer.writeheader()
                     for r in selected:
                         writer.writerow(dict(r,status='earnings_unavailable'))
-                note=(f'# {day} 決算判定保留（好決算候補数は未算出）\n\n'
-                      f'決算データ取得不可。全{len(stocks)}銘柄、うち20営業日の株価のみで±5%以内 {len(selected)}銘柄。'
+                note=(f'# {day} {VERSION} 決算判定保留（好決算候補数は未算出）\n\n'
+                      f'売上前年比+{MIN_SALES_YOY}%以上などの決算条件は未判定。全{len(stocks)}銘柄、うち20営業日の株価のみで±5%以内 {len(selected)}銘柄。'
                       f' [株価だけの一覧]({day}/price_only.csv) は好決算リストではありません。\n')
                 (root/'README.md').write_text(note,encoding='utf-8')
                 print('::warning::Price-only report. Earnings unavailable.')

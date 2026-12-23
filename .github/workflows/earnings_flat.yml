@@ -1,0 +1,46 @@
+name: Earnings flat
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/earnings_flat.yml", "earnings_flat.py", "check_earnings_flat.py"]
+  workflow_run:
+    workflows: ["US stocks daily"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: earnings-flat
+  cancel-in-progress: false
+
+jobs:
+  screen:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python check_earnings_flat.py
+      - name: Screen latest completed US session
+        env:
+          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python earnings_flat.py
+      - name: Save independent report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add earnings_flat/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record earnings and flat prices'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -53,6 +53,16 @@ class TestScreen(unittest.TestCase):
                 x.update(form='10-K',start=str(int(x['end'][:4])-1)+'-10-01')
         self.assertEqual(self.result()['status'],'flat')
 
+    def test_massive(self):
+        class Fake:
+            def get(self,url,**kw):
+                if kw['timeframe']=='annual':
+                    return {'results':[]}
+                return {'results':[dict(cik='123',tickers=['TEST'],timeframe='quarterly',
+                      period_end=f'{y}-09-30',filing_date='2026-11-10',revenue=sales,
+                      operating_income=op) for y,sales,op in [(2025,1000,100),(2026,1100,143)]]}
+        self.assertEqual(ef.income_fallback(Fake(),self.day)['TEST'][0],'good')
+
     def test_bulk(self):
         def fake(url,path):
             if path.suffix=='.zip':
@@ -62,6 +72,8 @@ class TestScreen(unittest.TestCase):
                 path.write_text('{"0":{"ticker":"TEST","cik_str":123}}')
         with TemporaryDirectory() as tmp, patch.object(ef,'download',fake):
             root=Path(tmp)
+            (root/"ids.json").write_text('{"TEST":123}')
+            fake("",root/"facts.zip")
             rows=ef.scan([self.stock],self.sessions,root)
             with patch.dict('os.environ',GITHUB_STEP_SUMMARY=''):
                 ef.publish(rows,self.sessions,root)

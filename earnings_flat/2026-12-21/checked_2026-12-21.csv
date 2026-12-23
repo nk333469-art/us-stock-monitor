@@ -1,0 +1,4 @@
+﻿date,ticker,status,sector,close,close_20d_ago,return_20d_pct,filed,form,period_end,sales_yoy_pct,operating_margin_pct,margin_change_pt,sec_url,sales_tag
+2026-12-21,MDB,flat,Unclassified,277.38,285.9,-2.9801,2026-12-01,10-Q,2026-10-31,24.4136,4.3684,7.3007,https://www.sec.gov/Archives/edgar/data/1441816/000162828026076464/0001628280-26-076464-index.htm,SEC review
+2026-12-21,VEEV,below_threshold,Unclassified,268.92,266.22,1.0142,2026-12-04,10-Q,2026-10-31,17.5288,31.6879,1.9983,https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/0001393052-26-000050-index.htm,SEC review
+2026-12-21,CRDO,below_threshold,Unclassified,100.83,99.86,0.9714,2026-12-02,10-Q,2026-10-31,101.5428,26.6725,-2.726,https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/0001628280-26-076748-index.htm,SEC review

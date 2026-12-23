@@ -27,6 +27,30 @@ VERSION = 'v2'
 MIN_SALES_YOY = 15
 
 
+class ScreenAPI(API):
+    """Respect the shared Massive quota and retry only temporary 429 responses."""
+    def get(self, path, **params):
+        for attempt in range(4):
+            try:
+                return super().get(path, **params)
+            except HTTPError as exc:
+                if exc.code != 429 or attempt == 3:
+                    raise
+                retry_after = (exc.headers or {}).get('Retry-After', '').strip()
+                delay = 65 * (2 ** attempt)
+                if retry_after.isdecimal():
+                    delay = max(delay, int(retry_after))
+                elif retry_after:
+                    from email.utils import parsedate_to_datetime
+                    try:
+                        delay = max(delay, int(parsedate_to_datetime(retry_after).timestamp() - time.time()) + 1)
+                    except (TypeError, ValueError, OverflowError):
+                        pass
+                exc.close()
+                print(f'Massive 429: waiting {delay}s before retry {attempt+1}/3', flush=True)
+                time.sleep(delay)
+
+
 def prices(day, api):
     # Same retrieval basis on both ends, even after splits. Require all intervening prices.
     sessions = []
@@ -237,7 +261,7 @@ def main():
         stocks = list(csv.DictReader(stream))
     if not stocks or any(s['date']!=folder.name for s in stocks):
         raise ValueError('Invalid universe')
-    api = API()
+    api = ScreenAPI()
     with tempfile.TemporaryDirectory() as tmp:
         folder_tmp = Path(tmp)
         archive = folder_tmp/'facts.zip'

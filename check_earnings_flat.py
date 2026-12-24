@@ -70,6 +70,34 @@ class TestScreen(unittest.TestCase):
                       operating_income=op) for y,sales,op in [(2025,1000,100),(2026,1150,149.5)]]}
         self.assertEqual(ef.income_fallback(Fake(),self.day)['TEST'][0],'good')
 
+    @patch.object(ef, 'ScreenAPI')
+    @patch.object(ef, 'complete_report', return_value=True)
+    def test_backfill_preserves_latest(self, complete, api):
+        with TemporaryDirectory() as tmp, patch.dict('os.environ', GITHUB_STEP_SUMMARY=''):
+            reports, root = Path(tmp)/'reports', Path(tmp)/'out'
+            for day in ('2026-12-18','2026-12-21','2026-12-22','2026-12-23'):
+                (reports/day).mkdir(parents=True)
+            def fake(folder, stage, client):
+                sessions = [(date.fromisoformat(folder.name), {})] + self.sessions[1:]
+                ef.publish([dict(self.result(),date=folder.name)], sessions, stage)
+            with patch.object(ef, 'screen_day', side_effect=fake) as screen:
+                ef.main(reports, root)
+                self.assertEqual([c.args[0].name for c in screen.call_args_list],
+                                 ['2026-12-23','2026-12-21'])
+                latest = (root/'README.md').read_bytes()
+                self.assertIn(b'2026-12-23', latest)
+                gap = root/'2026-12-22'
+                gap.mkdir()
+                (gap/'price_only.csv').touch()
+                (gap/'README.md').write_text('partial')
+                ef.main(reports, root)
+                self.assertTrue(ef.complete_screen(gap))
+                self.assertFalse((gap/'price_only.csv').exists())
+                self.assertEqual((root/'README.md').read_bytes(), latest)
+                ef.main(reports, root)
+                self.assertEqual(screen.call_count, 3)
+                self.assertFalse((root/'2026-12-18').exists())
+
     def test_bulk(self):
         def fake(url,path):
             if path.suffix=='.zip':

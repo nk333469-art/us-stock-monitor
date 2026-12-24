@@ -264,17 +264,11 @@ def publish(rows, sessions, root):
             f.write(report)
 
 
-def main():
-    folder = max(p for p in Path('reports').glob('????-??-??') if complete_report(p))
-    root = Path('earnings_flat')
-    if (root/folder.name/'README.md').exists():
-        print('Already processed',folder.name)
-        return
+def screen_day(folder, root, api):
     with (folder/'all_stocks.csv').open(encoding='utf-8-sig') as stream:
         stocks = list(csv.DictReader(stream))
     if not stocks or any(s['date']!=folder.name for s in stocks):
         raise ValueError('Invalid universe')
-    api = ScreenAPI()
     with tempfile.TemporaryDirectory() as tmp:
         folder_tmp = Path(tmp)
         archive = folder_tmp/'facts.zip'
@@ -331,6 +325,49 @@ def main():
                 return
     (root/folder.name/'price_only.csv').unlink(missing_ok=True)
     publish(rows,sessions,root)
+
+
+def complete_screen(folder):
+    # A price-only fallback must stay eligible for a later retry.
+    return all((folder/name).is_file() and (folder/name).stat().st_size
+               for name in ('README.md', 'all.csv', 'candidates.csv'))
+
+
+def main(reports=Path('reports'), root=Path('earnings_flat')):
+    # v2 started on Dec 21. Only consider actual completed trading sessions.
+    sessions = sorted(p for p in reports.glob('????-??-??')
+                      if p.name >= '2026-12-21' and complete_report(p))
+    missing = [p for p in sessions if not complete_screen(root/p.name)]
+    if not missing:
+        print('No missing earnings reports')
+        return
+    # Leave headroom for rate limits within the 60-minute job. Process the
+    # latest session first and drain older gaps in chronological order.
+    if missing[-1] == sessions[-1]:
+        missing.insert(0, missing.pop())
+    api = ScreenAPI()
+    for i, folder in enumerate(missing[:2]):
+        print('Screening', folder.name, flush=True)
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                stage = Path(tmp)
+                screen_day(folder, stage, api)
+                result = stage/folder.name
+                if not complete_screen(result) and not (result/'price_only.csv').exists():
+                    raise ValueError('Incomplete earnings output')
+                target = root/folder.name
+                target.mkdir(parents=True, exist_ok=True)
+                for path in result.iterdir():
+                    shutil.copyfile(path, target/path.name)
+                if complete_screen(result):
+                    (target/'price_only.csv').unlink(missing_ok=True)
+                if folder == sessions[-1]:
+                    shutil.copyfile(stage/'README.md', root/'README.md')
+        except (OSError, ValueError, RuntimeError, zipfile.BadZipFile) as exc:
+            if not i:
+                raise
+            # Preserve the first result for the workflow's subsequent save step.
+            print(f'::warning::Retry {folder.name} next run ({type(exc).__name__})')
 
 
 if __name__=='__main__':

@@ -1,0 +1,23 @@
+{
+  "session_date": "2026-12-28",
+  "source": "Massive adjusted daily aggregates",
+  "universe": 5639,
+  "observed": 5355,
+  "skipped": 284,
+  "signals": 583,
+  "incomplete_history": 624,
+  "sector_classified": 9,
+  "missing_sector_etfs": [],
+  "sector_ranking_complete": true,
+  "generated_at": "2026-12-29T16:49:05.197146+00:00",
+  "pullbacks": {
+    "version": 1,
+    "eligible": 5017,
+    "excluded": 338,
+    "candidates": 531,
+    "share_pct": 10.58,
+    "new_candidates": 97,
+    "prior_candidates": 524,
+    "rebounds": 235
+  }
+}

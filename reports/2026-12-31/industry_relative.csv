@@ -1,0 +1,5 @@
+﻿date,sessions,anchor_date,sic_code,industry,observed,eligible,coverage_pct,median_return_pct,spy_return_pct,relative_spy_pp,above_spy,above_spy_pct,rank
+2026-12-31,5,2026-12-23,,Unclassified,5411,5273,97.45,-2.023103,-1.501825,-0.521278,2298,43.58,
+2026-12-31,20,2026-12-02,,Unclassified,5411,5169,95.53,-6.100218,-2.091059,-4.009159,1749,33.84,
+2026-12-31,60,2026-10-06,,Unclassified,5411,5003,92.46,-12.480974,-7.146799,-5.334175,2048,40.94,
+2026-12-31,252,2025-12-30,,Unclassified,5411,4502,83.2,-10.325329,5.298322,-15.623651,1516,33.67,

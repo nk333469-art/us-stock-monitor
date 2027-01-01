@@ -1,0 +1,81 @@
+{
+  "session_date": "2026-12-31",
+  "source": "Massive adjusted daily aggregates",
+  "universe": 5633,
+  "observed": 5411,
+  "skipped": 222,
+  "signals": 682,
+  "incomplete_history": 664,
+  "sector_classified": 9,
+  "missing_sector_etfs": [],
+  "sector_ranking_complete": true,
+  "generated_at": "2027-01-01T16:51:39.077937+00:00",
+  "pullbacks": {
+    "version": 1,
+    "eligible": 5021,
+    "excluded": 390,
+    "candidates": 735,
+    "share_pct": 14.64,
+    "new_candidates": 203,
+    "prior_candidates": 627,
+    "rebounds": 124
+  },
+  "industry": {
+    "version": 1,
+    "taxonomy": "SEC SIC",
+    "classified": 0,
+    "unclassified": 5411,
+    "coverage_pct": 0.0,
+    "quarters_loaded": [],
+    "quarters_unavailable": {
+      "2026q3": "403",
+      "2026q2": "not_retried_this_run",
+      "2026q1": "not_retried_this_run",
+      "2025q4": "not_retried_this_run",
+      "2025q3": "not_retried_this_run"
+    }
+  },
+  "rotation": {
+    "version": 1,
+    "benchmark": "SPY",
+    "horizons": [
+      5,
+      20,
+      60,
+      252
+    ],
+    "min_industry_peers": 5,
+    "min_industry_coverage_pct": 50.0,
+    "windows": {
+      "5": {
+        "anchor_date": "2026-12-23",
+        "spy_return_pct": -1.501825,
+        "sector_ranking_complete": true,
+        "classified_ranked_industries": 0,
+        "stocks_eligible": 5273
+      },
+      "20": {
+        "anchor_date": "2026-12-02",
+        "spy_return_pct": -2.091059,
+        "sector_ranking_complete": true,
+        "classified_ranked_industries": 0,
+        "stocks_eligible": 5169
+      },
+      "60": {
+        "anchor_date": "2026-10-06",
+        "spy_return_pct": -7.146799,
+        "sector_ranking_complete": true,
+        "classified_ranked_industries": 0,
+        "stocks_eligible": 5003
+      },
+      "252": {
+        "anchor_date": "2025-12-30",
+        "spy_return_pct": 5.298322,
+        "sector_ranking_complete": true,
+        "classified_ranked_industries": 0,
+        "stocks_eligible": 4502
+      }
+    },
+    "watch_count": 6
+  }
+}

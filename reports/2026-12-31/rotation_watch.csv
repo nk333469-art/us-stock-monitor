@@ -1,0 +1,7 @@
+﻿date,level,code,name,relative_spy_pp_5d,relative_spy_pp_20d,relative_spy_pp_60d,relative_spy_pp_252d,short_turn,medium_turn
+2026-12-31,sector,XLB,素材,0.71091,-3.029189,5.518004,1.677405,True,False
+2026-12-31,sector,XLF,金融,0.38511,-1.946696,8.794642,-5.805752,True,False
+2026-12-31,sector,XLK,情報技術,-0.788206,1.432804,-12.165082,6.791631,False,True
+2026-12-31,sector,XLP,生活必需品,0.947338,-2.043336,14.579562,7.152094,True,False
+2026-12-31,sector,XLV,ヘルスケア,1.446195,-0.182657,14.669691,10.10507,True,False
+2026-12-31,sector,XLY,一般消費財,0.184146,-1.641637,11.720734,-8.23119,True,False

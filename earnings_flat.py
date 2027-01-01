@@ -15,14 +15,15 @@ import urllib.request
 from urllib.error import HTTPError
 import zipfile
 
-from monitor import API, complete_report
+from monitor import API, complete_report, write_csv
+import industry
 
 REVENUE = ('RevenueFromContractWithCustomerExcludingAssessedTax',
            'Revenues', 'SalesRevenueNet', 'RevenueFromContractWithCustomerIncludingAssessedTax')
 OPERATING = 'OperatingIncomeLoss'
 FIELDS = ['date','ticker','status','sector','close','close_20d_ago','return_20d_pct',
           'filed','form','period_end','sales_yoy_pct','operating_margin_pct',
-          'margin_change_pt','sec_url','sales_tag']
+          'margin_change_pt','sec_url','sales_tag'] + industry.INDUSTRY_FIELDS
 VERSION = 'v2'
 MIN_SALES_YOY = 15
 
@@ -125,7 +126,8 @@ def financials(doc, day):
 
 def assess(stock, sessions, status, info):
     ticker = stock['ticker']
-    row = dict(date=sessions[0][0].isoformat(), ticker=ticker, sector=stock['sector'], **info)
+    row = dict(date=sessions[0][0].isoformat(), ticker=ticker, sector=stock['sector'],
+               **industry.copy_fields(stock), **info)
     closes = [bars.get(ticker) for _, bars in sessions]
     if not all(closes):
         return dict(row, status='price_history_missing')
@@ -242,17 +244,31 @@ def publish(rows, sessions, root):
             writer = csv.DictWriter(stream,fieldnames=FIELDS)
             writer.writeheader()
             writer.writerows(data)
+    if rows:
+        groups = {}
+        for r in rows:
+            code = r.get('sic_code','')
+            counts_by_code = groups.setdefault(code, Counter())
+            counts_by_code[r['status']] += 1
+        summary = []
+        for code, counts_by_code in sorted(groups.items()):
+            label = next(r.get('industry',industry.UNKNOWN) for r in rows if r.get('sic_code','')==code)
+            summary.append(dict(sic_code=code, industry=label, observed=sum(counts_by_code.values()),
+                                eligible=sum(counts_by_code[k] for k in ('flat','up','down','below_threshold')),
+                                flat=counts_by_code['flat'], up=counts_by_code['up'], down=counts_by_code['down']))
+        write_csv(target/'industry_summary.csv', summary, list(summary[0]))
     counts = Counter(r['status'] for r in rows)
     eligible = sum(counts[k] for k in ('flat','up','down','below_threshold'))
     lines = [f'# 好決算・横ばい {day}（{VERSION}）','',
              f'全{len(rows)}銘柄中、判定可能 {eligible}、横ばい候補 **{len(picks)}**、好決算で上昇 {counts["up"]}、下落 {counts["down"]}。',
              '',f'米国の直近45暦日以内の提出分。提出当日は保留。10-Qは単独四半期、10-Kは通期。前年同期比で売上+{MIN_SALES_YOY}%以上、営業黒字、営業利益率+3pt以上。',
              f'{sessions[-1][0]} から {day} の分割調整終値で±5%以内。期間中の変動幅や決算直後の値動きは条件外。受注・市場予想・一時利益は未判定。',
+             '', f'業種分類（SEC SIC）: {sum(bool(r.get("sic_code")) for r in rows)}/{len(rows)} 銘柄。業種別の内訳は industry_summary.csv。',
              '', '営業利益率の改善幅順。全候補は candidates.csv、除外理由は all.csv。','',
-             '|銘柄|提出日|比較|売上前年比|営業利益率|改善幅|20日騰落|','|---|---|---|---:|---:|---:|---:|']
+             '|銘柄|業種（SIC）|提出日|比較|売上前年比|営業利益率|改善幅|20日騰落|','|---|---|---|---|---:|---:|---:|---:|']
     for r in picks[:50]:
         period = '通期' if r['form'] in ('10-K','annual') else '四半期'
-        lines.append(f"|[{r['ticker']}]({r['sec_url']})|{r['filed']}|{period}|{r['sales_yoy_pct']:+.1f}%|{r['operating_margin_pct']:.1f}%|{r['margin_change_pt']:+.1f}pt|{r['return_20d_pct']:+.2f}%|")
+        lines.append(f"|[{r['ticker']}]({r['sec_url']})|{r.get('industry',industry.UNKNOWN)}|{r['filed']}|{period}|{r['sales_yoy_pct']:+.1f}%|{r['operating_margin_pct']:.1f}%|{r['margin_change_pt']:+.1f}pt|{r['return_20d_pct']:+.2f}%|")
     if any(r.get('sales_tag')=='Massive/revenue' for r in rows):
         lines.insert(2,'決算はMassive標準化データ。提出日は比較値を含む最新提出日。リンクは発行会社別。')
     lines.extend(['','判定内訳（未取得はゼロ補完なし）','']+[f'- {k} {v}' for k,v in sorted(counts.items())])

@@ -10,6 +10,8 @@ import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import industry
+
 BASE = 'https://api.massive.com'
 SECTOR_ETFS = {
     'XLC': 'コミュニケーション・サービス', 'XLY': '一般消費財',
@@ -124,7 +126,7 @@ def write_csv(path, rows, fields):
         writer.writerows(rows)
     temporary.replace(path)
 
-def pullback_stats(history, target, rows):
+def pullback_stats(history, target, rows, eligible_tickers=None):
     """v1: compare adjacent sessions on the same adjusted price basis."""
     dates = sorted(d for d, bars in history.items() if bars and d <= target)[-56:]
     events = []
@@ -142,6 +144,8 @@ def pullback_stats(history, target, rows):
         if len(prices) != 56 or any(not p or p <= 0 for p in prices):
             continue
         eligible += 1
+        if eligible_tickers is not None:
+            eligible_tickers.add(ticker)
         was, now = candidate(prices[:-1]), candidate(prices[1:])
         bounce = was and prices[-1] > prices[-2]
         current += now
@@ -152,7 +156,8 @@ def pullback_stats(history, target, rows):
             events.append(dict(date=target, ticker=ticker, candidate=now,
                                new_candidate=now and not was, prior_candidate=was,
                                rebound=bounce, change_pct=row['change_pct'],
-                               drawdown_pct=round(100*(prices[-1]/max(prices[-20:])-1), 4)))
+                               drawdown_pct=round(100*(prices[-1]/max(prices[-20:])-1), 4),
+                               **industry.copy_fields(row)))
     stats = dict(version=1, eligible=eligible, excluded=len(rows)-eligible,
                  candidates=current if eligible else None,
                  share_pct=round(100*current/eligible, 2) if eligible else None,
@@ -161,11 +166,13 @@ def pullback_stats(history, target, rows):
                  rebounds=rebounds if eligible else None)
     return stats, events
 
-def save_pullbacks(output, history, target, rows):
-    stats, events = pullback_stats(history, target, rows)
+def save_pullbacks(output, history, target, rows, eligible_tickers=None, out_events=None):
+    stats, events = pullback_stats(history, target, rows, eligible_tickers)
+    if out_events is not None:
+        out_events.extend(events)
     write_csv(output / 'pullbacks.csv', events,
               ['date','ticker','candidate','new_candidate','prior_candidate',
-               'rebound','change_pct','drawdown_pct'])
+               'rebound','change_pct','drawdown_pct'] + industry.INDUSTRY_FIELDS)
     with (output / 'summary.md').open('a', encoding='utf-8') as f:
         f.write('\n## 押し目候補（暫定 v1）\n\n')
         f.write('50日線が5営業日前より上向き、当日を含む20営業日の最高終値から5〜15%下落。'
@@ -185,6 +192,8 @@ def complete_report(folder):
     try:
         meta = json.loads((folder / 'run.json').read_text())
         if 'pullbacks' in meta and not (folder / 'pullbacks.csv').stat().st_size:
+            return False
+        if 'industry' in meta and not all((folder / n).stat().st_size for n in ('industry_summary.csv','industry_top10.csv')):
             return False
         return (all((folder / f).stat().st_size for f in REPORTS)
                 and meta['session_date'] == folder.name)
@@ -263,6 +272,8 @@ def build_report(args, target, api, daily, history):
     rows = analyze(history, universe, target.isoformat(), sectors)
     if not rows:
         raise RuntimeError('No usable rows; no report published')
+    records, industry_meta = industry.load_records(Path(args.output) / '_industry_cache', target)
+    classified = industry.attach_industries(rows, universe, target, records)
     output = Path(args.output) / target.isoformat()
     output.mkdir(parents=True, exist_ok=True)
     missing_sector_etfs = save_sector_reports(output, history, target.isoformat())
@@ -283,7 +294,30 @@ def build_report(args, target, api, daily, history):
                     missing_sector_etfs=missing_sector_etfs,
                     sector_ranking_complete=not missing_sector_etfs,
                     generated_at=dt.datetime.now(dt.timezone.utc).isoformat())
-    metadata['pullbacks'] = save_pullbacks(output, history, target.isoformat(), rows)
+    eligible_tickers, events = set(), []
+    metadata['pullbacks'] = save_pullbacks(output, history, target.isoformat(), rows, eligible_tickers, events)
+    groups, top = industry.summarize(rows, events, eligible_tickers)
+    write_csv(output / 'industry_summary.csv', groups, list(groups[0]))
+    write_csv(output / 'industry_top10.csv', top, list(groups[0]))
+    metadata['industry'] = dict(version=1, taxonomy='SEC SIC', classified=classified,
+                                unclassified=len(rows)-classified,
+                                coverage_pct=round(100*classified/len(rows),2),
+                                **industry_meta)
+    with (output / 'summary.md').open('a', encoding='utf-8') as f:
+        f.write('\n## 業種別観測（SEC SIC v1）\n\n')
+        f.write(f'分類済み {classified}/{len(rows)} 銘柄（{metadata["industry"]["coverage_pct"]}%）。'
+                '日足騰落率の中央値順（5銘柄以上の業種のみ順位対象）。'
+                'ETFセクター順位・テーマ分類とは別集計。欠測は未分類。\n\n')
+        if industry_meta['quarters_unavailable']:
+            f.write('一部SECデータ未取得。分類率に注意。\n\n')
+        if top:
+            f.write('| 順位 | SIC | 業種 | 銘柄数 | 中央値 | 押し目候補 / 判定可能 |\n')
+            f.write('|---:|---|---|---:|---:|---:|\n')
+            for r in top:
+                f.write(f"|{r['rank']}|{r['sic_code']}|{r['industry']}|{r['observed']}|{r['median_change_pct']:+.2f}%|{r['pullback_candidates']}/{r['pullback_eligible']}|\n")
+        else:
+            f.write('順位対象の業種なし。\n')
+
     (output / 'run.json').write_text(json.dumps(metadata, indent=2), encoding='utf-8')
     print(json.dumps(metadata, indent=2))
 

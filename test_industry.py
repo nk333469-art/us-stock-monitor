@@ -80,7 +80,7 @@ class IndustryTest(unittest.TestCase):
                 return {'results':[dict(ticker='X',name='Company',type='CS',primary_exchange='XNAS',cik='123'),
                                    dict(ticker='Y',name='Company2',type='CS',primary_exchange='XNYS')]}
         def daily(d):
-            bars={t:dict(c=100,h=102,v=100) for t in ('X','Y',*monitor.SECTOR_ETFS)}
+            bars={t:dict(c=100,h=102,v=100) for t in ('X','Y','SPY',*monitor.SECTOR_ETFS)}
             if d==day:
                 bars['X']['c']=103
             return bars
@@ -103,6 +103,12 @@ class IndustryTest(unittest.TestCase):
             self.assertEqual(meta['sector_classified'],1)
             self.assertTrue((folder/'industry_summary.csv').exists())
             self.assertEqual(meta['pullbacks']['eligible'],2)
+            self.assertTrue(meta['rotation']['windows']['252']['sector_ranking_complete'])
+            with (folder/'stock_relative.csv').open(encoding='utf-8-sig') as f:
+                stock_rel={r['ticker']:r for r in csv.DictReader(f)}
+            self.assertEqual(float(stock_rel['X']['relative_spy_pp_20d']),3.0)
+            (folder/'rotation_watch.csv').unlink()
+            self.assertFalse(monitor.complete_report(folder))
 
     def test_daily_and_earnings_outputs_preserve_rules(self):
         day=dt.date(2026,12,30)

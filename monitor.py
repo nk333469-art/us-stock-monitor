@@ -11,6 +11,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 import industry
+import rotation
 
 BASE = 'https://api.massive.com'
 SECTOR_ETFS = {
@@ -195,6 +196,8 @@ def complete_report(folder):
             return False
         if 'industry' in meta and not all((folder / n).stat().st_size for n in ('industry_summary.csv','industry_top10.csv')):
             return False
+        if 'rotation' in meta and not all((folder / n).stat().st_size for n in ('sector_relative.csv','industry_relative.csv','stock_relative.csv','rotation_watch.csv')):
+            return False
         return (all((folder / f).stat().st_size for f in REPORTS)
                 and meta['session_date'] == folder.name)
     except (OSError, ValueError, KeyError, TypeError):
@@ -318,6 +321,7 @@ def build_report(args, target, api, daily, history):
         else:
             f.write('順位対象の業種なし。\n')
 
+    metadata['rotation'] = rotation.save(output, history, target.isoformat(), rows, SECTOR_ETFS, write_csv)
     (output / 'run.json').write_text(json.dumps(metadata, indent=2), encoding='utf-8')
     print(json.dumps(metadata, indent=2))
 
